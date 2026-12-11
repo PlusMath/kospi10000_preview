@@ -760,6 +760,9 @@
       cursor: pointer;
     }
     .score-sort-btn.active { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+    .iv-group-bar { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin: -4px 0 12px; font-size: 12px; color: var(--color-text-secondary); }
+    .iv-group-bar span { margin-right: 2px; }
+    .iv-group-bar .score-sort-btn { font-size: 12px; padding: 4px 11px; }
 
     .score-badge-group.dual { grid-area: score; display: flex; align-items: center; justify-content: flex-end; gap: 6px; }
     .score-mini {
@@ -4117,7 +4120,7 @@
     let scorePage = 1;
     let changePage = 1;
     let changeSortMode = 'desc'; // 'desc' (상승률 큰 순) | 'asc' (하락률 큰 순)
-    let scoreSortMode = 'qri'; // 'qri'(통합) | 'q' | 'r' | 'i' | 'technical'(별도)
+    let scoreSortMode = 'qri'; // 'qri'(통합) | 'q' | 'r' | 'i'(내재가치 — 비교 대상 안 저평가 백분위, QRI I와 별개) | 'technical'(별도)
     let searchQuery = '';
     const RANK_PAGE_SIZE = 10;
 
@@ -4692,6 +4695,57 @@
       const d = `${m[1]}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}`;
       return qriData.as_of_date < d;
     }
+    // ── 내재가치순(2026-12-11 개편): 비교 대상 안에서 '현재가 ÷ 내재가치 중간값(√(하단×상단))'이 낮은 순서의
+    //    백분위(100 = 가장 쌈). 예전 내재가치순(QRI I 원점수: 1배=50점, 0.5배 이하 100점·4배 이상 0점으로 포화, 전 종목)과
+    //    '상대 저평가순'을 하나로 합침. 비교 대상 기본값은 오늘 시총 상위 50(보통주) — 백테스트(2021~2025년 20개 분기,
+    //    당시 시총 순위·당시 재무로 정한 유형)에서 20개 분기 모두 80점 이상이 20점 미만보다 1년 수익률이 높았던 범위.
+    //    '전체'는 훑어보기용(같은 검증에서 효과가 크게 약했음). 고성장·적자·저수익·회복 유형은 신호가 없어 점수 없음.
+    //    목표주가가 아님(1년 뒤 주가가 범위 안에 든 경우는 약 30%). QRI 통합점수의 I(내재가치) 축과는 별개 계산.
+    const CHEAP_TOP = 50;
+    let ivGroup = 'top50';   // 'top50' | 'all'
+    const CHEAP_EXCL = { '고성장·적자': '고성장·적자 유형 — 과거 검증에서 순위 신호 없음', '저수익·회복': '저수익·회복 유형 — 과거 검증에서 순위 신호 없음' };
+    function cheapTier(score) {
+      if (score >= 80) return ['매우 쌈', 'tier-cheap'];
+      if (score >= 60) return ['쌈', 'tier-cheap'];
+      if (score >= 40) return ['보통', 'tier-mid'];
+      if (score >= 20) return ['비쌈', 'tier-expensive'];
+      return ['매우 비쌈', 'tier-expensive'];
+    }
+    function computeCheapScores(group) {
+      const isPref = (s) => /preferred/.test(s.slug || '');
+      const sorted = stocks.slice().sort((a, b) => rankOf(a) - rankOf(b));
+      const cands = group === 'all' ? sorted : sorted.filter((s) => !isPref(s)).slice(0, CHEAP_TOP);
+      const rows = cands.map((s) => {
+        const iv = intrinsicData[s.code];
+        const live = stockLive[s.code];
+        const type = iv && iv.detail ? iv.detail.model_type : null;
+        let why = null;
+        if (isPref(s)) why = '우선주 — 보통주 점수를 참고';
+        else if (!iv || !(iv.low > 0) || !(iv.high > 0)) why = '내재가치 계산 대상 아님';
+        else if (CHEAP_EXCL[type]) why = CHEAP_EXCL[type];
+        else if (!live || !(live.price > 0)) why = '현재가 없음';
+        const mid = why ? null : Math.sqrt(iv.low * iv.high);
+        return { stock: s, capRank: rankOf(s), type, iv, mid, ptv: mid ? live.price / mid : null, why };
+      });
+      const ok = rows.filter((r) => r.mid);
+      ok.forEach((r) => {   // 중간순위 백분위: 나보다 비싼(주가/가치가 큰) 종목 비율
+        let worse = 0, eq = 0;
+        ok.forEach((o) => { if (o.ptv > r.ptv) worse++; else if (o.ptv === r.ptv) eq++; });
+        r.score = ok.length > 1 ? (100 * (worse + (eq - 1) / 2)) / (ok.length - 1) : 50;
+      });
+      ok.sort((a, b) => b.score - a.score || a.capRank - b.capRank);
+      ok.forEach((r, i) => { r.rank = i + 1; });
+      return { ok, out: rows.filter((r) => !r.mid) };
+    }
+    function createCheapRow(r, n) {
+      if (!r.mid) return scoreRowShell('—', r.stock, `시총 ${r.capRank}위 · ${r.why}`, miniBox('저평가', '—', ''), 'held');
+      const [label, tier] = cheapTier(r.score);
+      const grp = ivGroup === 'all' ? '전체' : `오늘 시총 상위 ${CHEAP_TOP}`;
+      return scoreRowShell(r.rank, r.stock, `시총 ${r.capRank}위 · ${r.type} · ${label}`,
+        miniBox('저평가', Math.round(r.score), tier, `${label} — ${grp} 비교 대상 ${n}개 중 백분위(100 = 가장 쌈)`)
+        + miniBox('주가/가치', `${r.ptv.toFixed(2)}배`, '', `현재가 ÷ 내재가치 중간값(√(하단×상단)), 내재가치 ${r.iv.low.toLocaleString('ko-KR')}~${r.iv.high.toLocaleString('ko-KR')}원`), '');
+    }
+
     function scoreSortLabel(mode) {
       if (mode === 'technical') return '기술적 매력순';
       if (mode === 'q') return '기업체력순';
@@ -4782,6 +4836,36 @@
           .filter((c) => c.t && c.t.data_status === 'ok' && c.t.technical_score != null)
           .sort((a, b) => b.t.technical_score - a.t.technical_score || a.stock.code.localeCompare(b.stock.code));
         makeRow = (c, k) => createTechRow(k, c.stock, c.t);
+      } else if (scoreSortMode === 'i') {
+        if (!intrinsicData) {
+          stockArea.appendChild(note('내재가치 데이터를 불러오는 중...'));
+          loadIntrinsicData().then(() => { if (currentView === 'score') renderScoreView(); });
+          return;
+        }
+        if (!Object.keys(intrinsicData).length) {
+          stockArea.appendChild(note('내재가치 데이터를 불러오지 못했습니다. 점수가 낮다는 뜻이 아니며, 잠시 후 새로고침해 주세요.'));
+          return;
+        }
+        const gbar = document.createElement('div');
+        gbar.className = 'iv-group-bar';
+        gbar.innerHTML = '<span>비교 대상</span>';
+        [['top50', `시총 상위 ${CHEAP_TOP}`], ['all', '전체']].forEach(([g, label]) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'score-sort-btn' + (ivGroup === g ? ' active' : '');
+          b.textContent = label;
+          b.addEventListener('click', () => {
+            if (ivGroup === g) return;
+            ivGroup = g; scorePage = 1; renderScoreView();
+          });
+          gbar.appendChild(b);
+        });
+        stockArea.appendChild(gbar);
+        const vis = new Set(base.map((s) => s.code));
+        const cs = computeCheapScores(ivGroup);
+        scored = cs.ok.filter((r) => vis.has(r.stock.code));
+        held = cs.out.filter((r) => vis.has(r.stock.code));
+        makeRow = (r) => createCheapRow(r, cs.ok.length);
       } else {
         if (!qriData) {
           if (qriLoadFailed) {
@@ -4826,7 +4910,8 @@
       const head = document.createElement('div');
       head.className = 'score-table-head';
       head.setAttribute('role', 'row');
-      const scoreHead = scoreSortMode === 'technical' ? '기술적 매력' : scoreSortMode === 'qri' ? '통합 · Q · R · I(백분위)' : `통합 · ${QRI_AXIS[scoreSortMode]}`;
+      const scoreHead = scoreSortMode === 'technical' ? '기술적 매력' : scoreSortMode === 'i' ? '저평가 · 주가/가치'
+        : scoreSortMode === 'qri' ? '통합 · Q · R · I(백분위)' : `통합 · ${QRI_AXIS[scoreSortMode]}`;
       head.innerHTML = `
         <div role="columnheader">순위</div>
         <div role="columnheader">종목명</div>
@@ -4853,13 +4938,14 @@
         tog.type = 'button';
         tog.className = 'qri-held-toggle';
         tog.setAttribute('aria-expanded', String(qriShowHeld));
-        tog.textContent = `${scoreSortMode === 'qri' ? '평가 보류' : `${QRI_AXIS[scoreSortMode]} 원점수 없음`} ${held.length}개 ${qriShowHeld ? '접기' : '보기'}`;
+        tog.textContent = `${scoreSortMode === 'qri' ? '평가 보류' : scoreSortMode === 'i' ? `${ivGroup === 'all' ? '전체' : `시총 상위 ${CHEAP_TOP}개`} 중 점수 없음` : `${QRI_AXIS[scoreSortMode]} 원점수 없음`} ${held.length}개 ${qriShowHeld ? '접기' : '보기'}`;
         tog.addEventListener('click', () => { qriShowHeld = !qriShowHeld; renderScoreView(); });
         stockArea.appendChild(tog);
         if (qriShowHeld) {
           const ht = document.createElement('div');
           ht.className = 'rank-table qri-held-table';
-          held.sort((a, b) => a.stock.code.localeCompare(b.stock.code))
+          if (scoreSortMode === 'i') held.sort((a, b) => a.capRank - b.capRank).forEach((r) => ht.appendChild(createCheapRow(r)));
+          else held.sort((a, b) => a.stock.code.localeCompare(b.stock.code))
             .forEach((c) => ht.appendChild(createQriRow('—', c.stock, c.e, scoreSortMode === 'qri' ? 'qri' : scoreSortMode)));
           stockArea.appendChild(ht);
         }
@@ -4867,6 +4953,20 @@
 
       if (scoreSortMode === 'technical') {
         stockArea.appendChild(note('기술적 매력(눌림목매매 기준)은 통합 매력도와 별개의 점수입니다. 통합 매력도 산식·순위에는 쓰이지 않습니다. 투자 권고가 아닙니다.'));
+        return;
+      }
+      if (scoreSortMode === 'i') {
+        const anyIv = Object.values(intrinsicData).find((v) => v && v.detail && v.detail.calc_date);
+        const groupNote = ivGroup === 'all'
+          ? '지금은 \'전체\' 비교입니다. 같은 검증을 전 종목으로 넓히면 80점 이상과 20점 미만의 1년 수익률 차이가 거의 없어(평균 +1.6%p), 훑어보기용으로만 쓰시길 권합니다. '
+          : `지금은 오늘 시가총액 상위 ${CHEAP_TOP}개(우선주 제외) 비교입니다. ` +
+            '2021~2025년 20개 분기마다 당시 시총 순위와 당시 재무로 같은 점수를 매겨 보니, 20개 분기 모두 80점 이상 종목들의 이후 1년 평균 수익률이 20점 미만 종목들보다 높았습니다(평균 +33.5% 대 +2.8%). ';
+        stockArea.appendChild(note(
+          '저평가 점수는 비교 대상 종목끼리 \'현재가 ÷ 내재가치 중간값(√(하단×상단))\'을 견준 백분위입니다(100 = 가장 쌈). ' +
+          '목표주가가 아니라 같은 날 종목끼리의 상대 순위이며, 통합 매력도의 I(내재가치) 점수와는 따로 계산합니다. ' + groupNote +
+          '1년 뒤 주가가 내재가치 범위 안에 든 경우는 약 30%뿐이었고, 지금의 평가 규칙을 과거에 적용한 검증이라 실제보다 좋게 나왔을 수 있습니다. ' +
+          '고성장·적자·저수익·회복 유형은 과거 검증에서 순위 신호가 없어 점수를 매기지 않습니다. 투자 권고가 아닙니다.' +
+          (anyIv ? ` 내재가치 계산일 ${anyIv.detail.calc_date}.` : '')));
         return;
       }
       const stale = qriIsStale();
