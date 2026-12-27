@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "한화생명, 암 경험 청년 사회복귀 지원…올해 140여명 참여",
-                           "link":  "https://www.koreareport.co.kr/news/articleView.html?idxno=55278",
-                           "source":  "koreareport.co.kr",
-                           "time":  "11-27 21:50"
-                       },
-                       {
-                           "title":  "한화생명 MSI 첫 우승부터 젠지 월즈 준우승까지…LCK 사진전 열린다",
-                           "link":  "https://news.tvchosun.com/site/data/html_dir/2026/11/27/2026112790244.html",
-                           "source":  "tvchosun.com",
-                           "time":  "11-27 18:45"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "한화생명, \u0027커리어\u0027 오형석 영입… 2027 LCK 라인업 완성",
@@ -455,6 +441,14 @@
                            "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639288",
                            "source":  "cbci.co.kr",
                            "time":  "12-26 09:36"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "2시간 업무가 13분으로…한화생명, AI 에이전트 3415개 가동",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333217",
+                           "source":  "thepublic.kr",
+                           "time":  "12-27 07:54"
                        }
                    ]
 }

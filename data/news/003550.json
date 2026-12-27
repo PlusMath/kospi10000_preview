@@ -218,5 +218,31 @@
                            "source":  "mdtoday.co.kr",
                            "time":  "12-26 14:42"
                        }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "LG, FA 박동원 보상선수로 ‘내·외야 겸업’ 박지훈 지명",
+                           "link":  "https://www.hani.co.kr/arti/sports/baseball/1293818.html",
+                           "source":  "한겨레",
+                           "time":  "12-27 15:18"
+                       },
+                       {
+                           "title":  "[직격인터뷰] \u0027두산→LG\u0027 박지훈 \"눈물이 바로... 진짜 제가 가는 겁니까...",
+                           "link":  "https://www.starnewskorea.com/sports/2026/12/27/2026122713301113451",
+                           "source":  "starnewskorea.com",
+                           "time":  "12-27 15:38"
+                       },
+                       {
+                           "title":  "[인터뷰] 박동원 보상선수 이럴 운명이었나 \"실책해도 LG 형들이 동료처...",
+                           "link":  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027101",
+                           "source":  "spotvnews.co.kr",
+                           "time":  "12-27 15:35"
+                       },
+                       {
+                           "title":  "[오피셜]B등급 FA 보상선수로 이런 선수를 뽑을 수 있다고?…LG, 기적에...",
+                           "link":  "https://mhnse.com/news/articleView.html?idxno=1754143",
+                           "source":  "mhnse.com",
+                           "time":  "12-27 15:03"
+                       }
                    ]
 }

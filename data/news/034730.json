@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "HBM 경쟁 2라운드…삼성·SK, 개발·미주 사령탑 재정비",
-                           "link":  "http://www.inews24.com/view/2031290",
-                           "source":  "inews24.com",
-                           "time":  "11-27 15:56"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "제주SK FC 최종 순위 마지막 경기에서 확정",
@@ -247,6 +239,38 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=247904",
                            "source":  "job-post.co.kr",
                            "time":  "12-26 15:30"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "[프로농구 서울전적] 현대모비스 86-79 SK",
+                           "link":  "https://www.yna.co.kr/view/AKR20261227043100007?input=1195m",
+                           "source":  "연합뉴스",
+                           "time":  "12-27 15:56"
+                       },
+                       {
+                           "title":  "베즐리 역대급 버저비터! 현대모비스, 3점포 앞세워 SK 제압",
+                           "link":  "http://www.rookie.co.kr/news/articleView.html?idxno=133332",
+                           "source":  "rookie.co.kr",
+                           "time":  "12-27 15:58"
+                       },
+                       {
+                           "title":  "‘3점슛 14방 적중’ 고른 활약 펼친 현대모비스, SK 제압하고 연패 탈출",
+                           "link":  "https://m.sports.naver.com/basketball/article/065/0000306925",
+                           "source":  "sports.naver.com",
+                           "time":  "12-27 15:59"
+                       },
+                       {
+                           "title":  "SK hynix begins HBM4E mass production",
+                           "link":  "https://www.koreajoongangdaily.com/business/sk-hynix-begins-hbm4e-mass-productionnbsp/13041265",
+                           "source":  "koreajoongangdaily.com",
+                           "time":  "12-27 15:56"
+                       },
+                       {
+                           "title":  "\u0027배재중 진학 예정\u0027 강동 SK 마시현, 스토브리그에서 배재중과 맞붙어본...",
+                           "link":  "https://m.sports.naver.com/basketball/article/065/0000306924",
+                           "source":  "sports.naver.com",
+                           "time":  "12-27 15:46"
                        }
                    ]
 }

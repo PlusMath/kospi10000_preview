@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "대한전선 장중 고가에 40원 차…9월 누적 영업익 1521억원",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=241533",
-                           "source":  "job-post.co.kr",
-                           "time":  "11-27 14:44"
-                       },
-                       {
-                           "title":  "LS전선·대한전선, \u00271.1조 ↑ 규모\u0027 카타르 전력·수도 사업 참여 확정",
-                           "link":  "https://www.kpinews.kr/newsView/1065563613820287",
-                           "source":  "kpinews.kr",
-                           "time":  "11-27 07:00"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "KBI메탈·대한전선 등 전선주 강세…주말 지나 향후 흐름 주목",
@@ -291,6 +277,14 @@
                            "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=638875",
                            "source":  "cbci.co.kr",
                            "time":  "12-24 06:56"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "전선 회사가 왜 1만t 넘는 배까지 사들일까…바다서 맞붙은 대한전선·...",
+                           "link":  "https://www.segye.com/newsView/20261227501666?OutUrl=naver",
+                           "source":  "세계일보",
+                           "time":  "12-27 09:32"
                        }
                    ]
 }

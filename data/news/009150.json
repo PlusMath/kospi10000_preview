@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "삼성전기 81만원…서버용 기판과 MLCC 공급 확대 추진",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=241476",
-                           "source":  "job-post.co.kr",
-                           "time":  "11-27 13:54"
-                       },
-                       {
-                           "title":  "\u0027삼성전기 세종 직주근접\u0027 BS한양 \u0027세종스마트시티 엘 수자인\u0027 27일 견본...",
-                           "link":  "https://www.catchnews.kr/news/articleView.html?idxno=131074",
-                           "source":  "catchnews.kr",
-                           "time":  "11-27 13:47"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "11월 4주차 삼성전기 주가 변동성 속 상승 마감",
@@ -359,6 +345,14 @@
                            "link":  "https://zdnet.co.kr/view/?no=20261226113643",
                            "source":  "zdnet.co.kr",
                            "time":  "12-26 11:44"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "[2027 대전망] 메모리 다음은 기판·MLCC…삼성전기 \u0027주목\u0027",
+                           "link":  "https://news.dealsitetv.com/articles/180488",
+                           "source":  "dealsitetv.com",
+                           "time":  "12-27 13:02"
                        }
                    ]
 }

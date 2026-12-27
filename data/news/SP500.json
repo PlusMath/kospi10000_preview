@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "도이체방크 \"기술주 곧 바닥…내년 S\u0026P500 지수 9,000 간다\"",
-                           "link":  "http://www.yonhapnewstv.co.kr/news/AKR20261127132507ZxG",
-                           "source":  "연합뉴스TV",
-                           "time":  "11-27 13:26"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "\"고점인지 따질 시간에 그냥 사라\"…S\u0026P500·나스닥100 장기투자 조언",
@@ -135,6 +127,14 @@
                            "link":  "https://www.sisajournal-e.com/news/articleView.html?idxno=426010",
                            "source":  "sisajournal-e.com",
                            "time":  "12-26 09:56"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "공매도 표적서 S\u0026P500 상승률 1위로…올해 745% 오른 모더나, 왜? [나우,...",
+                           "link":  "https://biz.heraldcorp.com/article/10979929?ref=naver",
+                           "source":  "헤럴드경제",
+                           "time":  "12-27 14:57"
                        }
                    ]
 }

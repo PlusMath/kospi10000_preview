@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "[LS그룹 인사추적]① 구본규 부회장 승진… 구본혁은 단독대표 체제로",
-                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084484",
-                           "source":  "newsclaim.co.kr",
-                           "time":  "11-27 14:00"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "LS 일렉트릭 전시장 찾은 이재명 대통령",
@@ -147,6 +139,20 @@
                            "link":  "https://www.newsis.com/view/NISX20261222_0003919716",
                            "source":  "뉴시스",
                            "time":  "12-22 15:57"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "LS Electric shares ride on Bloom Energy’s data center power boom",
+                           "link":  "https://www.koreatimes.co.kr/path/A2026122711170000044",
+                           "source":  "koreatimes.co.kr",
+                           "time":  "12-27 11:40"
+                       },
+                       {
+                           "title":  "[리더십] LS, 전력 호황에 14위 도약… 구본규 LS전선 대표 부회장 승진",
+                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088594",
+                           "source":  "newsclaim.co.kr",
+                           "time":  "12-27 07:32"
                        }
                    ]
 }

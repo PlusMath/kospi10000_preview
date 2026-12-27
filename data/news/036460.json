@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "한국가스공사, 안전관리 고도화 위해 AI CCTV 구축",
-                           "link":  "https://www.safetynews.co.kr/news/articleView.html?idxno=251846",
-                           "source":  "safetynews.co.kr",
-                           "time":  "11-27 17:00"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "한국가스공사, \u00272026 올해의 상생기업 대상\u0027 국무총리 표창 수상",
@@ -341,6 +333,20 @@
                            "link":  "https://basketkorea.com/news/newsview.php?ncode=1065616140153534",
                            "source":  "basketkorea.com",
                            "time":  "12-26 07:30"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "국립경국대·한국가스공사, 대구·경북 9개 대학과 에너지 R\u0026D 협력 체결",
+                           "link":  "https://biz.heraldcorp.com/article/10980794?ref=naver",
+                           "source":  "헤럴드경제",
+                           "time":  "12-27 10:18"
+                       },
+                       {
+                           "title":  "[BK 프리뷰] ‘최근 7경기 6승’ 한국가스공사, 3연승의 삼성과 홈에서...",
+                           "link":  "https://basketkorea.com/news/newsview.php?ncode=1065574424592173",
+                           "source":  "basketkorea.com",
+                           "time":  "12-27 09:55"
                        }
                    ]
 }

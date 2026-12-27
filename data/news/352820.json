@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "한사회 ‘2026 KICA AWARDS’…금호건설·하이브·CJ ENM 등 수상",
-                           "link":  "https://www.mk.co.kr/article/12220133",
-                           "source":  "매일경제",
-                           "time":  "11-27 14:36"
-                       },
-                       {
-                           "title":  "하이브 18만9700원…공연 매출 반영된 3분기 영업흑자",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=241558",
-                           "source":  "job-post.co.kr",
-                           "time":  "11-27 15:02"
-                       },
-                       {
-                           "title":  "[단독] HLL중앙 인수전, 하이브·아이즈 2파전…美 허스트 동의 \u0027변수\u0027",
-                           "link":  "https://www.bloter.net/news/articleView.html?idxno=679857",
-                           "source":  "bloter.net",
-                           "time":  "11-27 14:48"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "컴투스플랫폼, \u0027하이브\u0027 활용한 \u0027컬러스위퍼\u0027 서비스 개선 사례 공개",
@@ -413,6 +393,14 @@
                            "link":  "http://www.osen.co.kr/article/G1112927620",
                            "source":  "osen.co.kr",
                            "time":  "12-25 10:48"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "[2026 가요결산]1.9조 불어난 K팝 4사 매출…91%는 하이브 몫",
+                           "link":  "https://view.asiae.co.kr/article/2026122402011446856",
+                           "source":  "아시아경제",
+                           "time":  "12-27 15:00"
                        }
                    ]
 }

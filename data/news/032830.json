@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "[AI프리뷰] 27일 WKBL 삼성생명 vs 신한은행전…\u0027홈 무패\u0027 삼성생명 분위...",
-                           "link":  "https://www.newspim.com/news/view/20261127001019",
-                           "source":  "newspim.com",
-                           "time":  "11-27 15:15"
-                       },
-                       {
-                           "title":  "홍원학·이문화 유임 가닥… 삼성생명·화재 해외사업 성과 주목",
-                           "link":  "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89422",
-                           "source":  "ekoreanews.co.kr",
-                           "time":  "11-27 13:26"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "[농구] 삼성생명, 신한은행 74-64 제압하고 공동 선두… 이해란 21점 폭...",
@@ -253,6 +239,14 @@
                            "link":  "https://www.ftimes.kr/news/articleView.html?idxno=41900",
                            "source":  "ftimes.kr",
                            "time":  "12-26 05:02"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "보험료 더 받고 보험금 안 준 삼성생명…25억원 제재",
+                           "link":  "http://www.4th.kr/news/articleView.html?idxno=2124979",
+                           "source":  "4th.kr",
+                           "time":  "12-27 15:10"
                        }
                    ]
 }

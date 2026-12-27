@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "한전KPS 김홍연 사장, 지속가능경영 최고경영자상 수상… KSI 1위 기업 선...",
-                           "link":  "http://www.ttlnews.com/news/articleView.html?idxno=3167078",
-                           "source":  "ttlnews.com",
-                           "time":  "11-27 19:50"
-                       },
-                       {
-                           "title":  "한전KPS, 광양바이오매스 발전소 정비에 \u00274족 보행 로봇\u0027 적용 검토",
-                           "link":  "http://www.dailypop.kr/news/articleView.html?idxno=105082",
-                           "source":  "dailypop.kr",
-                           "time":  "11-27 11:06"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "[어워드 Pick] 한전KPS·한국전력, 품질경영 혁신과 대국민 소통 콘텐츠...",
@@ -333,22 +319,30 @@
                    ],
     "2026-12-25":  [
                        {
-                           "title":  "한전KPS, 경상북도·영덕군과 풍력 전문인력 양성 업무협약 체결",
-                           "link":  "http://www.ttlnews.com/news/articleView.html?idxno=3175592",
-                           "source":  "ttlnews.com",
-                           "time":  "12-25 18:34"
-                       },
-                       {
                            "title":  "한전KPS 신임 사장에 허상국",
                            "link":  "https://www.hankyung.com/article/2026122523831",
                            "source":  "한국경제",
                            "time":  "12-25 18:06"
                        },
                        {
+                           "title":  "한전KPS, 경상북도·영덕군과 풍력 전문인력 양성 업무협약 체결",
+                           "link":  "http://www.ttlnews.com/news/articleView.html?idxno=3175592",
+                           "source":  "ttlnews.com",
+                           "time":  "12-25 18:34"
+                       },
+                       {
                            "title":  "국회의원 로비·고발 사주 의혹...한전KPS 사장 퇴임",
                            "link":  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297411\u0026CMPT_CD=P0010\u0026utm_source=naver\u0026utm_medium=newsearch\u0026utm_campaign=naver_news",
                            "source":  "ohmynews.com",
                            "time":  "12-25 14:52"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "한전KPS, 국민 목소리 담아 윤리·인권경영 강화",
+                           "link":  "http://www.jndn.com/article.php?aid=1798351204445598099",
+                           "source":  "jndn.com",
+                           "time":  "12-27 15:04"
                        }
                    ]
 }

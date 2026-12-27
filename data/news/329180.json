@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "대법원 \"HD현대중공업 재산정 과징금 127억원도 과중\"…공정위 처분 또...",
-                           "link":  "http://www.srtimes.kr/news/articleView.html?idxno=218906",
-                           "source":  "srtimes.kr",
-                           "time":  "11-27 20:28"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "HD현대중공업 중형선사업부 팀장협의회, 광명원에 공공요금 후원금 200만...",
@@ -437,6 +429,20 @@
                            "link":  "https://www.g-enews.com/view.php?ud=202612251836089869fbbec65dfb_1",
                            "source":  "g-enews.com",
                            "time":  "12-26 03:36"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "HD현대중공업, 문화나눔 대상 공익기여자까지 확대",
+                           "link":  "https://www.seoul.co.kr/news/publicnews/2026/12/27/20261227500025?wlog_tag3=naver",
+                           "source":  "서울신문",
+                           "time":  "12-27 10:57"
+                       },
+                       {
+                           "title":  "[따뜻한경제] 이상균의 HD현대중공업, 소방관·이웃 400명에 성탄 연극 ...",
+                           "link":  "http://www.paxetv.com/news/articleView.html?idxno=290367",
+                           "source":  "paxetv.com",
+                           "time":  "12-27 14:26"
                        }
                    ]
 }

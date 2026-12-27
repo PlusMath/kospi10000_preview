@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "넷마블 \u0027뱀피르\u0027, 최초의 다이아 러시 서버 \u0027ONE\u0027 사전등록 진행",
-                           "link":  "http://www.techholic.co.kr/news/articleView.html?idxno=223860",
-                           "source":  "techholic.co.kr",
-                           "time":  "11-27 15:48"
-                       },
-                       {
-                           "title":  "[게임 게시판]스마일게이트·위메이드·넷마블",
-                           "link":  "https://www.businessplus.kr/news/articleView.html?idxno=120649",
-                           "source":  "businessplus.kr",
-                           "time":  "11-27 15:40"
-                       },
-                       {
-                           "title":  "넷마블 \u0027일곱 개의 대죄:그랜드 크로스\u0027 웹툰, \u0027444화엔 4컷 만화\u0027 편",
-                           "link":  "https://www.gamechosun.co.kr/webzine/article/view.php?no=228224",
-                           "source":  "gamechosun.co.kr",
-                           "time":  "11-27 16:02"
-                       },
-                       {
-                           "title":  "\"신작 쏟아져도 9년간 현역\"···넷마블 \u0027페그오\u0027, AGF서 오프라인 접점...",
-                           "link":  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261677",
-                           "source":  "womaneconomy.co.kr",
-                           "time":  "11-27 14:56"
-                       },
-                       {
-                           "title":  "넷마블 ‘페이트/그랜드 오더’, 함께한 9년의 추억…다섯 번째 참가 AG...",
-                           "link":  "https://game.donga.com/125315/",
-                           "source":  "game.donga.com",
-                           "time":  "11-27 13:58"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "넷마블 \u0027리니지2 레볼루션\u0027, 서비스 10주년 업데이트 사전예약 돌입",
@@ -677,6 +645,26 @@
                            "link":  "https://www.gamevu.co.kr/news/articleView.html?idxno=63498",
                            "source":  "gamevu.co.kr",
                            "time":  "12-25 10:42"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "넥슨·엔씨·크래프톤·넷마블, 신작 공백 메운다..내년 대규모 라인업...",
+                           "link":  "https://kpenews.com/View.aspx?No=4375434",
+                           "source":  "kpenews.com",
+                           "time":  "12-27 14:10"
+                       },
+                       {
+                           "title":  "올해 뜸했던 K게임, 2027년 엔씨 10종·넷마블 13종 등 신작 대거 쏟아낸...",
+                           "link":  "https://www.wikitree.co.kr/articles/1186707",
+                           "source":  "wikitree.co.kr",
+                           "time":  "12-27 13:24"
+                       },
+                       {
+                           "title":  "“내년 신작 13종 쏟아낸다”⋯ 넷마블, 모바일 넘어 PC·콘솔·글로벌로...",
+                           "link":  "https://www.viva100.com/article/20261227500314",
+                           "source":  "viva100.com",
+                           "time":  "12-27 13:12"
                        }
                    ]
 }

@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "\"아이들에겐 비정규직 설움 되물림 없게끔 \"…현대제철, 5년만에 원청교...",
-                           "link":  "https://www.greened.kr/news/articleView.html?idxno=355825",
-                           "source":  "greened.kr",
-                           "time":  "11-27 21:20"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "현대제철 비정규직 노조, \"직접고용·성실교섭\" 촉구",
@@ -499,6 +491,26 @@
                            "link":  "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55245",
                            "source":  "fortunekorea.co.kr",
                            "time":  "12-24 13:20"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "현대제철 포항공장, \u0027급여 끝전 모으기 매칭\u0027 1000만원 기탁",
+                           "link":  "https://www.news1.kr/local/daegu-gyeongbuk/6399483",
+                           "source":  "뉴스1",
+                           "time":  "12-27 15:45"
+                       },
+                       {
+                           "title":  "현대제철 따라 미국 가는 한국내화… “협력사 동반진출 많진 않을 듯”",
+                           "link":  "https://biz.chosun.com/industry/company/2026/12/27/XF6FLK75VFC55AZDP4QRQ4NV2A/?utm_source=naver\u0026utm_medium=original\u0026utm_campaign=biz",
+                           "source":  "조선비즈",
+                           "time":  "12-27 06:01"
+                       },
+                       {
+                           "title":  "유럽 탄소국경세 강화에 현대제철 탄소저감강판 빛 보나, 이보룡 \u0027EU산 ...",
+                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=455180",
+                           "source":  "businesspost.co.kr",
+                           "time":  "12-27 06:02"
                        }
                    ]
 }

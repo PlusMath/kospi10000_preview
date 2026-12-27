@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "[특징주] 삼성전자 4.6%·SK하이닉스 5.4% 급등 마감(종합)",
-                           "link":  "https://www.yna.co.kr/view/AKR20261127032851008?input=1195m",
-                           "source":  "연합뉴스",
-                           "time":  "11-27 15:53"
-                       },
-                       {
-                           "title":  "외국인·기관 \u0027사자\u0027 코스피 4910대로 관세우려 제한적…SK하이닉스 5%↑",
-                           "link":  "http://www.smedaily.co.kr/news/articleView.html?idxno=366747",
-                           "source":  "smedaily.co.kr",
-                           "time":  "11-27 15:48"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "SK하이닉스 부스 방문한 한성숙 국무총리",
@@ -471,6 +457,14 @@
                            "link":  "https://www.jemin.com/news/articleView.html?idxno=855314",
                            "source":  "jemin.com",
                            "time":  "12-26 14:42"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "SK하이닉스, \u0027최초 8단\u0027 HBM4E 개발 완료",
+                           "link":  "http://www.yonhapnewstv.co.kr/news/MYH20261227144226tlk",
+                           "source":  "연합뉴스TV",
+                           "time":  "12-27 14:43"
                        }
                    ]
 }

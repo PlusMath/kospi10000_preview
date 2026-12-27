@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "[EBN 오늘(27일) 이슈 종합] [단독] 키움증권 \u0027말로 주식 주문\u0027 준비…AI...",
-                           "link":  "https://www.ebn.co.kr/news/articleView.html?idxno=1733292",
-                           "source":  "ebn.co.kr",
-                           "time":  "11-27 20:24"
-                       },
-                       {
-                           "title":  "키움증권 \"반도체 수출 호조가 증시 구할까…원익IPS·LS ELECTRIC 수혜 솔...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509035",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-27 20:10"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "널뛰기 증시에도 달렸다…현대오토에버 29%·키움증권 24%↑[김근희의 증...",
@@ -387,6 +373,14 @@
                            "link":  "https://www.news2day.co.kr/article/20261224500010",
                            "source":  "news2day.co.kr",
                            "time":  "12-26 05:00"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "[레버리지 방정식] [키움증권] 커지는 위험 익스포저…리스크관리 인력...",
+                           "link":  "https://news.dealsitetv.com/articles/179955",
+                           "source":  "dealsitetv.com",
+                           "time":  "12-27 10:02"
                        }
                    ]
 }

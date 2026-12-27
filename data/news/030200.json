@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "KT, 산리오캐릭터즈 키즈폰 출시…갤럭시 A18에 교육·안심 서비스 결합",
-                           "link":  "https://www.joongangenews.com/news/articleView.html?idxno=567050",
-                           "source":  "joongangenews.com",
-                           "time":  "11-27 15:30"
-                       },
-                       {
-                           "title":  "워커린스페이스, KT SAT과 맞손…\"퇴역위성으로 우주 AS 실증\"",
-                           "link":  "https://www.mt.co.kr/future/2026/11/27/2026112714355881284",
-                           "source":  "머니투데이",
-                           "time":  "11-27 15:15"
-                       },
-                       {
-                           "title":  "KT, 중소벤처 협력 성과 공유…AI 사업화 지원 확대",
-                           "link":  "https://www.m-i.kr/news/articleView.html?idxno=2024418",
-                           "source":  "m-i.kr",
-                           "time":  "11-27 15:16"
-                       },
-                       {
-                           "title":  "법정으로 간 \u0027KT 기술탈취\u0027 공방…중소기업 입막음 논란",
-                           "link":  "http://www.4th.kr/news/articleView.html?idxno=2122858",
-                           "source":  "4th.kr",
-                           "time":  "11-27 15:12"
-                       },
-                       {
-                           "title":  "AI 체질 개선 한창인데…KT, 노조 반발에 쇄신 부담",
-                           "link":  "https://www.asiatime.co.kr/article/20261127500247",
-                           "source":  "asiatime.co.kr",
-                           "time":  "11-27 14:52"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "KT, 소상공인 AI 마케팅 서비스 \u0027소마AI\u0027 출시",
@@ -589,6 +557,26 @@
                            "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1438903",
                            "source":  "daily.hankooki.com",
                            "time":  "12-26 13:00"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "“개인정보 보호가 AI 경쟁력”… SKT 에이닷올, 최단 보관·상시 점검으...",
+                           "link":  "https://www.kmib.co.kr/article/20261226500003",
+                           "source":  "국민일보",
+                           "time":  "12-27 15:49"
+                       },
+                       {
+                           "title":  "KT 계열사 16곳 대표 임기 만료…박윤영표 인사 임박",
+                           "link":  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231431271320628",
+                           "source":  "dnews.co.kr",
+                           "time":  "12-27 15:40"
+                       },
+                       {
+                           "title":  "KIA, KT·NC전서 2년 새 10승 감소…1점 차 승부 1승 9패",
+                           "link":  "http://www.kjdaily.com/article.php?aid=1798345690696392255",
+                           "source":  "kjdaily.com",
+                           "time":  "12-27 13:30"
                        }
                    ]
 }

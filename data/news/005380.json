@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "현대차 장재훈 \"중국과 원가 30% 차이…3년 내 격차 줄일 것\"",
-                           "link":  "http://www.yonhapnewstv.co.kr/news/AKR20261127154635Ucs",
-                           "source":  "연합뉴스TV",
-                           "time":  "11-27 15:47"
-                       },
-                       {
-                           "title":  "현대차, 광저우 모터쇼서 \u0027머큐리 콘셉트\u0027 공개...\"中 전동화 라인업 확...",
-                           "link":  "http://www.paxetv.com/news/articleView.html?idxno=288100",
-                           "source":  "paxetv.com",
-                           "time":  "11-27 15:58"
-                       },
-                       {
-                           "title":  "현대차 중국 공략 본격화..장재훈 부회장 \"中 통해 中 극복할 것\"",
-                           "link":  "https://www.fnnews.com/news/202611271546215222",
-                           "source":  "파이낸셜뉴스",
-                           "time":  "11-27 15:57"
-                       },
-                       {
-                           "title":  "LGU+, 현대차·기아와 5G SA 실증…피지컬 AI 통신 주도권 확보",
-                           "link":  "https://www.koit.co.kr/news/articleView.html?idxno=210136",
-                           "source":  "koit.co.kr",
-                           "time":  "11-27 15:54"
-                       },
-                       {
-                           "title":  "[이주의 모빌리티] 현대차그룹, 英 ‘탑기어 어워즈’ 6년 연속 수상 外",
-                           "link":  "https://dealsite.co.kr/articles/173652",
-                           "source":  "dealsite.co.kr",
-                           "time":  "11-27 15:46"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "김구라도 \"현대차 70만원 때 더 팔걸\" 후회…주가 흐름 보니",
@@ -869,6 +837,38 @@
                            "link":  "https://www.ddaily.co.kr/page/view/2026122321495860815",
                            "source":  "ddaily.co.kr",
                            "time":  "12-26 10:01"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "작년 벤처기업 매출 251조…삼성·현대차 이어 재계 3위",
+                           "link":  "https://www.edaily.co.kr/News/Read?newsId=01617046645682784\u0026mediaCodeNo=257\u0026utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=news_syndication\u0026utm_content=original_article",
+                           "source":  "이데일리",
+                           "time":  "12-27 14:46"
+                       },
+                       {
+                           "title":  "현대차 창립 59주년, 정의선의 시선은 \u0027넥스트 60년\u0027",
+                           "link":  "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010590",
+                           "source":  "asiatoday.co.kr",
+                           "time":  "12-27 15:52"
+                       },
+                       {
+                           "title":  "잘 팔고도 덜 남긴 현대차 인도법인, 핵심 경영진 재편",
+                           "link":  "https://www.bloter.net/news/articleView.html?idxno=682357",
+                           "source":  "bloter.net",
+                           "time":  "12-27 13:00"
+                       },
+                       {
+                           "title":  "BYD, 현대차 제쳤다…글로벌 판매 57만대 앞서",
+                           "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1438913",
+                           "source":  "daily.hankooki.com",
+                           "time":  "12-27 13:00"
+                       },
+                       {
+                           "title":  "디펜더 닮은 현대차 SUV 등장…400마력 하이브리드 전망도",
+                           "link":  "https://thedrive.co.kr/news/newsview.php?ncode=1065583567947323",
+                           "source":  "thedrive.co.kr",
+                           "time":  "12-27 12:30"
                        }
                    ]
 }

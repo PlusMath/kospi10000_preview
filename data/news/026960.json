@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "김강우, 얼굴 공개하고 싶어하는 큰아들과 동서 기성용 보러‥훈훈한 부...",
-                           "link":  "https://www.newsen.com/news_view.php?uid=202611271518446110",
-                           "source":  "newsen.com",
-                           "time":  "11-27 15:36"
-                       },
-                       {
-                           "title":  "47세 노홍철, 암 의심 소견 고백..암 병동서 가족 호출 \"째보니 콜레스...",
-                           "link":  "https://www.starnewskorea.com/star/2026/11/27/2026112714491592924",
-                           "source":  "starnewskorea.com",
-                           "time":  "11-27 15:03"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "인천대-재외동포·다문화가족 60여 명, 미추홀구 용현3동서 연탄 4000장 ...",
@@ -181,6 +167,14 @@
                            "link":  "https://www.ajunews.com/view/20261225133755458",
                            "source":  "ajunews.com",
                            "time":  "12-25 13:42"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "대전 서구, \u0027모두의 점프업 캠퍼스\u0027 학습자 모집…17개 동서 평생교육",
+                           "link":  "https://www.ccdn.co.kr/news/articleView.html?idxno=1119927",
+                           "source":  "ccdn.co.kr",
+                           "time":  "12-27 14:54"
                        }
                    ]
 }

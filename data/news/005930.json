@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "[특징주] 삼성전자 4.6%·SK하이닉스 5.4% 급등 마감(종합)",
-                           "link":  "https://www.yna.co.kr/view/AKR20261127032851008?input=1195m",
-                           "source":  "연합뉴스",
-                           "time":  "11-27 15:53"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "삼성전자 부스 방문한 한성숙 총리",
@@ -599,6 +591,38 @@
                            "link":  "https://isplus.com/article/view/isp202612260031",
                            "source":  "isplus.com",
                            "time":  "12-26 13:33"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "실외기 한 대로 냉난방·온수까지…삼성전자, 가정용 히트펌프 출시",
+                           "link":  "https://www.joongang.co.kr/article/25491067",
+                           "source":  "중앙일보",
+                           "time":  "12-27 15:51"
+                       },
+                       {
+                           "title":  "[단독] 삼성전자 사내 클라우드 해킹…개인정보 1600건 유출",
+                           "link":  "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
+                           "source":  "한겨레",
+                           "time":  "12-27 15:34"
+                       },
+                       {
+                           "title":  "삼성전자 배당 받으려면 28일까지 사야…코스피 수급 시험대",
+                           "link":  "https://www.joongang.co.kr/article/25491054",
+                           "source":  "중앙일보",
+                           "time":  "12-27 15:11"
+                       },
+                       {
+                           "title":  "\u0027배당 막차\u0027 지나면 돈 어디로 갈까…연초 증시 변수는 삼성전자",
+                           "link":  "https://www.mt.co.kr/stock/2026/12/27/2026122710384466845",
+                           "source":  "머니투데이",
+                           "time":  "12-27 15:10"
+                       },
+                       {
+                           "title":  "삼성전자 결산 배당 28일 마감",
+                           "link":  "https://www.straightnews.co.kr/news/articleView.html?idxno=318617",
+                           "source":  "straightnews.co.kr",
+                           "time":  "12-27 15:54"
                        }
                    ]
 }

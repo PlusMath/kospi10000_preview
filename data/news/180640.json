@@ -1,30 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "[분석] 수직계열화·통합 과도기 지원…한진칼, 내부거래 전액 \u0027현금·수...",
-                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=303765",
-                           "source":  "financialpost.co.kr",
-                           "time":  "11-27 17:50"
-                       },
-                       {
-                           "title":  "한진칼 25만7500원…저비용항공사 합병 주주 의견 접수 27일까지",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=241504",
-                           "source":  "job-post.co.kr",
-                           "time":  "11-27 14:20"
-                       },
-                       {
-                           "title":  "[특징주] 한진칼, 장중 25만9000원…52주 신고가",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=412145",
-                           "source":  "vegannews.co.kr",
-                           "time":  "11-27 14:20"
-                       },
-                       {
-                           "title":  "[더벨][이슈 \u0026 보드] 조원태 회장, 최대주주 복귀하면 한진칼 의결권 급...",
-                           "link":  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611241431496840108330",
-                           "source":  "thebell.co.kr",
-                           "time":  "11-27 08:22"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "한진칼 주가 최근 5거래일 상승세 25만원대 마감",
@@ -337,6 +311,14 @@
                            "link":  "https://www.munhwa.com/article/11640589?ref=naver",
                            "source":  "문화일보",
                            "time":  "12-22 20:43"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "[리더십] 조원태, 370억 차입해 한진칼 최대주주 탈환… 통합 대한항공...",
+                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088590",
+                           "source":  "newsclaim.co.kr",
+                           "time":  "12-27 07:36"
                        }
                    ]
 }

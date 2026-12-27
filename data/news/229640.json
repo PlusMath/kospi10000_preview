@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "해저케이블 시장 커진다…LS마린솔루션·LS에코에너지 매수세 몰리네",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508834",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-27 13:36"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "HVDC·해상풍력 수요 커진다…대한전선·LS에코에너지 매수해 볼까",
@@ -147,22 +139,10 @@
                    ],
     "2026-12-24":  [
                        {
-                           "title":  "희토류 반사이익 상한가 찍더니…LS에코에너지 13% 급락[핫종목]",
-                           "link":  "https://www.news1.kr/finance/general-stock/6397929",
-                           "source":  "뉴스1",
-                           "time":  "12-24 14:33"
-                       },
-                       {
-                           "title":  "LS에코에너지 베트남 법인, 20년간 매출 35배 성장… AI·희토류 사업 확...",
-                           "link":  "http://www.biztribune.co.kr/news/articleView.html?idxno=365091",
-                           "source":  "biztribune.co.kr",
-                           "time":  "12-24 20:28"
-                       },
-                       {
-                           "title":  "LS에코에너지 주가 12% 급락…미중 무역휴전에도 美 희토류 조달 규제는...",
-                           "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16308572",
-                           "source":  "topstarnews.net",
-                           "time":  "12-24 14:16"
+                           "title":  "[특징주] LS에코에너지, 희토류 공급난 기대에 상한가 치더니 하루 만에...",
+                           "link":  "https://www.moneystorm.kr/news/articleView.html?idxno=10031",
+                           "source":  "moneystorm.kr",
+                           "time":  "12-24 17:18"
                        }
                    ],
     "2026-12-25":  [
@@ -175,16 +155,30 @@
                    ],
     "2026-12-26":  [
                        {
-                           "title":  "12월 4주차 LS에코에너지 급등 후 44,400원 하락 마감",
-                           "link":  "https://www.joongangenews.com/news/articleView.html?idxno=573558",
-                           "source":  "joongangenews.com",
-                           "time":  "12-26 08:14"
+                           "title":  "LS에코에너지, 베트남 생산법인 AI 데이터센터·희토류 사업 확대",
+                           "link":  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2430121",
+                           "source":  "webeconomy.co.kr",
+                           "time":  "12-26 23:54"
                        },
                        {
                            "title":  "LS에코에너지 13%대 하락…대원전선·LS 오르고 일진전기 보합, 전선주 ...",
                            "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639303",
                            "source":  "cbci.co.kr",
                            "time":  "12-26 08:24"
+                       },
+                       {
+                           "title":  "12월 4주차 LS에코에너지 급등 후 44,400원 하락 마감",
+                           "link":  "https://www.joongangenews.com/news/articleView.html?idxno=573558",
+                           "source":  "joongangenews.com",
+                           "time":  "12-26 08:14"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "희토류주 유니온머티리얼·삼화전자·LS에코에너지 두 자릿수 하락…고...",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639397",
+                           "source":  "cbci.co.kr",
+                           "time":  "12-27 07:26"
                        }
                    ]
 }

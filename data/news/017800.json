@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "[어바웃 현대엘리베이터] 주주환원 드라이브 지속…추가 자산효율화 만...",
-                           "link":  "https://www.bloter.net/news/articleView.html?idxno=679906",
-                           "source":  "bloter.net",
-                           "time":  "11-27 16:57"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "현대엘리베이터, 승강기 업계 첫 자율준수무역거래자 AA등급 획득",
@@ -183,6 +175,14 @@
                            "link":  "https://biz.heraldcorp.com/article/10979617?ref=naver",
                            "source":  "헤럴드경제",
                            "time":  "12-24 11:33"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "현대엘리베이터, 美 스포트라이트 어워즈 ESG 보고서 금상",
+                           "link":  "https://www.dynews.co.kr/news/articleView.html?idxno=880045",
+                           "source":  "dynews.co.kr",
+                           "time":  "12-27 14:26"
                        }
                    ]
 }

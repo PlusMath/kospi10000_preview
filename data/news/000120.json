@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "CJ대한통운, 아시아 사업 성장 탄력…4개국 영업익 두 자릿수↑",
-                           "link":  "https://dealsite.co.kr/articles/173668",
-                           "source":  "dealsite.co.kr",
-                           "time":  "11-27 14:52"
-                       },
-                       {
-                           "title":  "CJ대한통운, UAE·사우디 법인 자본잠식…중동 사업 수익성 회복 과제",
-                           "link":  "https://www.newspim.com/news/view/20261127000387",
-                           "source":  "newspim.com",
-                           "time":  "11-27 11:00"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "CJ대한통운, 인천항에 국내 첫 해상 복합물류센터…\"아시아 허브 겨냥\"",
@@ -311,6 +297,14 @@
                            "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=307776",
                            "source":  "newsquest.co.kr",
                            "time":  "12-24 16:58"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "CJ대한통운, 장애인체육 발전 공로 서울시장 표창",
+                           "link":  "https://www.news1.kr/industry/general-industry/6399306",
+                           "source":  "뉴스1",
+                           "time":  "12-27 10:48"
                        }
                    ]
 }

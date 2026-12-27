@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "\u0027명가 재건\u0027 시동 건 삼성화재…호키·유광우 선봉",
-                           "link":  "http://www.yonhapnewstv.co.kr/news/MYH20261127232841Hlo",
-                           "source":  "연합뉴스TV",
-                           "time":  "11-27 23:29"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "\u0027명가 부활\u0027 꿈꾸는 삼성화재, 1114일 만에 선두…V리그 판도 흔든다",
@@ -413,6 +405,26 @@
                            "link":  "https://sports.khan.co.kr/article/202612251203003?pt=nv",
                            "source":  "sports.khan.co.kr",
                            "time":  "12-25 12:04"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "학위 받으러 중국행… 삼성화재 왕빈 우리카드전 출전 미지수",
+                           "link":  "https://www.joongang.co.kr/article/25491010",
+                           "source":  "중앙일보",
+                           "time":  "12-27 09:00"
+                       },
+                       {
+                           "title":  "삼성화재 이어 KB손보도 英 로이즈 공략 확대…해외로 눈 돌리는 보험업...",
+                           "link":  "https://www.etnews.com/20261227000023",
+                           "source":  "etnews.com",
+                           "time":  "12-27 14:01"
+                       },
+                       {
+                           "title":  "[AI프리뷰] 27일 KOVO 대전 삼성화재-우리카드전, \u0027백업 세터\u0027 이유빈 우...",
+                           "link":  "https://www.newspim.com/news/view/20261226000054",
+                           "source":  "newspim.com",
+                           "time":  "12-27 09:00"
                        }
                    ]
 }

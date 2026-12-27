@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "크래프톤, \u00272026 PMGC\u0027 이스탄불서 개막...\"한국팀 3개 출전\"",
-                           "link":  "http://www.bizwnews.com/news/articleView.html?idxno=153504",
-                           "source":  "bizwnews.com",
-                           "time":  "11-27 22:32"
-                       },
-                       {
-                           "title":  "[게임뉴스] 크래프톤 및 넷이즈게임즈 소식 외",
-                           "link":  "https://www.gamevu.co.kr/news/articleView.html?idxno=62640",
-                           "source":  "gamevu.co.kr",
-                           "time":  "11-27 18:20"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "크래프톤 5민랩, 신작 ‘세계허구관리연맹’ 첫 테스트 참가자 모집[오...",
@@ -483,6 +469,20 @@
                            "link":  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099258",
                            "source":  "shinailbo.co.kr",
                            "time":  "12-26 05:00"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "크래프톤, 올해 투자처 살펴보니…모빌리티부터 AI 데이터센터까지",
+                           "link":  "https://zdnet.co.kr/view/?no=20261227132550",
+                           "source":  "zdnet.co.kr",
+                           "time":  "12-27 14:32"
+                       },
+                       {
+                           "title":  "넥슨·엔씨·크래프톤·넷마블, 신작 공백 메운다..내년 대규모 라인업...",
+                           "link":  "https://kpenews.com/View.aspx?No=4375434",
+                           "source":  "kpenews.com",
+                           "time":  "12-27 14:10"
                        }
                    ]
 }

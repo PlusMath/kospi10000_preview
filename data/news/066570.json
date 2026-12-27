@@ -1,30 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "류재철 LG전자 대표 “휴머노이드 열심히 준비…CES서 관심 기대”",
-                           "link":  "https://www.sedaily.com/article/20119838?ref=naver",
-                           "source":  "서울경제",
-                           "time":  "11-27 13:48"
-                       },
-                       {
-                           "title":  "[솔로이코노미] 1인가구 디자인은 작으면 끝?…LG전자 수상작으로 본 \u0027혼...",
-                           "link":  "http://www.dailypop.kr/news/articleView.html?idxno=105076",
-                           "source":  "dailypop.kr",
-                           "time":  "11-27 14:46"
-                       },
-                       {
-                           "title":  "LG전자 14만4500원…데이터센터 냉각 수주 누적 3조원 넘어",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=241486",
-                           "source":  "job-post.co.kr",
-                           "time":  "11-27 13:58"
-                       },
-                       {
-                           "title":  "첫 수주 앞둔 LG전자 \u0027로봇 관절\u0027…美 관세 \u0027최대 25%\u0027 변수",
-                           "link":  "https://www.newspim.com/news/view/20261127000495",
-                           "source":  "newspim.com",
-                           "time":  "11-27 13:50"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "LG전자 부스 찾은 이재명 대통령",
@@ -683,6 +657,20 @@
                            "link":  "https://www.joongangenews.com/news/articleView.html?idxno=573540",
                            "source":  "joongangenews.com",
                            "time":  "12-26 07:38"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "LG전자, ‘LG 씽큐 프로’ 북미 2500가구 공급…“글로벌 서비스 확대 속...",
+                           "link":  "https://www.munhwa.com/article/11641460?ref=naver",
+                           "source":  "문화일보",
+                           "time":  "12-27 15:05"
+                       },
+                       {
+                           "title":  "LG전자, 북미 2500가구 뚫은 B2B \u0027씽큐 프로\u0027 글로벌로 확장한다",
+                           "link":  "https://www.apnews.kr/news/articleView.html?idxno=3054627",
+                           "source":  "apnews.kr",
+                           "time":  "12-27 15:44"
                        }
                    ]
 }

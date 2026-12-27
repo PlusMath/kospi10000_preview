@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "강원랜드, 룩셈부르크 요리 월드컵서 금3·은1 획득 쾌거",
-                           "link":  "https://www.yna.co.kr/view/AKR20261127139200062?input=1195m",
-                           "source":  "연합뉴스",
-                           "time":  "11-27 16:59"
-                       },
-                       {
-                           "title":  "\u0027카지노까지 바꾼다\u0027…강원랜드, 3년내 AI대전환",
-                           "link":  "https://www.newsis.com/view/NISX20261127_0003886652",
-                           "source":  "뉴시스",
-                           "time":  "11-27 16:57"
-                       },
-                       {
-                           "title":  "강원랜드 등 공공기관장 AI 시대 경영혁신 방향 논의",
-                           "link":  "https://www.kado.net/news/articleView.html?idxno=2087761",
-                           "source":  "kado.net",
-                           "time":  "11-27 20:14"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "강원랜드, AI 경영혁신 본격화…카지노 이용자 보호·지역관광 서비스 ...",
@@ -635,12 +615,6 @@
                            "link":  "https://www.pressian.com/pages/articles/2026122417580279961?utm_source=naver\u0026utm_medium=search",
                            "source":  "pressian.com",
                            "time":  "12-24 18:33"
-                       },
-                       {
-                           "title":  "강원랜드·강원도교육청, 청소년 교육 발전 공동 협력 협약",
-                           "link":  "https://www.pressian.com/pages/articles/2026122417461755171?utm_source=naver\u0026utm_medium=search",
-                           "source":  "pressian.com",
-                           "time":  "12-24 18:49"
                        }
                    ],
     "2026-12-25":  [
@@ -665,10 +639,18 @@
                            "time":  "12-26 09:42"
                        },
                        {
-                           "title":  "강원랜드, \u00272026 배움숲 프로젝트 성과공유회\u0027",
-                           "link":  "http://www.newsmaker.or.kr/news/articleView.html?idxno=188297",
+                           "title":  "강원랜드 임직원 봉사 2만6천 시간…ESG 성과 공유",
+                           "link":  "http://www.newsmaker.or.kr/news/articleView.html?idxno=188286",
                            "source":  "newsmaker.or.kr",
                            "time":  "12-26 09:42"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "김도균 강원랜드 \u00273조 투자\u0027 복합리조트 청사진 재점검, 카지노 의존 낮...",
+                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=455093",
+                           "source":  "businesspost.co.kr",
+                           "time":  "12-27 06:02"
                        }
                    ]
 }

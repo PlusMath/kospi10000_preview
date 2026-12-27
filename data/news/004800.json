@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "[반론보도] \u0027「정의의 사도인가, 사익 추구인가-①」 베일 벗는 \u0027효성 형...",
-                           "link":  "https://www.newsian.co.kr/news/articleView.html?idxno=102153",
-                           "source":  "newsian.co.kr",
-                           "time":  "11-27 17:18"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "방산·에너지 계열사가 끌었다…한화·효성 주가 \u0027점프\u0027",
@@ -327,6 +319,14 @@
                            "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=308700",
                            "source":  "financialpost.co.kr",
                            "time":  "12-26 07:00"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "조석래 효성 명예회장 사망 의혹 수사 확대…서울대병원 의료진 추가 입...",
+                           "link":  "https://magazine.hankyung.com/business/article/202612274002b",
+                           "source":  "magazine.hankyung.com",
+                           "time":  "12-27 15:20"
                        }
                    ]
 }

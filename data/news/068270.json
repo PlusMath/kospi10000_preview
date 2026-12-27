@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "아주대 찾은 서정진 셀트리온 회장…\"AI 시대, 창의력이 경쟁력\"",
-                           "link":  "https://www.news1.kr/local/gyeonggi/6368943",
-                           "source":  "뉴스1",
-                           "time":  "11-27 19:59"
-                       },
-                       {
-                           "title":  "셀트리온, JSIBD서 램시마SC 일본 임상 3상 44주 치료 지속성 확인…\"현...",
-                           "link":  "http://www.thefirstmedia.net/news/articleView.html?idxno=215008",
-                           "source":  "thefirstmedia.net",
-                           "time":  "11-27 22:48"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "11월 4주차 셀트리온 주가 22만원대 안착",
@@ -551,6 +537,26 @@
                            "link":  "https://www.joongangenews.com/news/articleView.html?idxno=573545",
                            "source":  "joongangenews.com",
                            "time":  "12-26 07:48"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "[특별기획] 셀트리온 5000억 투자…예산군 경제 \u0027점프 업!\u0027",
+                           "link":  "https://www.goodmorningcc.com/news/articleView.html?idxno=458374",
+                           "source":  "goodmorningcc.com",
+                           "time":  "12-27 14:00"
+                       },
+                       {
+                           "title":  "셀트리온, 비만 신약 개발 박차... 체중 감량에 근손실까지 잡을까",
+                           "link":  "https://www.ggilbo.com/news/articleView.html?idxno=1201244",
+                           "source":  "ggilbo.com",
+                           "time":  "12-27 13:16"
+                       },
+                       {
+                           "title":  "셀트리온, 램시마 액상 제형 호주 허가…유럽 이어 시장 확대",
+                           "link":  "https://www.medicopharma.co.kr/news/articleView.html?idxno=71100",
+                           "source":  "medicopharma.co.kr",
+                           "time":  "12-27 08:00"
                        }
                    ]
 }

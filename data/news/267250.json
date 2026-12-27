@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "HD현대 탓하다 완패…방사청 소송 또 도마에",
-                           "link":  "https://biz.sbs.co.kr/article_hub/20000349400?division=NAVER",
-                           "source":  "biz.sbs.co.kr",
-                           "time":  "11-27 15:44"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "[Up \u0026 Down] HD현대 정기선, 엇갈린 평가 \"또 세습 vs 책임 경영\"",
@@ -221,6 +213,20 @@
                            "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=308851",
                            "source":  "financialpost.co.kr",
                            "time":  "12-26 07:00"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "정기선號 HD현대, 내년에도 조선 영토 넓힌다…인도에선 투자 조건 제시",
+                           "link":  "https://www.newsis.com/view/NISX20261227_0003924781",
+                           "source":  "뉴시스",
+                           "time":  "12-27 14:06"
+                       },
+                       {
+                           "title":  "HD현대 정기선·코오롱 이규호…젊은 오너가 회장·부회장 100명 돌파",
+                           "link":  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099534",
+                           "source":  "shinailbo.co.kr",
+                           "time":  "12-27 13:40"
                        }
                    ]
 }

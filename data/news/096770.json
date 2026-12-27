@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "\u0027전력통\u0027 정승일·\u0027재무통\u0027 강동수 쌍두마차 출격…SK이노베이션, AI 전...",
-                           "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=306047",
-                           "source":  "newsquest.co.kr",
-                           "time":  "11-27 16:52"
-                       },
-                       {
-                           "title":  "브렌트유 100달러 눈앞…SK이노베이션·GS 정유주에 볕드나",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508979",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-27 16:44"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "SK온·SK이노베이션, 헝가리서 발달장애인 음악축제 3년째 열어",
@@ -267,12 +253,14 @@
                            "link":  "https://www.newsis.com/view/NISX20261224_0003923472",
                            "source":  "뉴시스",
                            "time":  "12-25 14:00"
-                       },
+                       }
+                   ],
+    "2026-12-26":  [
                        {
-                           "title":  "[주간 브리핑 12.25] SK이노베이션, SKIET 흡수합병 승인…분리막 투자 ...",
-                           "link":  "https://www.koreaittimes.com/news/articleView.html?idxno=160540",
-                           "source":  "koreaittimes.com",
-                           "time":  "12-25 12:36"
+                           "title":  "SKIET, 2000억 차입금 만기 연장…SK이노베이션 합병 이후로",
+                           "link":  "https://sateconomy.co.kr/news/view/1065619006680385",
+                           "source":  "sateconomy.co.kr",
+                           "time":  "12-26 22:18"
                        }
                    ]
 }

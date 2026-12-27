@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "한화시스템, 나토 품질인증 획득…유럽 방산시장 공략 추진",
-                           "link":  "http://www.yonhapnewstv.co.kr/news/AKR20261127153914ods",
-                           "source":  "연합뉴스TV",
-                           "time":  "11-27 15:40"
-                       },
-                       {
-                           "title":  "한화시스템, NATO 품질인증 확보",
-                           "link":  "https://www.thelec.kr/news/articleView.html?idxno=66024",
-                           "source":  "thelec.kr",
-                           "time":  "11-27 15:58"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "K-방산, 성능 넘어 품질 경쟁…한화시스템 나토 인증 확보",
@@ -257,6 +243,14 @@
                            "link":  "https://www.newsis.com/view/NISX20261223_0003921460",
                            "source":  "뉴시스",
                            "time":  "12-23 15:31"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "전작권 전환에 K방산 특수 기대… 한화시스템·LIG 최대 수혜 전망",
+                           "link":  "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010524",
+                           "source":  "asiatoday.co.kr",
+                           "time":  "12-27 12:40"
                        }
                    ]
 }

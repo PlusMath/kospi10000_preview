@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "현대모비스, 해외 사업 다각화 속도…미래차 부품 중심 성장 기반 확충",
-                           "link":  "https://www.wikileaks-kr.org/news/articleView.html?idxno=195402",
-                           "source":  "wikileaks-kr.org",
-                           "time":  "11-27 17:18"
-                       },
-                       {
-                           "title":  "포스코·SK·현대모비스 등 상생 앞장…공정위, 공정거래협약·연동 우수...",
-                           "link":  "https://www.pointe.co.kr/news/articleView.html?idxno=88577",
-                           "source":  "pointe.co.kr",
-                           "time":  "11-27 17:00"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "6000억 매각에 \u0027최대 4조\u0027 부담…현대모비스 딜레마",
@@ -601,6 +587,32 @@
                            "link":  "https://www.joongangenews.com/news/articleView.html?idxno=573550",
                            "source":  "joongangenews.com",
                            "time":  "12-26 08:06"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "[프로농구 서울전적] 현대모비스 86-79 SK",
+                           "link":  "https://www.yna.co.kr/view/AKR20261227043100007?input=1195m",
+                           "source":  "연합뉴스",
+                           "time":  "12-27 15:56"
+                       },
+                       {
+                           "title":  "베즐리 역대급 버저비터! 현대모비스, 3점포 앞세워 SK 제압",
+                           "link":  "http://www.rookie.co.kr/news/articleView.html?idxno=133332",
+                           "source":  "rookie.co.kr",
+                           "time":  "12-27 15:58"
+                       },
+                       {
+                           "title":  "‘3점슛 14방 적중’ 고른 활약 펼친 현대모비스, SK 제압하고 연패 탈출",
+                           "link":  "https://m.sports.naver.com/basketball/article/065/0000306925",
+                           "source":  "sports.naver.com",
+                           "time":  "12-27 15:59"
+                       },
+                       {
+                           "title":  "[BK 리뷰] ‘베즐리 더블 더블 \u0026 스펠맨 현대모비스 여정 마무리’ 현대...",
+                           "link":  "https://basketkorea.com/news/newsview.php?ncode=1065594343724138",
+                           "source":  "basketkorea.com",
+                           "time":  "12-27 15:56"
                        }
                    ]
 }

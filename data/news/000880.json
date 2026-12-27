@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "[김동선의 뉴한화] 타임월드 못 판 갤러리아…명품관 재건축 \u0027재원 숙제...",
-                           "link":  "https://www.bloter.net/news/articleView.html?idxno=679879",
-                           "source":  "bloter.net",
-                           "time":  "11-27 16:00"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "유럽은 8조 원대 CV90 공동 구매, 한화·KAI는 현지 생산 협력…달라진 ...",
@@ -269,6 +261,20 @@
                            "link":  "https://www.mydaily.co.kr/page/view/2026122611270988023",
                            "source":  "mydaily.co.kr",
                            "time":  "12-26 13:32"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "[MLB] 한화 출신 와이스 낙제점, 美 매체 \"휴스턴 기대에 못 미쳐\"",
+                           "link":  "https://www.newspim.com/news/view/20261227000076",
+                           "source":  "newspim.com",
+                           "time":  "12-27 14:42"
+                       },
+                       {
+                           "title":  "\u0027차라리 한화 왔다면\u0027 한국행 소문만 무성했는데, 최악 평가 \"끔찍해\"",
+                           "link":  "https://www.sportschosun.com/baseball/2026-12-27/202612270100154510011626",
+                           "source":  "sportschosun.com",
+                           "time":  "12-27 14:21"
                        }
                    ]
 }

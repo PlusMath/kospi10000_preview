@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "노조미네트웍스·포스코DX, 인텔리전트 팩토리 보안 강화 \u0027협력\u0027",
-                           "link":  "https://www.datanet.co.kr/news/articleView.html?idxno=300655",
-                           "source":  "datanet.co.kr",
-                           "time":  "11-27 17:48"
-                       },
-                       {
-                           "title":  "[중화학노트] 포스코DX, AX 해커톤 시즌 2 개최 外",
-                           "link":  "https://news.dealsitetv.com/articles/179247",
-                           "source":  "dealsitetv.com",
-                           "time":  "11-27 10:10"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "포스코DX·노조미네트웍스, 산업설비 보안 기술 협력",
@@ -135,6 +121,14 @@
                            "link":  "https://www.chosun.com/economy/tech_it/2026/12/24/WZI4EYOQQVEAXLAKZYB6IFRCBU/?utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=naver-news",
                            "source":  "조선일보",
                            "time":  "12-24 00:35"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "포스코엠텍 4%대 내림·포스코DX 2%대 오름…포스코 그룹주 희비 엇갈려...",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639419",
+                           "source":  "cbci.co.kr",
+                           "time":  "12-27 12:00"
                        }
                    ]
 }

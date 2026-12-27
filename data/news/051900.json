@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "LG생활건강, ‘올해의 상생기업’ 국무총리 표창 수상",
-                           "link":  "https://www.segye.com/newsView/20261127506091?OutUrl=naver",
-                           "source":  "세계일보",
-                           "time":  "11-27 21:31"
-                       },
-                       {
-                           "title":  "[유통 브리프] LG생활건강, LF, 롯데멤버스, 삼양식품",
-                           "link":  "https://www.econovill.com/news/articleView.html?idxno=758766",
-                           "source":  "econovill.com",
-                           "time":  "11-27 18:04"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "LG생활건강, 올해의 상생기업 선정…국무총리 표창 수상",
@@ -255,6 +241,26 @@
                            "link":  "https://www.energy-news.co.kr/news/articleView.html?idxno=230877",
                            "source":  "energy-news.co.kr",
                            "time":  "12-24 12:46"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "\"양치하면 색이 변한다\"…LG생활건강, 해리포터 협업 에디션 출시",
+                           "link":  "https://www.newsis.com/view/NISX20261227_0003924613",
+                           "source":  "뉴시스",
+                           "time":  "12-27 10:17"
+                       },
+                       {
+                           "title":  "[잘먹잘살+]CU·갤러리아百· 롯데百·LG생활건강",
+                           "link":  "https://www.businessplus.kr/news/articleView.html?idxno=122106",
+                           "source":  "businessplus.kr",
+                           "time":  "12-27 15:40"
+                       },
+                       {
+                           "title":  "LG생활건강, ‘해리포터’ 그리핀도르 핸드크림·슬리데린 치약",
+                           "link":  "https://www.metroseoul.co.kr/article/20261227500238",
+                           "source":  "metroseoul.co.kr",
+                           "time":  "12-27 13:18"
                        }
                    ]
 }

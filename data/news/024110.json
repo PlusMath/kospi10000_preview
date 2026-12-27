@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "IBK기업은행, 본점에 \u0027AI 실험실\u0027…직원이 직접 서비스 개발",
-                           "link":  "http://www.choicenews.co.kr/news/articleView.html?idxno=173570",
-                           "source":  "choicenews.co.kr",
-                           "time":  "11-27 15:58"
-                       },
-                       {
-                           "title":  "[금융 브리핑] 우리은행·KB국민은행·IBK기업은행",
-                           "link":  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92042",
-                           "source":  "niceeconomy.co.kr",
-                           "time":  "11-27 15:40"
-                       },
-                       {
-                           "title":  "행내 AI 에이전트 \u0027제니코드\u0027 활용…기업은행, \u0027IBK AI 실험실\u0027 문 열었...",
-                           "link":  "https://www.pointe.co.kr/news/articleView.html?idxno=88570",
-                           "source":  "pointe.co.kr",
-                           "time":  "11-27 15:56"
-                       },
-                       {
-                           "title":  "IBK기업은행, 최대 1000만원 중금리 생활안정대출 선보여",
-                           "link":  "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89429",
-                           "source":  "ekoreanews.co.kr",
-                           "time":  "11-27 15:54"
-                       },
-                       {
-                           "title":  "금융위, 지역재투자 평가 발표…기업은행 등 7곳 \u0027최우수\u0027",
-                           "link":  "http://www.newsprime.co.kr/news/article.html?no=756861",
-                           "source":  "newsprime.co.kr",
-                           "time":  "11-27 15:18"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "IBK기업은행, 직원 주도 AI 개발 공간 \u0027IBK AI 실험실\u0027 개소",
@@ -399,6 +367,14 @@
                            "link":  "http://www.bizwnews.com/news/articleView.html?idxno=156491",
                            "source":  "bizwnews.com",
                            "time":  "12-26 04:20"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "여자배구 한국도로공사, IBK기업은행 완파하고 4연승",
+                           "link":  "https://www.imaeil.com/page/view/2026122712394594299",
+                           "source":  "imaeil.com",
+                           "time":  "12-27 12:40"
                        }
                    ]
 }

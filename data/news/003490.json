@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "특성화지방대학(글로컬대학), 대한항공 현직 기장 초청 미래 항공산업 ...",
-                           "link":  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065591403204741",
-                           "source":  "megaeconomy.co.kr",
-                           "time":  "11-27 15:22"
-                       },
-                       {
-                           "title":  "대한항공 3만원선 회복…4분기 화물 성수기 공급 조정",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=241561",
-                           "source":  "job-post.co.kr",
-                           "time":  "11-27 15:04"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "대한항공, KB손해보험에 3-1 승리…네 세트 중 세 세트 듀스",
@@ -719,6 +705,26 @@
                            "link":  "https://www.insight.co.kr/news/587560",
                            "source":  "insight.co.kr",
                            "time":  "12-26 14:30"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "대한항공, 통합 원년 국내외 브랜드 평가 순위 상승",
+                           "link":  "http://www.yonhapnewstv.co.kr/news/AKR20261227093506BWS",
+                           "source":  "연합뉴스TV",
+                           "time":  "12-27 09:36"
+                       },
+                       {
+                           "title":  "대한항공·인천공항, 브랜드 평가 나란히 \u0027톱10\u0027…글로벌 경쟁력도 강화",
+                           "link":  "https://www.asiatime.co.kr/article/20261227500024",
+                           "source":  "asiatime.co.kr",
+                           "time":  "12-27 10:32"
+                       },
+                       {
+                           "title":  "[리더십] 조원태, 370억 차입해 한진칼 최대주주 탈환… 통합 대한항공...",
+                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088590",
+                           "source":  "newsclaim.co.kr",
+                           "time":  "12-27 07:36"
                        }
                    ]
 }

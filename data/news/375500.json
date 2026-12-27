@@ -1,30 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "DL이앤씨, 부산 ‘e편한세상 센텀 리버루체’ 이달 분양",
-                           "link":  "https://biz.chosun.com/real_estate/real_estate_general/2026/11/27/CBXZ3MLZLBBR3PEHINJK6CCPWU/?utm_source=naver\u0026utm_medium=original\u0026utm_campaign=biz",
-                           "source":  "조선비즈",
-                           "time":  "11-27 16:02"
-                       },
-                       {
-                           "title":  "[공시] DL이앤씨, 평택고덕 1995가구 공공주택 건설 맡는다",
-                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=303692",
-                           "source":  "financialpost.co.kr",
-                           "time":  "11-27 14:40"
-                       },
-                       {
-                           "title":  "[특징주] DL이앤씨 공공주택 수주…장중 4만5000원 돌파",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=412157",
-                           "source":  "vegannews.co.kr",
-                           "time":  "11-27 14:46"
-                       },
-                       {
-                           "title":  "GS건설·대우건설·DL이앤씨 등 건설주 \u0027장중 급등\u0027...이슈는?",
-                           "link":  "http://www.choicenews.co.kr/news/articleView.html?idxno=173569",
-                           "source":  "choicenews.co.kr",
-                           "time":  "11-27 14:18"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "이해욱 DL그룹 회장, DL이앤씨 플랜트 설계실 직원 400명 심야 소집",
@@ -555,10 +529,24 @@
                            "time":  "12-26 08:58"
                        },
                        {
+                           "title":  "DL이앤씨 플랜트 정상화 과정 부족함 인정",
+                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088539",
+                           "source":  "newsclaim.co.kr",
+                           "time":  "12-26 23:36"
+                       },
+                       {
                            "title":  "DL이앤씨 \u0027아킬레스건\u0027 된 플랜트사업…대표가 직접 챙긴다",
                            "link":  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451338",
                            "source":  "einfomax.co.kr",
                            "time":  "12-26 08:02"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "DL이앤씨, 김포 데이터센터 5744억 증액…플랜트 공백 메우나",
+                           "link":  "https://www.bloter.net/news/articleView.html?idxno=682440",
+                           "source":  "bloter.net",
+                           "time":  "12-27 07:30"
                        }
                    ]
 }

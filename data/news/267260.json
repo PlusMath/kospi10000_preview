@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "\u0027현지화 없는 수출\u0027 중동 줄이고 유럽 키운다더니…HD현대일렉트릭, 유...",
-                           "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=306012",
-                           "source":  "newsquest.co.kr",
-                           "time":  "11-27 14:46"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "미국 발전주 상승세 번졌다…HD현대일렉트릭·효성중공업· 일진전기 수...",
@@ -385,6 +377,14 @@
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517923",
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-25 17:14"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "제룡전기·비츠로테크 1%대 내림…전력기기주 약세 우위, HD현대일렉트릭...",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639390",
+                           "source":  "cbci.co.kr",
+                           "time":  "12-27 12:50"
                        }
                    ]
 }

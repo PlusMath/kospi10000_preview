@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "영주 가흥동에 29층 새 아파트···두산 \u0027트리븐 가흥\u0027 분양 돌입",
-                           "link":  "https://www.smartbizn.com/news/articleView.html?idxno=160884",
-                           "source":  "smartbizn.com",
-                           "time":  "11-27 15:06"
-                       },
-                       {
-                           "title":  "두산, 8439억 들여 을지로 복귀…반도체·사옥에 4조 투자",
-                           "link":  "https://bizhankook.com/articles/doosan-returns-to-euljiro-investment.html",
-                           "source":  "bizhankook.com",
-                           "time":  "11-27 15:04"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "\u0027두산 잔류\u0027 양의지 \"남는다는 생각뿐…우승 기쁨 다시 느끼고파\"",
@@ -351,6 +337,14 @@
                            "link":  "https://www.newsis.com/view/NISX20261226_0003924286",
                            "source":  "뉴시스",
                            "time":  "12-26 11:38"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "LG 트윈스, FA 박동원 보상선수로 두산 내야수 박지훈 지명",
+                           "link":  "http://www.yonhapnewstv.co.kr/news/AKR20261227145700Yrq",
+                           "source":  "연합뉴스TV",
+                           "time":  "12-27 14:57"
                        }
                    ]
 }

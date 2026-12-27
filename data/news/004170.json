@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "[부산소식]신세계 센텀시티, 홀리데이 마켓 개최 등",
-                           "link":  "https://www.newsis.com/view/NISX20261127_0003886348",
-                           "source":  "뉴시스",
-                           "time":  "11-27 14:39"
-                       },
-                       {
-                           "title":  "SCK 신동우 신세계·스타벅스 격변 모두 경험했다 : 경쟁 격화, 고정비·...",
-                           "link":  "https://www.huffingtonpost.kr/article/262476",
-                           "source":  "huffingtonpost.kr",
-                           "time":  "11-27 15:46"
-                       },
-                       {
-                           "title":  "신세계 센텀, 홀리데이 마켓 개장…수익금은 수영강 \u0027빛\u0027으로",
-                           "link":  "https://www.nocutnews.co.kr/news/6613738?utm_source=naver\u0026utm_medium=article\u0026utm_campaign=20261127144138",
-                           "source":  "nocutnews.co.kr",
-                           "time":  "11-27 14:42"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "신세계 센텀시티, \u0027홀리데이 마켓\u0027으로 크리스마스 콘텐츠 확대",
@@ -421,6 +401,14 @@
                            "link":  "https://www.yeongnam.com/web/view.php?key=20261226021268986",
                            "source":  "yeongnam.com",
                            "time":  "12-26 10:08"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "롯데·신세계·현대, 28일부터 설 선물 사전 예약 개시",
+                           "link":  "http://www.newstomato.com/ReadNews.aspx?no=1325432\u0026inflow=N",
+                           "source":  "newstomato.com",
+                           "time":  "12-27 14:36"
                        }
                    ]
 }

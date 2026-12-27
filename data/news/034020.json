@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "두산에너빌리티, \u0027트리븐 가흥\u0027 27일 견본주택 개관",
-                           "link":  "https://www.fnnews.com/news/202611271723392567",
-                           "source":  "파이낸셜뉴스",
-                           "time":  "11-27 17:58"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "11월 4주차 두산에너빌리티 주가 급등 마감",
@@ -457,6 +449,14 @@
                            "link":  "https://www.joongangenews.com/news/articleView.html?idxno=573536",
                            "source":  "joongangenews.com",
                            "time":  "12-26 07:34"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "두산에너빌리티, 하이창원 지분 25% 1년여 만에 되찾은 이유",
+                           "link":  "https://www.bloter.net/news/articleView.html?idxno=682216",
+                           "source":  "bloter.net",
+                           "time":  "12-27 08:00"
                        }
                    ]
 }

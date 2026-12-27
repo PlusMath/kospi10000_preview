@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "LG유플러스-현대차기아 로보틱스랩, 로봇 운행 환경서 5G SA 기술 안정성...",
-                           "link":  "https://www.100ssd.co.kr/news/articleView.html?idxno=214865",
-                           "source":  "100ssd.co.kr",
-                           "time":  "11-27 15:08"
-                       },
-                       {
-                           "title":  "LG유플러스, 로봇전용 5G SA통신으로 피지컬AI시장 공략한다",
-                           "link":  "https://www.catchnews.kr/news/articleView.html?idxno=131092",
-                           "source":  "catchnews.kr",
-                           "time":  "11-27 15:55"
-                       },
-                       {
-                           "title":  "LG유플러스, 배송로봇에 5G SA 적용...연내 상용화 추진",
-                           "link":  "https://hbnpress.com/news/view/1065593594993384",
-                           "source":  "hbnpress.com",
-                           "time":  "11-27 15:16"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "배송 로봇에도 통신 \u0027전용차로\u0027...LG유플러스, 현대차·기아와 길 냈다",
@@ -423,6 +403,26 @@
                            "link":  "https://www.theguru.co.kr/news/article.html?no=111545",
                            "source":  "theguru.co.kr",
                            "time":  "12-26 00:02"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "LG유플러스, 피클과 AI 에이전트 혁신한다…\"클라우드부터 커머스까지 ...",
+                           "link":  "http://www.bizwnews.com/news/articleView.html?idxno=156121",
+                           "source":  "bizwnews.com",
+                           "time":  "12-27 11:12"
+                       },
+                       {
+                           "title":  "위치 확인부터 유해 이미지 감지까지… LG유플러스 키즈폰 \u0027무너폰3\u0027 가...",
+                           "link":  "https://www.ggilbo.com/news/articleView.html?idxno=1201107",
+                           "source":  "ggilbo.com",
+                           "time":  "12-27 10:20"
+                       },
+                       {
+                           "title":  "LG유플러스, CTO 조직 인재 수혈…AX·플랫폼 역량 강화 포석",
+                           "link":  "https://www.newsway.co.kr/news/view?ud=2026122412092565162",
+                           "source":  "newsway.co.kr",
+                           "time":  "12-27 07:10"
                        }
                    ]
 }

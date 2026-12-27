@@ -1,30 +1,4 @@
 ﻿{
-    "2026-11-27":  [
-                       {
-                           "title":  "KB금융, \u00272026 올해의 상생기업대상\u0027 대통령표창 수상",
-                           "link":  "https://view.asiae.co.kr/article/2026112714512867132",
-                           "source":  "아시아경제",
-                           "time":  "11-27 14:51"
-                       },
-                       {
-                           "title":  "KB금융, 중소기업·소상공인 금융 지원 활동 지속",
-                           "link":  "https://www.datasom.co.kr/news/articleView.html?idxno=211030",
-                           "source":  "datasom.co.kr",
-                           "time":  "11-27 15:14"
-                       },
-                       {
-                           "title":  "\"국민투표 50% 반영 관문 넘은 민간 금융사 유일\"… KB금융그룹, 상생기...",
-                           "link":  "http://www.dailysmart.co.kr/news/articleView.html?idxno=133279",
-                           "source":  "dailysmart.co.kr",
-                           "time":  "11-27 15:18"
-                       },
-                       {
-                           "title":  "[수상 소식] KB금융 대통령표창·현대백화점그룹 감사패·수상한미약품...",
-                           "link":  "http://www.dailypop.kr/news/articleView.html?idxno=105137",
-                           "source":  "dailypop.kr",
-                           "time":  "11-27 15:16"
-                       }
-                   ],
     "2026-11-28":  [
                        {
                            "title":  "KB금융, \u0027올해의 상생기업대상\u0027 대통령표창 수상",
@@ -423,6 +397,20 @@
                            "link":  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451347",
                            "source":  "einfomax.co.kr",
                            "time":  "12-26 09:02"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "KB금융, 내년 생산적금융 17.2조 공급",
+                           "link":  "https://www.sedaily.com/article/20131301?ref=naver",
+                           "source":  "서울경제",
+                           "time":  "12-27 15:44"
+                       },
+                       {
+                           "title":  "[이재근號 KB금융, 새 권력지도를 그리다①] 이재근 회장, 자신이 거쳐온...",
+                           "link":  "http://www.smarttimes.co.kr/news/articleView.html?idxno=51756",
+                           "source":  "smarttimes.co.kr",
+                           "time":  "12-27 14:16"
                        }
                    ]
 }
