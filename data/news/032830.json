@@ -1,30 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "[농구] 삼성생명, 신한은행 74-64 제압하고 공동 선두… 이해란 21점 폭...",
-                           "link":  "https://www.newscj.com/news/articleView.html?idxno=3452848",
-                           "source":  "newscj.com",
-                           "time":  "11-28 11:40"
-                       },
-                       {
-                           "title":  "삼성생명 홍원학號 3년차…순익 85% 성장, 다음 무대는 해외",
-                           "link":  "http://www.press9.kr/news/articleView.html?idxno=87165",
-                           "source":  "press9.kr",
-                           "time":  "11-28 09:00"
-                       },
-                       {
-                           "title":  "엄마도 오빠도 못 해본 1라운드 지명…삼성생명 ‘루키 데이’에서 만난...",
-                           "link":  "https://m.sports.naver.com/basketball/article/065/0000305315",
-                           "source":  "sports.naver.com",
-                           "time":  "11-28 08:03"
-                       },
-                       {
-                           "title":  "‘공동 1위’ 삼성생명, 팀 분위기부터 남다르네…강유림 “책임감 나눠...",
-                           "link":  "https://www.sportsworldi.com/newsView/20261128500662",
-                           "source":  "sportsworldi.com",
-                           "time":  "11-28 08:02"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "[BK 프리뷰] ‘설욕 다짐’ BNK vs ‘단독 선두 도전’ 삼성생명",
@@ -247,6 +221,26 @@
                            "link":  "http://www.4th.kr/news/articleView.html?idxno=2124979",
                            "source":  "4th.kr",
                            "time":  "12-27 15:10"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "\"보험료 더 받고 보험금 덜 주고\"…삼성생명, 부당영업 무더기 적발",
+                           "link":  "https://news.tf.co.kr/read/economy/2406109.htm",
+                           "source":  "tf.co.kr",
+                           "time":  "12-28 15:43"
+                       },
+                       {
+                           "title":  "한미반도체, 임직원 삼성생명 암보험 전액 지원",
+                           "link":  "https://zdnet.co.kr/view/?no=20261228152856",
+                           "source":  "zdnet.co.kr",
+                           "time":  "12-28 15:34"
+                       },
+                       {
+                           "title":  "여자프로농구 오늘(28일) 경기 일정…하나은행 VS 삼성생명",
+                           "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16311903",
+                           "source":  "topstarnews.net",
+                           "time":  "12-28 15:30"
                        }
                    ]
 }

@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "‘600억대 주식 보너스’…한미반도체 직원들, 연말 기다리는 이유[중기...",
-                           "link":  "https://biz.heraldcorp.com/article/10951359?ref=naver",
-                           "source":  "헤럴드경제",
-                           "time":  "11-28 08:31"
-                       },
-                       {
-                           "title":  "11월 4주차 한미반도체 주가 급등락 속 16만원대 마감",
-                           "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16288343",
-                           "source":  "topstarnews.net",
-                           "time":  "11-28 12:30"
-                       },
-                       {
-                           "title":  "폭락분 되찾은 메모리주, 안심은 아직… 한미반도체·장비주도 시험대",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509080",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-28 06:50"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "HD현대마린 공매도 비중 36.73%…한미반도체 1천401억원",
@@ -443,6 +423,26 @@
                            "link":  "https://www.joongangenews.com/news/articleView.html?idxno=573580",
                            "source":  "joongangenews.com",
                            "time":  "12-26 09:28"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "한미반도체, 임직원에 최고 수준 삼성생명 암보험 전액 지원",
+                           "link":  "https://www.news1.kr/industry/general-industry/6400305",
+                           "source":  "뉴스1",
+                           "time":  "12-28 14:10"
+                       },
+                       {
+                           "title":  "한미반도체 15만9000원…1월 미국서 TC본더 전략 설명",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248105",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 14:14"
+                       },
+                       {
+                           "title":  "한미반도체, CES 2027서 HBM4 TC본더 앞세운다",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309051",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-28 13:24"
                        }
                    ]
 }

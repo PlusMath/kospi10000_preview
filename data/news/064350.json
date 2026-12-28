@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "드론이 바꾼 장갑차 생존 공식…한화·현대로템, K2·레드백으로 국제 ...",
-                           "link":  "https://www.g-enews.com/view.php?ud=202611280807467071fbbec65dfb_1",
-                           "source":  "g-enews.com",
-                           "time":  "11-28 08:12"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "무주 현대로템 기지 길 텄다…산지전용 규제 완화 조례 통과",
@@ -477,6 +469,26 @@
                            "link":  "https://www.g-enews.com/view.php?ud=202612261732517756fbbec65dfb_1",
                            "source":  "g-enews.com",
                            "time":  "12-27 03:46"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "현대로템, 해병대에 첫 K2 전차 공급…“2030년까지 3700억 규모”",
+                           "link":  "https://www.sedaily.com/article/20131667?ref=naver",
+                           "source":  "서울경제",
+                           "time":  "12-28 14:54"
+                       },
+                       {
+                           "title":  "군용 \u0027로봇개\u0027 수주전 가열…현대로템·LIG D\u0026A에 스타트업 도전장",
+                           "link":  "https://www.dailian.co.kr/news/view/1732712/?sc=Naver",
+                           "source":  "dailian.co.kr",
+                           "time":  "12-28 15:49"
+                       },
+                       {
+                           "title":  "해병대도 K2 도입한다…현대로템, 일주일 새 5866억 수주",
+                           "link":  "https://www.sisajournal.com/news/articleView.html?idxno=398946",
+                           "source":  "sisajournal.com",
+                           "time":  "12-28 15:49"
                        }
                    ]
 }

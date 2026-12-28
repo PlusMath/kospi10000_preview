@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "\"고점인지 따질 시간에 그냥 사라\"…S\u0026P500·나스닥100 장기투자 조언",
-                           "link":  "https://www.newsis.com/view/NISX20261128_0003887027",
-                           "source":  "뉴시스",
-                           "time":  "11-28 10:30"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "\"내년 S\u0026P500, 8900까지 상승 가능성\"",
@@ -135,6 +127,20 @@
                            "link":  "https://biz.heraldcorp.com/article/10979929?ref=naver",
                            "source":  "헤럴드경제",
                            "time":  "12-27 14:57"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "[ETF 특징주] KRE 증시 반등에도 소외...S\u0026P500 대비 \u0027사상 최저\u0027",
+                           "link":  "https://www.newspim.com/news/view/20261228000922",
+                           "source":  "newspim.com",
+                           "time":  "12-28 15:50"
+                       },
+                       {
+                           "title":  "미래에셋운용, \u0027미국 3대 지수 액티브 ETF\u0027 상장…S\u0026P500·나스닥·배당...",
+                           "link":  "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003\u0026news_seq_no=5238622",
+                           "source":  "mbn.mk.co.kr",
+                           "time":  "12-28 14:31"
                        }
                    ]
 }

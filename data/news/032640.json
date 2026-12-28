@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "배송 로봇에도 통신 \u0027전용차로\u0027...LG유플러스, 현대차·기아와 길 냈다",
-                           "link":  "https://www.insight.co.kr/news/583875",
-                           "source":  "insight.co.kr",
-                           "time":  "11-28 13:04"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "LG유플러스, 5G SA 전국 상용화…통신 품질 높인다",
@@ -423,6 +415,14 @@
                            "link":  "https://www.newsway.co.kr/news/view?ud=2026122412092565162",
                            "source":  "newsway.co.kr",
                            "time":  "12-27 07:10"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "LG유플러스, 부산 방문인구 분석",
+                           "link":  "https://www.kfenews.co.kr/news/articleView.html?idxno=670777",
+                           "source":  "kfenews.co.kr",
+                           "time":  "12-28 15:58"
                        }
                    ]
 }

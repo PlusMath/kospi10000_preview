@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "KBI메탈·대한전선 등 전선주 강세…주말 지나 향후 흐름 주목",
-                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=631529",
-                           "source":  "cbci.co.kr",
-                           "time":  "11-28 08:18"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "LS전선·대한전선, 카타르 1.1조 전력·용수 인프라 사업 올라탔다",
@@ -285,6 +277,32 @@
                            "link":  "https://www.segye.com/newsView/20261227501666?OutUrl=naver",
                            "source":  "세계일보",
                            "time":  "12-27 09:32"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "수주잔고 4.3조 쌓은 대한전선…올해 영업익 2천억 넘어서나",
+                           "link":  "https://www.newsis.com/view/NISX20261228_0003925740",
+                           "source":  "뉴시스",
+                           "time":  "12-28 11:49"
+                       },
+                       {
+                           "title":  "[숫자로 보는 기업 실체] 대한전선, 9개월 만에 작년 영업이익 초과 달...",
+                           "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=307834",
+                           "source":  "newsquest.co.kr",
+                           "time":  "12-28 15:10"
+                       },
+                       {
+                           "title":  "대한전선 2만350원…전력망 수주잔고 4조원대",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248159",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 14:48"
+                       },
+                       {
+                           "title":  "[더벨][대한전선 스텝업] 해상풍력 외부망 첫 수주, 톱티어 진입 \u0027초읽기...",
+                           "link":  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612230047114610109021",
+                           "source":  "thebell.co.kr",
+                           "time":  "12-28 09:02"
                        }
                    ]
 }

@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "6000억 매각에 \u0027최대 4조\u0027 부담…현대모비스 딜레마",
-                           "link":  "https://www.the-today.com/news/articleView.html?idxno=94220",
-                           "source":  "the-today.com",
-                           "time":  "11-28 11:20"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "이규석 떠난 현대모비스, 백철승 체제서 체질 개선 시험대",
@@ -613,6 +605,20 @@
                            "link":  "https://basketkorea.com/news/newsview.php?ncode=1065594343724138",
                            "source":  "basketkorea.com",
                            "time":  "12-27 15:56"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "현대모비스 45만3500원…CES서 로봇 손 부품 전략 공개",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248096",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 14:12"
+                       },
+                       {
+                           "title":  "아이엘, 현대모비스 출신 이승환 상무 영입…\"자동차 램프·로보틱스 시...",
+                           "link":  "https://www.m-i.kr/news/articleView.html?idxno=2035765",
+                           "source":  "m-i.kr",
+                           "time":  "12-28 13:48"
                        }
                    ]
 }

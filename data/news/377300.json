@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "35만명 함께 걸은 \u0027카카오페이 롱런\u0027…최다 참가 기록 쓰고 소상공인 응...",
-                           "link":  "https://www.etoday.co.kr/news/view/2654189",
-                           "source":  "etoday.co.kr",
-                           "time":  "11-28 13:56"
-                       },
-                       {
-                           "title":  "에이핑크 오하영, 카카오페이 롱런 션과 동참",
-                           "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16288340",
-                           "source":  "topstarnews.net",
-                           "time":  "11-28 12:22"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "카카오페이 \u0027롱런\u0027 마라톤 캠페인에 35만명 참여…20억원 기부",
@@ -311,6 +297,20 @@
                            "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639399",
                            "source":  "cbci.co.kr",
                            "time":  "12-27 12:36"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "계산대 선점에 돈 쏟는 토스·네이버페이…실속 챙기는 카카오페이",
+                           "link":  "https://www.ajunews.com/view/20261228135902807",
+                           "source":  "ajunews.com",
+                           "time":  "12-28 14:54"
+                       },
+                       {
+                           "title":  "카카오페이 퀴즈타임 정답(12월28일)",
+                           "link":  "https://www.gametoc.co.kr/news/articleView.html?idxno=114339",
+                           "source":  "gametoc.co.kr",
+                           "time":  "12-28 11:42"
                        }
                    ]
 }

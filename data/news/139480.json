@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "[사볼까]이마트 주말 장바구니, 딸기 6000원 할인·삼겹살 100g 2280원",
-                           "link":  "https://www.nspna.com/news/?mode=view\u0026newsid=838263",
-                           "source":  "nspna.com",
-                           "time":  "11-28 13:06"
-                       },
-                       {
-                           "title":  "이마트, 주말 맞아 먹거리·생활용품 최대 반값 총력전",
-                           "link":  "http://www.lkp.news/news/articleView.html?idxno=86646",
-                           "source":  "lkp.news",
-                           "time":  "11-28 14:28"
-                       },
-                       {
-                           "title":  "이마트, 주말 이틀간 딸기·한우·생활용품 특별 할인",
-                           "link":  "https://news.bbsi.co.kr/news/articleView.html?idxno=4121570",
-                           "source":  "bbsi.co.kr",
-                           "time":  "11-28 12:06"
-                       },
-                       {
-                           "title":  "\"딸기가격 내리고 당근 무한담기\"…이마트 \u0027주말 할인\u0027",
-                           "link":  "https://biz.sbs.co.kr/article_hub/20000349501?division=NAVER",
-                           "source":  "biz.sbs.co.kr",
-                           "time":  "11-28 11:30"
-                       },
-                       {
-                           "title":  "이마트 PBR 0.15인데 0.8 기준 과세...서정욱 \"다 팔아도 세금 못 낸다\"",
-                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=328774",
-                           "source":  "thepublic.kr",
-                           "time":  "11-28 09:24"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "이마트, 딸기 할인에 주방용품 최대 반값",
@@ -659,6 +627,14 @@
                            "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1437664",
                            "source":  "daily.hankooki.com",
                            "time":  "12-27 15:00"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "정용진 \"승계자 아닌 창업자 자세\"…이마트 배당 20%↑",
+                           "link":  "https://www.newstopkorea.com/ko-kr/articles/50004",
+                           "source":  "newstopkorea.com",
+                           "time":  "12-28 15:22"
                        }
                    ]
 }

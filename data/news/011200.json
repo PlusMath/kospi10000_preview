@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "HMM 9월 말 채무보증 5546억원 공시",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=412406",
-                           "source":  "vegannews.co.kr",
-                           "time":  "11-28 00:30"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "HMM, 성평등가족부 장관상…\"여성 고용 확대, 일·가정 양립 지원\"",
@@ -423,6 +415,14 @@
                            "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639295",
                            "source":  "cbci.co.kr",
                            "time":  "12-26 13:10"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "해운 상장기업 2026년 12월 브랜드평판...HMM, 팬오션, 대한해운 順",
+                           "link":  "https://www.energy-news.co.kr/news/articleView.html?idxno=230912",
+                           "source":  "energy-news.co.kr",
+                           "time":  "12-28 12:22"
                        }
                    ]
 }

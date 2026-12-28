@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "[韓 IT열전]⑤김범수와 카카오(하)…다시 돌아온 창업자의 시간",
-                           "link":  "https://www.edaily.co.kr/News/Read?newsId=01610486645650312\u0026mediaCodeNo=257\u0026utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=news_syndication\u0026utm_content=original_article",
-                           "source":  "이데일리",
-                           "time":  "11-28 12:03"
-                       },
-                       {
-                           "title":  "공소청 상고 포기에 카카오 김범수 3년만에 \u0027완전 무죄\u0027...카카오 인적분...",
-                           "link":  "https://www.jibs.co.kr/news/articles/articlesDetail/68017?feed=na",
-                           "source":  "jibs.co.kr",
-                           "time":  "11-28 15:35"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "사법 리스크 털어낸 카카오 김범수…인적분할 앞두고 역할 주목",
@@ -393,6 +379,20 @@
                            "link":  "http://www.worktoday.co.kr/news/articleView.html?idxno=94445",
                            "source":  "worktoday.co.kr",
                            "time":  "12-26 13:08"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "플레이디, 카카오 AI 광고 선점 기회 확보..‘2027 프리미어 파트너’ 선...",
+                           "link":  "https://kpenews.com/View.aspx?No=4376836",
+                           "source":  "kpenews.com",
+                           "time":  "12-28 15:48"
+                       },
+                       {
+                           "title":  "네이버·카카오, 올해 \u0027역대 최대 매출\u0027 전망…새해 AI 사업 성과가 관건",
+                           "link":  "https://www.etnews.com/20261228000262",
+                           "source":  "etnews.com",
+                           "time":  "12-28 15:31"
                        }
                    ]
 }

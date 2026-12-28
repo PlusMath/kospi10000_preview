@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "이해욱 DL그룹 회장, DL이앤씨 플랜트 설계실 직원 400명 심야 소집",
-                           "link":  "https://www.newsway.co.kr/news/view?ud=2026112815472626383",
-                           "source":  "newsway.co.kr",
-                           "time":  "11-28 15:56"
-                       },
-                       {
-                           "title":  "DL이앤씨 플랜트 이익 68% 급감",
-                           "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16288400",
-                           "source":  "topstarnews.net",
-                           "time":  "11-28 15:14"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "[단독] \"공포 정치, 도 넘었다\"...DL이앤씨 심야 소집 폭로",
@@ -547,6 +533,38 @@
                            "link":  "https://www.bloter.net/news/articleView.html?idxno=682440",
                            "source":  "bloter.net",
                            "time":  "12-27 07:30"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "DL이앤씨 노조, 갑질 논란 이해욱 회장 고소…직접 사과 요구",
+                           "link":  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912777\u0026plink=ORI\u0026cooper=NAVER",
+                           "source":  "SBS",
+                           "time":  "12-28 15:30"
+                       },
+                       {
+                           "title":  "DL이앤씨, 부산 ‘e편한세상 센텀 리버루체’ 분양",
+                           "link":  "https://www.dt.co.kr/article/12102742?ref=naver",
+                           "source":  "dt.co.kr",
+                           "time":  "12-28 16:00"
+                       },
+                       {
+                           "title":  "DL이앤씨 노조 \u0027갑횡포 논란\u0027 이해욱에 사과 요구, \"경영 일선에서 후퇴...",
+                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=455425",
+                           "source":  "businesspost.co.kr",
+                           "time":  "12-28 15:52"
+                       },
+                       {
+                           "title":  "기자회견 발언하는 유명환 DL이앤씨 노조 사무국장",
+                           "link":  "https://www.newspim.com/news/view/20261228000894",
+                           "source":  "newspim.com",
+                           "time":  "12-28 15:41"
+                       },
+                       {
+                           "title":  "DL이앤씨 노조 “이사회 아닌 직원 앞에서 사과해야”⋯조직 쇄신안도 ...",
+                           "link":  "https://www.etoday.co.kr/news/view/2665938",
+                           "source":  "etoday.co.kr",
+                           "time":  "12-28 15:28"
                        }
                    ]
 }

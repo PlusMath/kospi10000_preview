@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "미국 전자부품주 거래대금 47억달러…이수페타시스·대덕전자에 번질까",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509093",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-28 07:44"
-                       },
-                       {
-                           "title":  "AI 투자 돈줄 서버·저장장치로 확산…델·HPE 상승에 이수페타시스 주...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509090",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-28 07:28"
-                       },
-                       {
-                           "title":  "AMD·엔비디아 동반 상승에 AI 투자 열기…테크윙·이수페타시스·ISC도 ...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509086",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-28 07:10"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "AI 데이터센터 투자 확대에 이수페타시스 수주 급증…삼성전기·대덕전...",
@@ -277,16 +257,24 @@
                    ],
     "2026-12-27":  [
                        {
-                           "title":  "이수페타시스, 달성군에 이웃돕기 성금 5천만원 기탁",
-                           "link":  "https://www.kbsm.net/news/view.php?idx=547582",
-                           "source":  "kbsm.net",
-                           "time":  "12-27 11:18"
-                       },
-                       {
                            "title":  "이수페타시스, 13년째 이어온 따뜻한 동행…지역과 함께 성장하는 기업",
                            "link":  "https://www.kbmaeil.com/article/20261227500284",
                            "source":  "kbmaeil.com",
                            "time":  "12-27 15:32"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "이수페타시스 7만700원…대구 신규 공장 투자액 검토 중",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248161",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 14:48"
+                       },
+                       {
+                           "title":  "이수페타시스, 323억 청구 1심 모두 기각",
+                           "link":  "https://www.naeil.com/news/read/613845?ref=naver",
+                           "source":  "naeil.com",
+                           "time":  "12-28 13:06"
                        }
                    ]
 }

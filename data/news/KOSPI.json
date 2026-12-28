@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "[주간 증시 전망] 코스피 4,900선 회복·코스닥 9.81% 상승…극심한 변동...",
-                           "link":  "https://www.upkoreanews.kr/news/articleView.html?idxno=101450",
-                           "source":  "upkoreanews.kr",
-                           "time":  "11-28 15:42"
-                       },
-                       {
-                           "title":  "[주간증시] 코스피 \u0027저점 탐색\u0027…젠슨황 청문회·美 고용에 달렸다",
-                           "link":  "https://www.startuptoday.co.kr/news/articleView.html?idxno=820335",
-                           "source":  "startuptoday.co.kr",
-                           "time":  "11-28 15:00"
-                       },
-                       {
-                           "title":  "코스피 반등해도 주도주는 바뀐다…내년 주목할 4개 업종은",
-                           "link":  "https://www.newsway.co.kr/news/view?ud=2026112814150550632",
-                           "source":  "newsway.co.kr",
-                           "time":  "11-28 14:18"
-                       },
-                       {
-                           "title":  "AI 거품론에 무너진 코스피 … 증안펀드 40조로 막을 수 있나",
-                           "link":  "https://biz.newdaily.co.kr/site/data/html/2026/11/28/2026112850024.html",
-                           "source":  "biz.newdaily.co.kr",
-                           "time":  "11-28 12:06"
-                       },
-                       {
-                           "title":  "“4% 급등에도 고점 대비 반토막”…코스피 구할 증안펀드 언제 투입되...",
-                           "link":  "https://www.ddaily.co.kr/page/view/2026112809201727871",
-                           "source":  "ddaily.co.kr",
-                           "time":  "11-28 11:12"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "코스피 폭락에 빚투도 멈췄다…신용융자 잔고 25조원, 1년 만에 최저",
@@ -827,6 +795,38 @@
                            "link":  "https://www.dt.co.kr/article/12102544?ref=naver",
                            "source":  "dt.co.kr",
                            "time":  "12-27 15:11"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "코스피 2%대 하락 마감",
+                           "link":  "https://www.yna.co.kr/view/PYH20261228142200013?input=1196m",
+                           "source":  "연합뉴스",
+                           "time":  "12-28 15:57"
+                       },
+                       {
+                           "title":  "[마감시황] 반도체 규제 우려에 코스피 하락…삼전닉스 동반 약세",
+                           "link":  "http://www.segyebiz.com/newsView/20261228512216?OutUrl=naver",
+                           "source":  "segyebiz.com",
+                           "time":  "12-28 16:00"
+                       },
+                       {
+                           "title":  "코스피, 개인 2조 매도에 5130선 하락",
+                           "link":  "https://www.kfenews.co.kr/news/articleView.html?idxno=670806",
+                           "source":  "kfenews.co.kr",
+                           "time":  "12-28 16:02"
+                       },
+                       {
+                           "title":  "기관 1.9조 샀지만 삼전닉스 때문에…코스피, 5200선 내줘",
+                           "link":  "https://www.mk.co.kr/article/12244208",
+                           "source":  "매일경제",
+                           "time":  "12-28 15:58"
+                       },
+                       {
+                           "title":  "코스피 2% 하락해 5130선 마감⋯배당 막차에도 짐 싼 개미",
+                           "link":  "https://www.etoday.co.kr/news/view/2665956",
+                           "source":  "etoday.co.kr",
+                           "time":  "12-28 16:02"
                        }
                    ]
 }

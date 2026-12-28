@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "11월 28일 카카오뱅크 AI 이모지 퀴즈, 낮 12시 정답은 ‘노점상’",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=412564",
-                           "source":  "vegannews.co.kr",
-                           "time":  "11-28 13:04"
-                       },
-                       {
-                           "title":  "카카오뱅크, 3분기 중·저신용 대출 누적 17조원 돌파",
-                           "link":  "https://www.asiaa.co.kr/news/articleView.html?idxno=273208",
-                           "source":  "asiaa.co.kr",
-                           "time":  "11-28 10:00"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "11월 29일 카카오뱅크 OX 퀴즈 정답…스텔스통장 이자는 매달 지급될까...",
@@ -503,6 +489,38 @@
                            "link":  "https://sateconomy.co.kr/news/view/1065542580846217",
                            "source":  "sateconomy.co.kr",
                            "time":  "12-27 01:08"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "소상공인 자금난 덜었다…카카오뱅크, 중기 금융지원상 2관왕",
+                           "link":  "https://www.wolyo.co.kr/news/articleView.html?idxno=322821",
+                           "source":  "wolyo.co.kr",
+                           "time":  "12-28 14:46"
+                       },
+                       {
+                           "title":  "12월 28일 카카오뱅크 AI 이모지 퀴즈 낮 정답 ‘명세서’",
+                           "link":  "https://www.vegannews.co.kr/news/article.html?no=432232",
+                           "source":  "vegannews.co.kr",
+                           "time":  "12-28 15:12"
+                       },
+                       {
+                           "title":  "[더밸류 브리핑] 오늘의 은행 소식...Sh수협은행·카카오뱅크",
+                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204794",
+                           "source":  "thevaluenews.co.kr",
+                           "time":  "12-28 14:20"
+                       },
+                       {
+                           "title":  "[인뱅 출범 10년] [카카오뱅크] \u0027업계 1위\u0027…종합금융 플랫폼으로 도약...",
+                           "link":  "https://dealsite.co.kr/articles/175226",
+                           "source":  "dealsite.co.kr",
+                           "time":  "12-28 13:02"
+                       },
+                       {
+                           "title":  "[인뱅 출범 10년] [카카오뱅크] 독보적 이익 체력에도 주가는 내리막…...",
+                           "link":  "https://dealsite.co.kr/articles/175331",
+                           "source":  "dealsite.co.kr",
+                           "time":  "12-28 13:02"
                        }
                    ]
 }

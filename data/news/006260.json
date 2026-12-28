@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "LS 일렉트릭 전시장 찾은 이재명 대통령",
-                           "link":  "https://www.newsis.com/view/NISI20261128_0021548151",
-                           "source":  "뉴시스",
-                           "time":  "11-28 13:56"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "경제단체 수장 임기 줄줄이 만료…대한상의 회장에 LS 구자열 유력",
@@ -153,6 +145,14 @@
                            "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088594",
                            "source":  "newsclaim.co.kr",
                            "time":  "12-27 07:32"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "LS Electric ramps up US AI power business",
+                           "link":  "https://www.koreaherald.com/article/10981720?ref=naver",
+                           "source":  "코리아헤럴드",
+                           "time":  "12-28 14:07"
                        }
                    ]
 }

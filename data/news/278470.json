@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "11월 마지막 주 에이피알 주가 32만원 돌파 후 30만원 선 마감",
-                           "link":  "https://www.joongangenews.com/news/articleView.html?idxno=567312",
-                           "source":  "joongangenews.com",
-                           "time":  "11-28 10:56"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "\"텃밭 뺏아라\"…에이피알 vs 클래시스 \u0027정면 승부\u0027",
@@ -435,6 +427,14 @@
                            "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639398",
                            "source":  "cbci.co.kr",
                            "time":  "12-27 07:46"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "‘K뷰티’ 에이피알, 내년 ‘CES’ 출격… ‘메디큐브 맥스트리’ 첫 공...",
+                           "link":  "https://www.munhwa.com/article/11641559?ref=naver",
+                           "source":  "문화일보",
+                           "time":  "12-28 09:17"
                        }
                    ]
 }

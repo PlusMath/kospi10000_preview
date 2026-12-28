@@ -90,5 +90,13 @@
                            "source":  "newsquest.co.kr",
                            "time":  "12-23 16:32"
                        }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "코오롱인더, 친환경 소재 다각화…산업자재·의료 시장 공략",
+                           "link":  "https://www.news1.kr/industry/general-industry/6399790",
+                           "source":  "뉴스1",
+                           "time":  "12-28 09:09"
+                       }
                    ]
 }

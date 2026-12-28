@@ -202,5 +202,19 @@
                            "source":  "fetv.co.kr",
                            "time":  "12-24 10:42"
                        }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "BGF리테일, 이달 두 번째 개인정보 유출…CU 점주·근무자 등 4만 8469명",
+                           "link":  "https://weekly.hankooki.com/news/articleView.html?idxno=7200853",
+                           "source":  "weekly.hankooki.com",
+                           "time":  "12-28 15:28"
+                       },
+                       {
+                           "title":  "잇따라 뚫린 CU 관련 시스템…BGF리테일, 보안 관리 시험대",
+                           "link":  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065595468463454",
+                           "source":  "megaeconomy.co.kr",
+                           "time":  "12-28 15:50"
+                       }
                    ]
 }

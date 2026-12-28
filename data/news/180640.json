@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "한진칼 주가 최근 5거래일 상승세 25만원대 마감",
-                           "link":  "https://www.joongangenews.com/news/articleView.html?idxno=567318",
-                           "source":  "joongangenews.com",
-                           "time":  "11-28 11:06"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "[기자수첩] 한진칼 지분 경쟁···기업도 정부도 책임이 무겁다",
@@ -319,6 +311,20 @@
                            "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088590",
                            "source":  "newsclaim.co.kr",
                            "time":  "12-27 07:36"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "한진칼 15만9000원…조원태 측이 최대주주로 올라",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248168",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 14:50"
+                       },
+                       {
+                           "title":  "“조원태 주식담보대출 2.9배 늘었는데”…담보 잡힌 한진칼 주가 38% 급...",
+                           "link":  "https://www.ddaily.co.kr/page/view/2026122810045822708",
+                           "source":  "ddaily.co.kr",
+                           "time":  "12-28 10:16"
                        }
                    ]
 }

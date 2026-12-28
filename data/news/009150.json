@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "11월 4주차 삼성전기 주가 변동성 속 상승 마감",
-                           "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16288305",
-                           "source":  "topstarnews.net",
-                           "time":  "11-28 11:30"
-                       },
-                       {
-                           "title":  "삼성전기 주가, 연이틀 강세에 80만원선 탈환…주말 이후 향방은?",
-                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=631433",
-                           "source":  "cbci.co.kr",
-                           "time":  "11-28 06:56"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "AI 열풍에 8.5배 뛴 삼성전기, 241만원→78만원 급락[급등주 지금은]",
@@ -353,6 +339,26 @@
                            "link":  "https://news.dealsitetv.com/articles/180488",
                            "source":  "dealsitetv.com",
                            "time":  "12-27 13:02"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "[뉴스 TOP5] 삼성전기·아이에스동서·무신사·한미약품",
+                           "link":  "https://news.dealsitetv.com/articles/180567",
+                           "source":  "dealsitetv.com",
+                           "time":  "12-28 15:22"
+                       },
+                       {
+                           "title":  "삼성E\u0026A 6만9100원으로 하락…삼성전기 세종 신공장 공사 진행",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248150",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 14:46"
+                       },
+                       {
+                           "title":  "삼성전기 92만원…AI 서버용 MLCC 공급 사업 점검",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248064",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 13:56"
                        }
                    ]
 }

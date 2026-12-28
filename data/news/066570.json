@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "LG전자 부스 찾은 이재명 대통령",
-                           "link":  "https://www.newsis.com/view/NISI20261128_0021548161",
-                           "source":  "뉴시스",
-                           "time":  "11-28 14:11"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "LG전자, 멕시코 대학에 \u0027어나더 캠퍼스\u0027..글로벌 미래세대로 브랜드 넓...",
@@ -671,6 +663,32 @@
                            "link":  "https://www.apnews.kr/news/articleView.html?idxno=3054627",
                            "source":  "apnews.kr",
                            "time":  "12-27 15:44"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "LG전자 라이프스굿 봉사단, 올해 4544시간 봉사...\"일상 속 나눔 확산\"",
+                           "link":  "https://www.fnnews.com/news/202612281459008552",
+                           "source":  "파이낸셜뉴스",
+                           "time":  "12-28 15:06"
+                       },
+                       {
+                           "title":  "LG전자, 가전·플랫폼 결합해 건설 B2B 사업 경쟁력 강화",
+                           "link":  "http://www.biztribune.co.kr/news/articleView.html?idxno=365173",
+                           "source":  "biztribune.co.kr",
+                           "time":  "12-28 15:52"
+                       },
+                       {
+                           "title":  "LG전자 베스트샵 제주 5개 지점, ‘제주 신구간 특별행사’... 혼수 및 입...",
+                           "link":  "https://www.socialvalue.kr/news/view/1065593802581578",
+                           "source":  "socialvalue.kr",
+                           "time":  "12-28 15:32"
+                       },
+                       {
+                           "title":  "LG전자, 2027년형 스마트TV 홈 개편…콘텐츠 탐색 강화",
+                           "link":  "https://www.itdaily.kr/news/articleView.html?idxno=244008",
+                           "source":  "itdaily.kr",
+                           "time":  "12-28 15:16"
                        }
                    ]
 }

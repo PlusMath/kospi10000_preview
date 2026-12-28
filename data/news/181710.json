@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "로빈후드 거래대금 7억달러 돌파…NHN KCP·KG이니시스에 번질 매수 온기",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509159",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-28 15:32"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "카카오페이·NHN KCP·보안주 주목…스테이블코인 법제화가 바꿀 시장",
@@ -353,6 +345,38 @@
                            "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639399",
                            "source":  "cbci.co.kr",
                            "time":  "12-27 12:36"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "발행서 소멸까지 블록체인으로 확인…NHN KCP, 디지털자산 검증 기술 공...",
+                           "link":  "https://www.edaily.co.kr/News/Read?newsId=03224246645683112\u0026mediaCodeNo=257\u0026utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=news_syndication\u0026utm_content=original_article",
+                           "source":  "이데일리",
+                           "time":  "12-28 15:00"
+                       },
+                       {
+                           "title":  "NHN KCP, STO 제도 시행을 앞두고 블록체인 기술 선보여",
+                           "link":  "https://www.newsis.com/view/NISX20261228_0003925908",
+                           "source":  "뉴시스",
+                           "time":  "12-28 14:02"
+                       },
+                       {
+                           "title":  "NHN·네이버클라우드에 삼성 협력사까지…\u0027K클라우드\u0027 해커들 표적",
+                           "link":  "https://www.newsis.com/view/NISX20261227_0003924841",
+                           "source":  "뉴시스",
+                           "time":  "12-28 15:11"
+                       },
+                       {
+                           "title":  "NHN KCP, 토큰증권 시장 겨냥…블록체인 기술 특허 확보",
+                           "link":  "https://zdnet.co.kr/view/?no=20261228143517",
+                           "source":  "zdnet.co.kr",
+                           "time":  "12-28 14:36"
+                       },
+                       {
+                           "title":  "NHN KCP 비벗, 2026년 창업 아이템 분석…온라인은 패션·오프라인은 카...",
+                           "link":  "https://www.etoday.co.kr/news/view/2665934",
+                           "source":  "etoday.co.kr",
+                           "time":  "12-28 16:00"
                        }
                    ]
 }

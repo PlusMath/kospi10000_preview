@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "[줌인] CJ그룹, 제일제당·올리브영 앞세워 미래사업 발굴…\u0027K라이프스...",
-                           "link":  "http://www.dailypop.kr/news/articleView.html?idxno=105138",
-                           "source":  "dailypop.kr",
-                           "time":  "11-28 10:20"
-                       },
-                       {
-                           "title":  "[주말 혜택] 소노아임레디 제휴 서비스 20개 확대·CJ ONE 어벤져스 상영...",
-                           "link":  "http://www.dailypop.kr/news/articleView.html?idxno=105128",
-                           "source":  "dailypop.kr",
-                           "time":  "11-28 09:36"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "K일상 경험부터 쇼핑까지…CJ ONE, 방한 관광객 혜택 확대",
@@ -387,6 +373,32 @@
                            "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639401",
                            "source":  "cbci.co.kr",
                            "time":  "12-27 13:26"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "CJ, Daou Kiwoom Complete JoongAng Ilbo Deal",
+                           "link":  "https://www.businesskorea.co.kr/news/articleView.html?idxno=284771",
+                           "source":  "businesskorea.co.kr",
+                           "time":  "12-28 15:50"
+                       },
+                       {
+                           "title":  "[30대 기업 결산] [CJ] ① 재편 나선 제일제당, 수익 반등 키 잡을까",
+                           "link":  "https://www.topdaily.kr/articles/113665",
+                           "source":  "topdaily.kr",
+                           "time":  "12-28 15:43"
+                       },
+                       {
+                           "title":  "매출 87% 뛴 올영라이브, 내년 CJ ENM 협업·컨설팅 확대",
+                           "link":  "https://www.pointe.co.kr/news/articleView.html?idxno=89833",
+                           "source":  "pointe.co.kr",
+                           "time":  "12-28 15:38"
+                       },
+                       {
+                           "title":  "CJ ENM, AI 광고로 국내외 휩쓸었다…메조미디어·DXE와 시너지",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309106",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-28 15:32"
                        }
                    ]
 }

@@ -444,5 +444,37 @@
                            "source":  "nc.press",
                            "time":  "12-27 10:00"
                        }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "NC, ‘MLB 7년 경력’ 우드포드 총액 100만 달러에 영입",
+                           "link":  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749689\u0026ref=A",
+                           "source":  "KBS",
+                           "time":  "12-28 15:28"
+                       },
+                       {
+                           "title":  "NC, \u0027MLB 7시즌 활약\u0027 우완 우드포드 영입",
+                           "link":  "https://www.ytn.co.kr/_ln/0107_202612281528209535",
+                           "source":  "YTN",
+                           "time":  "12-28 15:28"
+                       },
+                       {
+                           "title":  "김광현과 선발 경쟁했던 우드포드, 90만 달러에 NC 새 외인으로 합류",
+                           "link":  "https://www.mk.co.kr/article/12244140",
+                           "source":  "매일경제",
+                           "time":  "12-28 14:59"
+                       },
+                       {
+                           "title":  "NC 다이노스, 코칭 스태프 27명 구성 마무리",
+                           "link":  "https://www.idomin.com/news/articleView.html?idxno=2023259",
+                           "source":  "idomin.com",
+                           "time":  "12-28 15:40"
+                       },
+                       {
+                           "title":  "\u0027우드포드 영입\u0027 NC, 외국인 및 코치진 구성 완료",
+                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=898947",
+                           "source":  "hansbiz.co.kr",
+                           "time":  "12-28 15:14"
+                       }
                    ]
 }

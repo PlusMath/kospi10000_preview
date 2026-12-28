@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "[AT 현장] 1기 신도시 최대어 양지마을 재건축 본격화…삼성물산·대우...",
-                           "link":  "https://www.asiatime.co.kr/article/20261128500004",
-                           "source":  "asiatime.co.kr",
-                           "time":  "11-28 15:44"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "삼성물산, 1조2000억 반포미도1차 재건축 단독 입찰",
@@ -359,6 +351,14 @@
                            "link":  "https://www.thebigdata.co.kr/view.php?ud=202612241742264355d0a8833aad_23",
                            "source":  "thebigdata.co.kr",
                            "time":  "12-24 18:00"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "삼성물산-제일모직 합병비율 손배소송서 소액주주 패소 확정",
+                           "link":  "http://www.newslock.co.kr/news/articleView.html?idxno=143553",
+                           "source":  "newslock.co.kr",
+                           "time":  "12-28 13:48"
                        }
                    ]
 }

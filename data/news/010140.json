@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "11월 4주차 삼성중공업 주가 주초 약세 딛고 반등",
-                           "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16288345",
-                           "source":  "topstarnews.net",
-                           "time":  "11-28 12:32"
-                       },
-                       {
-                           "title":  "국제유가 움직이자 시추업체도 들썩…삼성중공업·한화오션에 기회?",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509132",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-28 11:36"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "삼성중공업, 신용등급 A로 상향…\u0027재무 정상화\u0027 속도",
@@ -459,6 +445,14 @@
                            "link":  "https://www.joongangenews.com/news/articleView.html?idxno=573560",
                            "source":  "joongangenews.com",
                            "time":  "12-26 08:34"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "삼성중공업 1만5300원…장중 저가까지 밀려",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248082",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 14:02"
                        }
                    ]
 }

@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "11월 4주차 한화오션 주가 7%대 급등 마감",
-                           "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16288325",
-                           "source":  "topstarnews.net",
-                           "time":  "11-28 11:50"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "고선가 선박이 실적으로 바뀐다…한화오션·삼성중공업 힘찬 \u0027뱃노래\u0027",
@@ -631,6 +623,32 @@
                            "link":  "https://www.greened.kr/news/articleView.html?idxno=358687",
                            "source":  "greened.kr",
                            "time":  "12-27 08:25"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "한화 김동관 한화오션 영구채 주식 전환되면 지분율 30% 흔들 : 지주사 ...",
+                           "link":  "https://www.huffingtonpost.kr/article/263297",
+                           "source":  "huffingtonpost.kr",
+                           "time":  "12-28 14:58"
+                       },
+                       {
+                           "title":  "한화오션 거제조선소 추락사…신호수 3명 배치에도 사고 발생",
+                           "link":  "https://www.ezyeconomy.com/news/articleView.html?idxno=243292",
+                           "source":  "ezyeconomy.com",
+                           "time":  "12-28 14:16"
+                       },
+                       {
+                           "title":  "K조선 영토 확장…HD현대 인도·미국, 한화오션 잠수함 승부",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309040",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-28 14:00"
+                       },
+                       {
+                           "title":  "한화오션 압수수색에 노태우 비자금까지…중수청 \u0027첫 시험대\u0027 올랐다",
+                           "link":  "https://bizhankook.com/articles/hanwha-ocean-raid-note-tae-woo-slush-fund.html",
+                           "source":  "bizhankook.com",
+                           "time":  "12-28 13:52"
                        }
                    ]
 }

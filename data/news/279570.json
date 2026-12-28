@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "케이뱅크, 네이버페이 데이터로 사장님 대출 넓힌다...최대 3억원",
-                           "link":  "https://www.asiaa.co.kr/news/articleView.html?idxno=273384",
-                           "source":  "asiaa.co.kr",
-                           "time":  "11-28 09:06"
-                       },
-                       {
-                           "title":  "11월 28일 KB Pay·케이뱅크 퀴즈 정답…해외 ATM·그린워싱",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=412518",
-                           "source":  "vegannews.co.kr",
-                           "time":  "11-28 11:08"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "네이버페이-케이뱅크·웰컴저축은행, \u0027Npay 스코어\u0027 기반 신용대출 출시",
@@ -419,6 +405,20 @@
                            "link":  "https://www.fntimes.com/html/view.php?ud=2026122419270453881b5a221379_18",
                            "source":  "fntimes.com",
                            "time":  "12-27 07:16"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "케이뱅크, 구로구 AI 데이터센터 신설…GPU 플랫폼 구축도",
+                           "link":  "https://www.yna.co.kr/view/AKR20261228072300002?input=1195m",
+                           "source":  "연합뉴스",
+                           "time":  "12-28 11:20"
+                       },
+                       {
+                           "title":  "[더밸류 브리핑] 오늘의 인터넷은행 소식...토스뱅크·케이뱅크",
+                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204793",
+                           "source":  "thevaluenews.co.kr",
+                           "time":  "12-28 14:20"
                        }
                    ]
 }

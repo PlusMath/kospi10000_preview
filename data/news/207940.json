@@ -244,5 +244,19 @@
                            "source":  "newswatch.kr",
                            "time":  "12-25 08:00"
                        }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "삼성바이오로직스, JP모건 콘퍼런스 11년 연속 초청",
+                           "link":  "https://www.getnews.co.kr/news/articleView.html?idxno=892194",
+                           "source":  "getnews.co.kr",
+                           "time":  "12-28 15:38"
+                       },
+                       {
+                           "title":  "[제약 브리핑] DK센텔리안·대원제약·차병원·삼성바이오로직스",
+                           "link":  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92487",
+                           "source":  "niceeconomy.co.kr",
+                           "time":  "12-28 15:44"
+                       }
                    ]
 }

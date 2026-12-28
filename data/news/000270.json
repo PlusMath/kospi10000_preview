@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "유엔 \"수단·예멘 등 5개국 기아 위험 최고조\"…중동 전쟁 여파",
-                           "link":  "https://www.newsis.com/view/NISX20261128_0003887049",
-                           "source":  "뉴시스",
-                           "time":  "11-28 11:12"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "현대차·기아 ‘모베드’ 양산 1호, 방사성폐기물 시설 순찰한다",
@@ -531,6 +523,20 @@
                            "link":  "https://www.kizmom.com/news/articleView.html?idxno=114909",
                            "source":  "kizmom.com",
                            "time":  "12-27 10:06"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "현대차·기아 4분기 실적 눈높이 낮아진다…2027년 주가는 멀티플이 가...",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518415",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-28 15:56"
+                       },
+                       {
+                           "title":  "[Biz\u0026Law] 현대차·기아, 호주서 ABS 결함 집단소송… 대법 55만 차주 파...",
+                           "link":  "http://www.the-biz.co.kr/news/articleView.html?idxno=734221",
+                           "source":  "the-biz.co.kr",
+                           "time":  "12-28 15:48"
                        }
                    ]
 }

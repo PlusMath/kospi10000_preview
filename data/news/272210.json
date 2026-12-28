@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "K-방산, 성능 넘어 품질 경쟁…한화시스템 나토 인증 확보",
-                           "link":  "https://magazine.hankyung.com/business/article/202611286086b",
-                           "source":  "magazine.hankyung.com",
-                           "time":  "11-28 15:13"
-                       },
-                       {
-                           "title":  "한화시스템 주가 최근 5거래일간 4만원대에서 5만원대로 상승",
-                           "link":  "https://www.joongangenews.com/news/articleView.html?idxno=567322",
-                           "source":  "joongangenews.com",
-                           "time":  "11-28 11:20"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "한화시스템, 나토 품질보증 인증 ‘AQAP-2110’ 획득…3분기 \u0027나토\u0027 관심...",
@@ -251,6 +237,32 @@
                            "link":  "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010524",
                            "source":  "asiatoday.co.kr",
                            "time":  "12-27 12:40"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "한화시스템, 軍 통신망 사업 확대…지상·공중·우주 잇는 차세대 기술...",
+                           "link":  "https://www.donga.com/news/Economy/article/all/20261228/135276184/1",
+                           "source":  "동아일보",
+                           "time":  "12-28 14:04"
+                       },
+                       {
+                           "title":  "한화시스템, 위성사업 보폭 확대…탑재체 넘어 본체까지",
+                           "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1439361",
+                           "source":  "daily.hankooki.com",
+                           "time":  "12-28 15:28"
+                       },
+                       {
+                           "title":  "한화시스템, AI·5G로 군 전술통신망 고도화 나선다",
+                           "link":  "http://www.popcornnews.net/news/articleView.html?idxno=145659",
+                           "source":  "popcornnews.net",
+                           "time":  "12-28 15:26"
+                       },
+                       {
+                           "title":  "한화시스템 7만원…해남 태양광 발전소 구축 사업 수주",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248163",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 14:50"
                        }
                    ]
 }

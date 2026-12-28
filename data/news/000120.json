@@ -306,5 +306,37 @@
                            "source":  "뉴스1",
                            "time":  "12-27 10:48"
                        }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "CJ대한통운, 내년 10월 중구 CJ제일제당센터로 사옥 이전",
+                           "link":  "https://www.yna.co.kr/view/AKR20261228078800030?input=1195m",
+                           "source":  "연합뉴스",
+                           "time":  "12-28 11:48"
+                       },
+                       {
+                           "title":  "CJ대한통운, 장애인스포츠선수단 10개 종목 21명 고용…서울특별시장 표...",
+                           "link":  "http://www.sisacast.kr/news/articleView.html?idxno=103705",
+                           "source":  "sisacast.kr",
+                           "time":  "12-28 15:52"
+                       },
+                       {
+                           "title":  "CJ대한통운 자동화로 연간 500억원 절감…물류 혁신에 주가 뛸까",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518411",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-28 15:52"
+                       },
+                       {
+                           "title":  "AI물류 초격차... CJ대한통운 \"연평균 10~15% 성장 자신\"",
+                           "link":  "https://www.ilovepc.co.kr/news/articleView.html?idxno=61792",
+                           "source":  "ilovepc.co.kr",
+                           "time":  "12-28 15:10"
+                       },
+                       {
+                           "title":  "CJ대한통운, \u00272경원\u0027 세계 물류 시장서 DHL·UPS 어깨 나란히",
+                           "link":  "https://www.goodkyung.com/news/articleView.html?idxno=294896",
+                           "source":  "goodkyung.com",
+                           "time":  "12-28 14:56"
+                       }
                    ]
 }

@@ -423,10 +423,30 @@
                    ],
     "2026-12-27":  [
                        {
-                           "title":  "LG이노텍 7%대 도약·태성 4%대 하락…유리기판주 종목별 온도차",
-                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639393",
-                           "source":  "cbci.co.kr",
-                           "time":  "12-27 06:06"
+                           "title":  "500만 화소 LG이노텍 우주카메라 지구촬영 성공",
+                           "link":  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200\u0026key=20261228.22014008845",
+                           "source":  "kookje.co.kr",
+                           "time":  "12-27 19:05"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "MLCC·기판 가격 뛴다…삼성전기·LG이노텍 내년 영업익 6조 육박",
+                           "link":  "https://www.news1.kr/industry/general-industry/6399381",
+                           "source":  "뉴스1",
+                           "time":  "12-28 06:50"
+                       },
+                       {
+                           "title":  "LG이노텍 34만9500원…CES서 로봇용 감지 부품 공개",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248110",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 14:16"
+                       },
+                       {
+                           "title":  "우주에서 작동했다는 \u0027기록\u0027의 가치···LG이노텍, 카메라 모듈 첫 실증",
+                           "link":  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262832",
+                           "source":  "womaneconomy.co.kr",
+                           "time":  "12-28 11:00"
                        }
                    ]
 }

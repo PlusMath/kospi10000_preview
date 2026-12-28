@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "중동발 원유 공급 위기 다시 부상…S-Oil 웃고 제주항공 울까",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509074",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-28 06:34"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "S-Oil marks 50 years with bigger petrochemical ambitions",
@@ -111,6 +103,14 @@
                            "link":  "https://www.businesskorea.co.kr/news/articleView.html?idxno=284628",
                            "source":  "businesskorea.co.kr",
                            "time":  "12-24 12:22"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "[30대 기업 결산] [S-Oil] 외형커진 정유사업...‘알짜’는 윤활",
+                           "link":  "https://www.topdaily.kr/articles/113595",
+                           "source":  "topdaily.kr",
+                           "time":  "12-28 14:10"
                        }
                    ]
 }

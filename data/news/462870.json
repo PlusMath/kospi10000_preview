@@ -100,5 +100,19 @@
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-23 14:02"
                        }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "시프트업 \u0027니케\u0027 또 보안 허점 노출..미관리 도메인 교체",
+                           "link":  "http://www.4th.kr/news/articleView.html?idxno=2125016",
+                           "source":  "4th.kr",
+                           "time":  "12-28 10:54"
+                       },
+                       {
+                           "title":  "바이오하자드 거장 미카미 신지의 귀환…시프트업 기업가치 바꿀까",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518023",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-28 00:06"
+                       }
                    ]
 }

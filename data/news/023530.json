@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "롯데쇼핑 해외사업 희비…베트남은 효자, 인니는 아픈 손가락",
-                           "link":  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447033",
-                           "source":  "einfomax.co.kr",
-                           "time":  "11-28 07:02"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "배당 넘어 단골 주주 만든다…롯데쇼핑 주주 우대 제도, 밸류업 새 축 될...",
@@ -153,6 +145,26 @@
                            "link":  "https://www.ppss.kr/news/articleView.html?idxno=328586",
                            "source":  "ppss.kr",
                            "time":  "12-24 17:50"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "롯데쇼핑 영업이익 62% 늘어도 PBR 0.14배, 신동빈 \u002710년 정체\u0027 벗어날 성...",
+                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=455390",
+                           "source":  "businesspost.co.kr",
+                           "time":  "12-28 14:34"
+                       },
+                       {
+                           "title":  "롯데쇼핑, 4분기 영업익 전망 1100억 \u0027싹둑\u0027… \"두루 부진\"",
+                           "link":  "https://www.ilovepc.co.kr/news/articleView.html?idxno=61779",
+                           "source":  "ilovepc.co.kr",
+                           "time":  "12-28 11:46"
+                       },
+                       {
+                           "title":  "[연말결산] 롯데쇼핑, 재무 관리·혁신 투자 \u0027양면과제\u0027… 실용주의 노...",
+                           "link":  "https://www.economytalk.kr/news/articleView.html?idxno=426082",
+                           "source":  "economytalk.kr",
+                           "time":  "12-28 06:38"
                        }
                    ]
 }

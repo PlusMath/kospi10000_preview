@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "11월 4주차 두산에너빌리티 주가 급등 마감",
-                           "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16288306",
-                           "source":  "topstarnews.net",
-                           "time":  "11-28 11:32"
-                       },
-                       {
-                           "title":  "원전부터 연료전지까지 돈 몰렸다…두산에너빌리티·두산퓨얼셀 매수 봇...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509095",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-28 07:50"
-                       },
-                       {
-                           "title":  "[주간 거래소 외국인] 두산에너빌리티·LS ELECTRIC 사고 반도체 대형주...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509065",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-28 06:16"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "수출입은행, 두산에너빌리티 SMR 공장 신설에 7000억원 투입",
@@ -457,6 +437,32 @@
                            "link":  "https://www.bloter.net/news/articleView.html?idxno=682216",
                            "source":  "bloter.net",
                            "time":  "12-27 08:00"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "가스터빈 2031년 물량까지 예약…두산에너빌리티, 원전 수주 공백 메운...",
+                           "link":  "https://www.etoday.co.kr/news/view/2662782",
+                           "source":  "etoday.co.kr",
+                           "time":  "12-28 14:12"
+                       },
+                       {
+                           "title":  "두산에너빌리티 5만3500원…제주 해상풍력 구매·시공 계약",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248062",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 13:54"
+                       },
+                       {
+                           "title":  "두산에너빌리티, 고점 대비 주가 \u0027반토막\u0027…증권가도 목표가 잇단 하향",
+                           "link":  "https://www.g-enews.com/view.php?ud=202612281306213157923c501012_1",
+                           "source":  "g-enews.com",
+                           "time":  "12-28 13:22"
+                       },
+                       {
+                           "title":  "두산에너빌리티, 美 AI 데이터센터용 터빈 체코서도 제작…공급 경쟁력...",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517281",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-28 11:50"
                        }
                    ]
 }

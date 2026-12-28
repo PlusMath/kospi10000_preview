@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "핵무장국은 9개국, 첨단 제트 엔진은 4개국뿐…한화에어로스페이스 2030...",
-                           "link":  "https://www.g-enews.com/view.php?ud=202611281440063129fbbec65dfb_1",
-                           "source":  "g-enews.com",
-                           "time":  "11-28 14:56"
-                       },
-                       {
-                           "title":  "미 방산주 랠리 심상치 않다…한화에어로스페이스·LIG넥스원 주가 향방...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509138",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-28 13:48"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "한화에어로스페이스 67만8000원…3분기 영업익 4520억원",
@@ -237,6 +223,20 @@
                            "link":  "https://www.joongangenews.com/news/articleView.html?idxno=573577",
                            "source":  "joongangenews.com",
                            "time":  "12-26 09:10"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "한화에어로스페이스, 경도 등 우수협력업체 10곳 시상",
+                           "link":  "https://www.newsis.com/view/NISX20261228_0003926011",
+                           "source":  "뉴시스",
+                           "time":  "12-28 14:38"
+                       },
+                       {
+                           "title":  "한화에어로스페이스 73만3000원…폴란드 공급계약 금액 조정",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248160",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 14:48"
                        }
                    ]
 }

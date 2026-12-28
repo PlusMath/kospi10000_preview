@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "미래에셋증권, 11월 넷째주 코스맥스 등 7종목 매수 추천",
-                           "link":  "https://www.bigtanews.co.kr/article/view/big202611270020",
-                           "source":  "bigtanews.co.kr",
-                           "time":  "11-28 09:06"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "코스맥스, 협력사와 \u0027공급망 강화·동반성장\u0027 논의",
@@ -439,6 +431,20 @@
                            "link":  "http://www.bizwnews.com/news/articleView.html?idxno=155918",
                            "source":  "bizwnews.com",
                            "time":  "12-27 10:40"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "시총 4조 향하는 코스맥스, 미국 법인 재무구조 정비",
+                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=898896",
+                           "source":  "hansbiz.co.kr",
+                           "time":  "12-28 14:06"
+                       },
+                       {
+                           "title":  "코스맥스, \u0027퀀텀닷\u0027 기술 접목한 선케어 신소재 \u0027HA QD\u0027 개발",
+                           "link":  "http://www.bokuennews.com/news/article.html?no=289296",
+                           "source":  "bokuennews.com",
+                           "time":  "12-28 10:58"
                        }
                    ]
 }

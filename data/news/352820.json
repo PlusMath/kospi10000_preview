@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "컴투스플랫폼, \u0027하이브\u0027 활용한 \u0027컬러스위퍼\u0027 서비스 개선 사례 공개",
-                           "link":  "http://www.worktoday.co.kr/news/articleView.html?idxno=92831",
-                           "source":  "worktoday.co.kr",
-                           "time":  "11-28 19:28"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "개별 판매 넘어 그룹사 차원 유통망 공유… 하이브, ‘2027 시즌그리팅 ...",
@@ -401,6 +393,26 @@
                            "link":  "https://view.asiae.co.kr/article/2026122402011446856",
                            "source":  "아시아경제",
                            "time":  "12-27 15:00"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "방시혁 하이브 의장 소환조사···공소청, ‘사기적 부정거래 혐의’로",
+                           "link":  "https://www.khan.co.kr/article/202612281321001",
+                           "source":  "경향신문",
+                           "time":  "12-28 13:21"
+                       },
+                       {
+                           "title":  "방시혁, ‘하이브 상장 부당이득’ 혐의 소환조사",
+                           "link":  "https://www.sedaily.com/article/20131696?ref=naver",
+                           "source":  "서울경제",
+                           "time":  "12-28 15:54"
+                       },
+                       {
+                           "title":  "\"AI 비서 전화 AI가 받는다\"...캠프하이브 \u0027콜메이트\u0027 출시",
+                           "link":  "https://www.aitimes.com/news/articleView.html?idxno=218921",
+                           "source":  "aitimes.com",
+                           "time":  "12-28 14:30"
                        }
                    ]
 }

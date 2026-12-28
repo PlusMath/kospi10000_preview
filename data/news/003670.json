@@ -284,5 +284,25 @@
                            "source":  "srtimes.kr",
                            "time":  "12-24 16:56"
                        }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "포스코퓨처엠 16만8000원…포항 LFP 양극재 첫 출하",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248146",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 14:34"
+                       },
+                       {
+                           "title":  "\"이제는 배터리 차례\"... 에코프로비엠·포스코퓨처엠 들썩이자 매수 버...",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518321",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-28 13:48"
+                       },
+                       {
+                           "title":  "LG화학·포스코퓨처엠 \u0027신바람\u0027…리튬 반등이 배터리株 살릴까",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518247",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-28 09:58"
+                       }
                    ]
 }

@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "CJ제일제당, 원물간식 \u0027맛고구마\u0027 출시...통고구마 원료",
-                           "link":  "http://www.econonews.co.kr/news/articleView.html?idxno=447864",
-                           "source":  "econonews.co.kr",
-                           "time":  "11-28 11:48"
-                       },
-                       {
-                           "title":  "월마트·코스트코 질주에 필수소비재 20% 상승…CJ제일제당·오리온도 주...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509111",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-28 10:16"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "화장품 용기도 생분해 소재로…CJ제일제당, 바닐라코와 성수 팝업",
@@ -471,6 +457,20 @@
                            "link":  "https://www.slist.kr/news/articleView.html?idxno=792703",
                            "source":  "slist.kr",
                            "time":  "12-26 10:02"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "CJ제일제당, ‘흑백요리사’ 협업 성과 잇는다…시즌3도 동행",
+                           "link":  "http://www.datanews.co.kr/news/article.html?no=148379",
+                           "source":  "datanews.co.kr",
+                           "time":  "12-28 16:02"
+                       },
+                       {
+                           "title":  "[민주 식품가] hy·CJ제일제당·대상",
+                           "link":  "http://www.iminju.net/news/articleView.html?idxno=174720",
+                           "source":  "iminju.net",
+                           "time":  "12-28 15:08"
                        }
                    ]
 }

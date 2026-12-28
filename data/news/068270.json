@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "11월 4주차 셀트리온 주가 22만원대 안착",
-                           "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16288316",
-                           "source":  "topstarnews.net",
-                           "time":  "11-28 11:42"
-                       },
-                       {
-                           "title":  "나란히 5조 시대… 삼성바이오·셀트리온, K바이오 새 이정표 세운다",
-                           "link":  "https://it.chosun.com/news/articleView.html?idxno=3000000001972",
-                           "source":  "it.chosun.com",
-                           "time":  "11-28 07:00"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "셀트리온, 램시마SC 日 임상 3상 결과 발표..현지 맞춤 시장 공략",
@@ -557,6 +543,26 @@
                            "link":  "https://www.medicopharma.co.kr/news/articleView.html?idxno=71100",
                            "source":  "medicopharma.co.kr",
                            "time":  "12-27 08:00"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "셀트리온, 혈액암 치료제 ‘트룩시마’ 日 허가",
+                           "link":  "https://www.hankyung.com/article/202612285924i",
+                           "source":  "한국경제",
+                           "time":  "12-28 14:51"
+                       },
+                       {
+                           "title":  "셀트리온, 트룩시마 日 허가…항암제 시장 지배력 확대 시동",
+                           "link":  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065592249197736",
+                           "source":  "megaeconomy.co.kr",
+                           "time":  "12-28 14:54"
+                       },
+                       {
+                           "title":  "SC 제형으로 성장동력 확대하는 셀트리온",
+                           "link":  "http://www.smedaily.co.kr/news/articleView.html?idxno=368114",
+                           "source":  "smedaily.co.kr",
+                           "time":  "12-28 15:02"
                        }
                    ]
 }

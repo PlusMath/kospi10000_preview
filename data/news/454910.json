@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "공장 자동화가 바꾼 증시 판도… 레인보우로보틱스·두산로보틱스 무슨...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509205",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-28 19:14"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "두산로보틱스, 매출은 늘었는데 수주잔고 36% 감소…내년 시험대",
@@ -187,6 +179,26 @@
                            "link":  "https://www.news1.kr/finance/general-stock/6397947",
                            "source":  "뉴스1",
                            "time":  "12-24 14:35"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "두산로보틱스, 엔비디아 손잡고 ‘스스로 연마하는 로봇’ 공개",
+                           "link":  "https://www.mk.co.kr/article/12244103",
+                           "source":  "매일경제",
+                           "time":  "12-28 14:17"
+                       },
+                       {
+                           "title":  "[산업 레이더] 두산그룹·두산로보틱스·현대엘리베이터, 연말 행보… 성...",
+                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204812",
+                           "source":  "thevaluenews.co.kr",
+                           "time":  "12-28 15:30"
+                       },
+                       {
+                           "title":  "두산로보틱스·한화시스템·헥토이노베이션, 피지컬 AI·전술통신망·병...",
+                           "link":  "https://www.lcnews.co.kr/news/articleView.html?idxno=213692",
+                           "source":  "lcnews.co.kr",
+                           "time":  "12-28 13:30"
                        }
                    ]
 }

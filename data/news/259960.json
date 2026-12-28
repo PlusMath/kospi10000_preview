@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "크래프톤 5민랩, 신작 ‘세계허구관리연맹’ 첫 테스트 참가자 모집[오...",
-                           "link":  "https://www.sedaily.com/article/20120116?ref=naver",
-                           "source":  "서울경제",
-                           "time":  "11-28 12:00"
-                       },
-                       {
-                           "title":  "크래프톤, 독자 개발 30B급 LLM ‘라온-1 미니’ 정식 버전 공개",
-                           "link":  "http://www.osen.co.kr/article/G1112915190",
-                           "source":  "osen.co.kr",
-                           "time":  "11-28 14:47"
-                       },
-                       {
-                           "title":  "콘솔 매출 비중 0.9%…크래프톤, 내년 신작으로 매출 다변화 박차",
-                           "link":  "https://www.newswhoplus.com/news/articleView.html?idxno=75437",
-                           "source":  "newswhoplus.com",
-                           "time":  "11-28 05:00"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "더 깊은 해저로…크래프톤 \u0027서브노티카 2\u0027 첫 대형 업데이트 \u0027타르 트렉...",
@@ -477,12 +457,32 @@
                            "link":  "https://zdnet.co.kr/view/?no=20261227132550",
                            "source":  "zdnet.co.kr",
                            "time":  "12-27 14:32"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "\u0027나\u0027에서 \u0027우리\u0027로…크래프톤, 6개국 청소년 게임 개발 \u0027협업\u0027 여정 공개",
+                           "link":  "https://www.youthdaily.co.kr/news/article.html?no=231725",
+                           "source":  "youthdaily.co.kr",
+                           "time":  "12-28 15:00"
                        },
                        {
-                           "title":  "넥슨·엔씨·크래프톤·넷마블, 신작 공백 메운다..내년 대규모 라인업...",
-                           "link":  "https://kpenews.com/View.aspx?No=4375434",
+                           "title":  "크래프톤, 2027년 \u0027배틀그라운드 e스포츠\u0027 한국 프로팀 8개 확정",
+                           "link":  "https://www.gamevu.co.kr/news/articleView.html?idxno=63547",
+                           "source":  "gamevu.co.kr",
+                           "time":  "12-28 14:52"
+                       },
+                       {
+                           "title":  "크래프톤 \u0027배틀그라운드\u0027, 3년여 만의 신규 맵 \u0027Z\u0027 티저 공개",
+                           "link":  "https://www.gamevu.co.kr/news/articleView.html?idxno=63534",
+                           "source":  "gamevu.co.kr",
+                           "time":  "12-28 11:02"
+                       },
+                       {
+                           "title":  "크래프톤, AI 데이터센터 법인 2500억원 출자..납입 완료일 사흘 앞당겨",
+                           "link":  "https://kpenews.com/View.aspx?No=4376072",
                            "source":  "kpenews.com",
-                           "time":  "12-27 14:10"
+                           "time":  "12-28 09:44"
                        }
                    ]
 }

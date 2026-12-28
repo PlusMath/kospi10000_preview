@@ -282,5 +282,19 @@
                            "source":  "newsquest.co.kr",
                            "time":  "12-24 16:52"
                        }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "삼성E\u0026A 6만9100원으로 하락…삼성전기 세종 신공장 공사 진행",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248150",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 14:46"
+                       },
+                       {
+                           "title":  "중동 화공 플랜트도 회복 조짐…삼성E\u0026A 내년 대형 수주 기대",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517964",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-28 00:06"
+                       }
                    ]
 }

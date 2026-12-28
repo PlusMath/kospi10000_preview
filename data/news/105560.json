@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "KB금융, \u0027올해의 상생기업대상\u0027 대통령표창 수상",
-                           "link":  "https://www.ajunews.com/view/20261127112541142",
-                           "source":  "ajunews.com",
-                           "time":  "11-28 06:02"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "[남기두의 눈] 연임 공식 깬 KB금융…세대교체의 완성은 연말 인사에서",
@@ -411,6 +403,20 @@
                            "link":  "http://www.smarttimes.co.kr/news/articleView.html?idxno=51756",
                            "source":  "smarttimes.co.kr",
                            "time":  "12-27 14:16"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "\u0027실전 금융\u0027 배운다…KB금융, 예비 대학생 캠프 열어",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309092",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-28 15:10"
+                       },
+                       {
+                           "title":  "KB금융그룹, \u0027생산적금융 스토리북\u0027 발간…25조 원 공급 성과·미래산업...",
+                           "link":  "https://www.fntoday.co.kr/news/articleView.html?idxno=411940",
+                           "source":  "fntoday.co.kr",
+                           "time":  "12-28 14:20"
                        }
                    ]
 }

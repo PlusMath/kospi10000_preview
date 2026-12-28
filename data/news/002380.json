@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "일본서 다시 본 KCC 유니폼... 원정까지 찾아온 팬들에 송교창도 뭉클 \"...",
-                           "link":  "https://www.starnewskorea.com/sports/2026/11/28/2026112814343511114",
-                           "source":  "starnewskorea.com",
-                           "time":  "11-28 15:13"
-                       },
-                       {
-                           "title":  "‘전주와 하남을 잇는 열정’ KCC U12 대표팀 전시윤이 그려가는 클럽 농...",
-                           "link":  "https://basketkorea.com/news/newsview.php?ncode=1065574799498136",
-                           "source":  "basketkorea.com",
-                           "time":  "11-28 10:06"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "KCC, 제조 현장 개선 성과로 국가품질경영대회서 8개 상 수상",
@@ -489,6 +475,26 @@
                            "link":  "https://www.newspim.com/news/view/20261226000030",
                            "source":  "newspim.com",
                            "time":  "12-26 10:26"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "예선 탈락의 아픔 딛고 ‘전국 4강 우뚝’ 광명시흥 KCC 중2 대표팀 시흥...",
+                           "link":  "https://basketkorea.com/news/newsview.php?ncode=1065593041363038",
+                           "source":  "basketkorea.com",
+                           "time":  "12-28 15:07"
+                       },
+                       {
+                           "title":  "한국미래환경협회·KCC, 부산 장선종합사회복지관 환경개선",
+                           "link":  "https://www.gukjenews.com/news/articleView.html?idxno=3794213",
+                           "source":  "gukjenews.com",
+                           "time":  "12-28 12:14"
+                       },
+                       {
+                           "title":  "정몽진호 KCC, 기술·품질 경쟁력 결실…4분기에만 15개 상 받아",
+                           "link":  "https://sateconomy.co.kr/news/view/1065580205547777",
+                           "source":  "sateconomy.co.kr",
+                           "time":  "12-28 11:36"
                        }
                    ]
 }

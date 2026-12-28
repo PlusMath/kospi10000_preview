@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "최근 5거래일 삼성SDI 변동성 속 주가 상승",
-                           "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16288307",
-                           "source":  "topstarnews.net",
-                           "time":  "11-28 11:32"
-                       },
-                       {
-                           "title":  "미국 제조업 보호 전쟁 재점화…LG에너지솔루션·삼성SDI 수혜 가능성은...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509109",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-28 08:38"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "3차 ESS 1194MW 삼성SDI 63%·SK온 37% 양분..내달 4일 최종 확정",
@@ -519,6 +505,20 @@
                            "link":  "https://www.joongangenews.com/news/articleView.html?idxno=573541",
                            "source":  "joongangenews.com",
                            "time":  "12-26 07:44"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "삼성SDI, 전기차 넘어 전력망·로봇까지…내년 배터리 수요처 넓힌다",
+                           "link":  "https://www.metroseoul.co.kr/article/20261227500393",
+                           "source":  "metroseoul.co.kr",
+                           "time":  "12-28 14:44"
+                       },
+                       {
+                           "title":  "삼성SDI 42만4000원…미국 ESS용 배터리 공급 일정 주목",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248071",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 13:58"
                        }
                    ]
 }

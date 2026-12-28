@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "IBK기업은행, 직원 주도 AI 개발 공간 \u0027IBK AI 실험실\u0027 개소",
-                           "link":  "https://news.bbsi.co.kr/news/articleView.html?idxno=4121568",
-                           "source":  "bbsi.co.kr",
-                           "time":  "11-28 11:58"
-                       },
-                       {
-                           "title":  "\u00274연승 뒤 3연패\u0027 IBK기업은행, 정관장 원정서 반등 실마리 찾을까...빅...",
-                           "link":  "https://www.maniareport.com/view.php?ud=202611281456589863dad9f33a29_19",
-                           "source":  "maniareport.com",
-                           "time":  "11-28 15:06"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "\"사이버 공격 막아라\" 기업은행, 모의해킹 긴급 확대⋯4대은행도 총력전",
@@ -375,6 +361,20 @@
                            "link":  "https://www.imaeil.com/page/view/2026122712394594299",
                            "source":  "imaeil.com",
                            "time":  "12-27 12:40"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "IBK기업은행, 강원도·기보와 지역기업에 1000억 금융지원…금리 최대 4...",
+                           "link":  "http://www.popcornnews.net/news/articleView.html?idxno=145672",
+                           "source":  "popcornnews.net",
+                           "time":  "12-28 16:00"
+                       },
+                       {
+                           "title":  "IBK기업은행, 포용금융 최고책임자 지정...포용금융 실행력 제고",
+                           "link":  "http://www.sisacast.kr/news/articleView.html?idxno=103614",
+                           "source":  "sisacast.kr",
+                           "time":  "12-28 15:52"
                        }
                    ]
 }

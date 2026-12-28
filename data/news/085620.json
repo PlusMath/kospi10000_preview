@@ -238,5 +238,37 @@
                            "source":  "metroseoul.co.kr",
                            "time":  "12-27 10:18"
                        }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "미래에셋생명, 건강보험 중심 체질 개선…신계약 CSM 2년 새 2.3배",
+                           "link":  "https://www.news1.kr/finance/insurance-card/6399766",
+                           "source":  "뉴스1",
+                           "time":  "12-28 08:36"
+                       },
+                       {
+                           "title":  "미래에셋생명, 고객 응대 직원 대상 \u0027마음토크쇼\u0027 진행… 심리 지원 강...",
+                           "link":  "http://www.biztribune.co.kr/news/articleView.html?idxno=365180",
+                           "source":  "biztribune.co.kr",
+                           "time":  "12-28 13:54"
+                       },
+                       {
+                           "title":  "미래에셋생명, \u0027함께하는 행복한 경로당 만들기\u0027 봉사활동",
+                           "link":  "http://www.newsfc.co.kr/news/articleView.html?idxno=83477",
+                           "source":  "newsfc.co.kr",
+                           "time":  "12-28 11:26"
+                       },
+                       {
+                           "title":  "어르신과 함께한 14년의 나눔…미래에셋생명, 세대 잇는 사회공헌",
+                           "link":  "https://www.ntoday.co.kr/news/articleView.html?idxno=131992",
+                           "source":  "ntoday.co.kr",
+                           "time":  "12-28 09:26"
+                       },
+                       {
+                           "title":  "미래에셋생명, 기본자본 규제 대비 \u0027이상무\u0027",
+                           "link":  "https://news.dealsitetv.com/articles/180408",
+                           "source":  "dealsitetv.com",
+                           "time":  "12-28 09:02"
+                       }
                    ]
 }

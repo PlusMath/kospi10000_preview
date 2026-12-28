@@ -280,5 +280,25 @@
                            "source":  "bizwnews.com",
                            "time":  "12-27 14:38"
                        }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "GC녹십자, 랜섬웨어 공격 피해…\"핵심 기술정보 유출 정황 없어\"",
+                           "link":  "https://www.news1.kr/bio/general/6400485",
+                           "source":  "뉴스1",
+                           "time":  "12-28 15:41"
+                       },
+                       {
+                           "title":  "GC녹십자 해킹 피해… 해커 \"2주 내 협상 안 하면 자료 공개\"",
+                           "link":  "https://www.hankookilbo.com/news/article/A2026122815270000959?did=NA",
+                           "source":  "한국일보",
+                           "time":  "12-28 16:03"
+                       },
+                       {
+                           "title":  "헌재가 취소한 GC녹십자 사건, 대법 본안 심리할 듯…상고기각 가능성도",
+                           "link":  "https://www.mt.co.kr/society/2026/12/28/2026122811142644109",
+                           "source":  "머니투데이",
+                           "time":  "12-28 15:05"
+                       }
                    ]
 }

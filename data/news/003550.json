@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "“팬분들께 죄송한 마음이 컸는데…” LG 주장 박해민, 극장에서 팬들과...",
-                           "link":  "http://www.osen.co.kr/article/G1112916231",
-                           "source":  "osen.co.kr",
-                           "time":  "11-28 14:53"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "LG, 팬들과 \u0027러브기빙데이\u0027 행사 개최…\u0027FA\u0027 박동원·홍창기도 깜짝 등장",
@@ -243,6 +235,26 @@
                            "link":  "https://mhnse.com/news/articleView.html?idxno=1754143",
                            "source":  "mhnse.com",
                            "time":  "12-27 15:03"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "박동원 보내고도 외부 영입 선 그은 LG…FA 시장 남은 유일한 포수 최재...",
+                           "link":  "https://sports.donga.com/sports/article/all/20261228/135277110/1",
+                           "source":  "sports.donga.com",
+                           "time":  "12-28 15:57"
+                       },
+                       {
+                           "title":  "LG CNS, 기술지원 시스템도 침해…고객사 개인정보 유출",
+                           "link":  "https://byline.network/?p=9004111222633594",
+                           "source":  "byline.network",
+                           "time":  "12-28 15:56"
+                       },
+                       {
+                           "title":  "AI발 보안 우려에…삼성SDS·LG CNS 한달새 70%↑",
+                           "link":  "https://news.bizwatch.co.kr/article/mobile/2026/12/28/0024",
+                           "source":  "bizwatch.co.kr",
+                           "time":  "12-28 15:55"
                        }
                    ]
 }

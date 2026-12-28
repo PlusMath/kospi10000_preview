@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "아모레퍼시픽, AI 대화 업무도구 개발… ‘바이브 코딩’ 확대",
-                           "link":  "https://www.segye.com/newsView/20261127506097?OutUrl=naver",
-                           "source":  "세계일보",
-                           "time":  "11-28 10:55"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "K뷰티 해외 확장에 아모레퍼시픽·에이피알·코스맥스도 부각",
@@ -397,6 +389,32 @@
                            "link":  "http://www.weeklytoday.com/news/articleView.html?idxno=806839",
                            "source":  "weeklytoday.com",
                            "time":  "12-24 15:20"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "아모레퍼시픽, 인도네시아 주거환경 개선…에너지 절약·여성 일자리 지...",
+                           "link":  "https://www.e-science.co.kr/news/articleView.html?idxno=143261",
+                           "source":  "e-science.co.kr",
+                           "time":  "12-28 15:10"
+                       },
+                       {
+                           "title":  "아모레퍼시픽, 12월 소비자 글 30% 증가...온라인 호감도도 개선",
+                           "link":  "https://www.thebigdata.co.kr/view.php?ud=202612281238222374d0a8833aad_23",
+                           "source":  "thebigdata.co.kr",
+                           "time":  "12-28 12:48"
+                       },
+                       {
+                           "title":  "아모레퍼시픽 \u0027비레디\u0027, 육군 32사단에 \u00271억3000만원\u0027 상당 제품 기부......",
+                           "link":  "http://www.bizwnews.com/news/articleView.html?idxno=156413",
+                           "source":  "bizwnews.com",
+                           "time":  "12-28 12:36"
+                       },
+                       {
+                           "title":  "진코스텍, 하이드로겔 마스크 \u0027폭증\u0027에 아모레퍼시픽 계열사 납품 \u0027임박...",
+                           "link":  "http://www.newsprime.co.kr/news/article.html?no=760822",
+                           "source":  "newsprime.co.kr",
+                           "time":  "12-28 08:04"
                        }
                    ]
 }

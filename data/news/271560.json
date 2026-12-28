@@ -332,5 +332,37 @@
                            "source":  "SBS",
                            "time":  "12-27 14:28"
                        }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출",
+                           "link":  "https://www.kbsm.net/news/view.php?idx=547576",
+                           "source":  "kbsm.net",
+                           "time":  "12-28 14:18"
+                       },
+                       {
+                           "title":  "오리온·투썸까지…식품업계 개인정보 유출 줄이어",
+                           "link":  "https://www.newsis.com/view/NISX20261228_0003925977",
+                           "source":  "뉴시스",
+                           "time":  "12-28 15:06"
+                       },
+                       {
+                           "title":  "CU·오리온·홈플러스도 털렸다…유통가 잇단 개인정보 유출",
+                           "link":  "https://www.newstree.kr/article/view/ntr202612280014",
+                           "source":  "newstree.kr",
+                           "time":  "12-28 15:24"
+                       },
+                       {
+                           "title":  "2860억원 투자… 오리온, 베트남 생산·물류망 재편",
+                           "link":  "http://www.the-biz.co.kr/news/articleView.html?idxno=734215",
+                           "source":  "the-biz.co.kr",
+                           "time":  "12-28 15:18"
+                       },
+                       {
+                           "title":  "오리온 \"정보 유출 깊이 사과\"…서버 격리·개별 통지 완료",
+                           "link":  "http://www.dailypop.kr/news/articleView.html?idxno=106312",
+                           "source":  "dailypop.kr",
+                           "time":  "12-28 11:36"
+                       }
                    ]
 }

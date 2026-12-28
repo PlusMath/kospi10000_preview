@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "일본, 한국산 비스페놀A에 7% 반덤핑 관세…LG화학 제품 제외",
-                           "link":  "https://www.kpinews.kr/newsView/1065613881972061",
-                           "source":  "kpinews.kr",
-                           "time":  "11-28 20:57"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "LG화학, 엔솔 차입약정 완화…단기 유동성 숨통",
@@ -461,6 +453,14 @@
                            "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=308670",
                            "source":  "financialpost.co.kr",
                            "time":  "12-26 07:00"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "김동춘 LG화학 석유화학 재편 연내 매듭 불투명, LG엔솔 주가 하락에 부...",
+                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=455415",
+                           "source":  "businesspost.co.kr",
+                           "time":  "12-28 15:42"
                        }
                    ]
 }

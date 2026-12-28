@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "삼성전자 부스 방문한 한성숙 총리",
-                           "link":  "https://www.news1.kr/photos/8237561",
-                           "source":  "뉴스1",
-                           "time":  "11-28 15:07"
-                       },
-                       {
-                           "title":  "삼성전자 30조 배당…외국인 15조 향방에 쏠린 눈",
-                           "link":  "https://www.ebn.co.kr/news/articleView.html?idxno=1733316",
-                           "source":  "ebn.co.kr",
-                           "time":  "11-28 15:24"
-                       },
-                       {
-                           "title":  "\"삼성전자 7만원도 위태롭다\"…반도체 전문가, AI 거품 붕괴 가능성 경...",
-                           "link":  "https://www.jemin.com/news/articleView.html?idxno=848739",
-                           "source":  "jemin.com",
-                           "time":  "11-28 14:50"
-                       },
-                       {
-                           "title":  "유진투자증권 \"우주 데이터센터 100만기 시대 개막\"…삼성전자·한화솔...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509150",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-28 14:38"
-                       },
-                       {
-                           "title":  "전문가 “삼성전자 4만원 갈 수도” 섬뜩 경고…‘67만원’ 장밋빛 전망...",
-                           "link":  "https://www.kyeonggi.com/article/20261128580078",
-                           "source":  "kyeonggi.com",
-                           "time":  "11-28 14:00"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "오픈AI네트워킹코리아서 대상 LG전자·최우수 삼성전자",
@@ -623,6 +591,38 @@
                            "link":  "https://www.straightnews.co.kr/news/articleView.html?idxno=318617",
                            "source":  "straightnews.co.kr",
                            "time":  "12-27 15:54"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "삼성전자, 새해 \u0027삼세페\u0027 품목 23개로 확대… 스마트폰·소상공인 혜택...",
+                           "link":  "https://www.koreaittimes.com/news/articleView.html?idxno=160591",
+                           "source":  "koreaittimes.com",
+                           "time":  "12-28 15:58"
+                       },
+                       {
+                           "title":  "박학규 삼성전자 사업지원실장 CFO 시절 사장실 뚫렸다···수행비서가...",
+                           "link":  "https://www.the-today.com/news/articleView.html?idxno=95842",
+                           "source":  "the-today.com",
+                           "time":  "12-28 15:56"
+                       },
+                       {
+                           "title":  "SK하이닉스 차기 HBM4E 12단 대신 8단 대량생산 베팅, 삼성전자 추격에 ...",
+                           "link":  "https://www.huffingtonpost.kr/article/263300",
+                           "source":  "huffingtonpost.kr",
+                           "time":  "12-28 15:56"
+                       },
+                       {
+                           "title":  "[반도체 정산 ①] 삼성전자 \u0027세계 최초\u0027 HBM4 진격…반도체 분기익 100조...",
+                           "link":  "https://www.econovill.com/news/articleView.html?idxno=762416",
+                           "source":  "econovill.com",
+                           "time":  "12-28 15:56"
+                       },
+                       {
+                           "title":  "이원진 삼성전자 사장 “에이전틱 AI, TV 역할 재정의…초개인화 시대”",
+                           "link":  "https://www.metroseoul.co.kr/article/20261228500876",
+                           "source":  "metroseoul.co.kr",
+                           "time":  "12-28 15:54"
                        }
                    ]
 }

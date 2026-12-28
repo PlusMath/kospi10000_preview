@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "금광업체 주가 일제히 뛰었다…국내 고려아연 풍산에도 관심 확산",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509091",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-28 07:36"
-                       },
-                       {
-                           "title":  "[사회공헌 Pick] 한국도로공사서비스·LH·고려아연, 헌혈 나눔·사할린...",
-                           "link":  "https://www.lcnews.co.kr/news/articleView.html?idxno=212189",
-                           "source":  "lcnews.co.kr",
-                           "time":  "11-28 06:00"
-                       },
-                       {
-                           "title":  "[기자수첩] 고려아연 경영권 분쟁 \u0027의혹\u0027과 \u0027허위\u0027 사이, 증거로 답할 때...",
-                           "link":  "https://www.livesnews.com/news/article.html?no=66476",
-                           "source":  "livesnews.com",
-                           "time":  "11-28 03:48"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "[르포] \u0027광물이 보물이 되는 곳\u0027 고려아연 온산제련소를 가다",
@@ -695,6 +675,38 @@
                            "link":  "https://www.joongangenews.com/news/articleView.html?idxno=573583",
                            "source":  "joongangenews.com",
                            "time":  "12-26 09:30"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "올해 희토류·동박 성과 낸 최윤범號 고려아연…내년 美 \u0027크루서블\u0027 착공...",
+                           "link":  "https://www.newsis.com/view/NISX20261228_0003925744",
+                           "source":  "뉴시스",
+                           "time":  "12-28 12:01"
+                       },
+                       {
+                           "title":  "‘순환경제 모델’ 고려아연 계열 이웃돕기 2000만원 내놓다",
+                           "link":  "https://biz.heraldcorp.com/article/10981779?ref=naver",
+                           "source":  "헤럴드경제",
+                           "time":  "12-28 14:31"
+                       },
+                       {
+                           "title":  "[마켓인]고려아연 이사회 뒤집히나…‘직무정지 가처분’ 이번주 분수령",
+                           "link":  "https://www.edaily.co.kr/News/Read?newsId=02804406645683112\u0026mediaCodeNo=257\u0026utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=news_syndication\u0026utm_content=original_article",
+                           "source":  "이데일리",
+                           "time":  "12-28 12:09"
+                       },
+                       {
+                           "title":  "[최윤범의 고려아연, 책임경영 시험대④] 최윤범 체제의 고려아연, 미래...",
+                           "link":  "http://www.smarttimes.co.kr/news/articleView.html?idxno=51736",
+                           "source":  "smarttimes.co.kr",
+                           "time":  "12-28 15:22"
+                       },
+                       {
+                           "title":  "[고려아연 美로비]③ \"영풍이 고려아연 100% 소유\"…1년 넘게 안 고친 美...",
+                           "link":  "https://www.bloter.net/news/articleView.html?idxno=682086",
+                           "source":  "bloter.net",
+                           "time":  "12-28 09:30"
                        }
                    ]
 }

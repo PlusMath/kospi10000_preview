@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "\u0027명가 부활\u0027 꿈꾸는 삼성화재, 1114일 만에 선두…V리그 판도 흔든다",
-                           "link":  "https://www.news1.kr/sports/volleyball/6368510",
-                           "source":  "뉴스1",
-                           "time":  "11-28 05:40"
-                       },
-                       {
-                           "title":  "4연승 삼성화재, 3년 만에 1위로",
-                           "link":  "https://www.chosun.com/sports/volleyball/2026/11/28/NDNNZWPJGREYTORFBIWJ5XOL5E/?utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=naver-news",
-                           "source":  "조선일보",
-                           "time":  "11-28 00:34"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "삼성화재 공격",
@@ -425,6 +411,26 @@
                            "link":  "https://www.newspim.com/news/view/20261226000054",
                            "source":  "newspim.com",
                            "time":  "12-27 09:00"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "[프로배구] 상무 2차 모집에 17명 지원…삼성화재 최다 7명",
+                           "link":  "https://www.newspim.com/news/view/20261228000779",
+                           "source":  "newspim.com",
+                           "time":  "12-28 15:25"
+                       },
+                       {
+                           "title":  "신뢰도 상승 \u0027삼성화재\u0027 12월 소비자 관심도 2.4배...부정 포스팅 18% 감...",
+                           "link":  "https://www.thebigdata.co.kr/view.php?ud=202612281236087785d0a8833aad_23",
+                           "source":  "thebigdata.co.kr",
+                           "time":  "12-28 12:42"
+                       },
+                       {
+                           "title":  "남자배구 삼성화재, 왕빈 공백 딛고 우리카드에 3-1 역전승",
+                           "link":  "https://www.joongangenews.com/news/articleView.html?idxno=573710",
+                           "source":  "joongangenews.com",
+                           "time":  "12-28 11:00"
                        }
                    ]
 }

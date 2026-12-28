@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "[비즈+]GS, 동해에 1.2GW AI 데이터센터 착공…15조원 투자 본격화",
-                           "link":  "https://www.businessplus.kr/news/articleView.html?idxno=120662",
-                           "source":  "businessplus.kr",
-                           "time":  "11-28 15:56"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "GS그룹, 동해 AI 데이터센터 착공…허태수 “AI 산업 명소로”",
@@ -153,6 +145,14 @@
                            "link":  "https://www.etnews.com/20261226000077",
                            "source":  "etnews.com",
                            "time":  "12-27 16:01"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "허태수 GS 회장 \"쌓아온 역량, AI 생태계 연결해 성장 기회 만들자\"",
+                           "link":  "https://www.hankookilbo.com/news/article/A2026122814560005425?did=NA",
+                           "source":  "한국일보",
+                           "time":  "12-28 15:56"
                        }
                    ]
 }

@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "\"감기 조심하세요\" 한국전력·OK저축은행 선수단 감기로 \u0027콜록 콜록\u0027 [MD...",
-                           "link":  "https://www.mydaily.co.kr/page/view/2026112814210091078",
-                           "source":  "mydaily.co.kr",
-                           "time":  "11-28 14:23"
-                       },
-                       {
-                           "title":  "한국전력, 국립생태원과 \u0027뱀 접촉 정전 예방 및 멸종위기종 보호\u0027 업무...",
-                           "link":  "http://www.econonews.co.kr/news/articleView.html?idxno=447870",
-                           "source":  "econonews.co.kr",
-                           "time":  "11-28 13:20"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "한국전력, 에너지 공공기관 최초 \u00272026 굿 인플루언서 어워즈\u0027 수상",
@@ -177,6 +163,14 @@
                            "link":  "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045208",
                            "source":  "kihoilbo.co.kr",
                            "time":  "12-27 09:24"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "한국전력 2만7400원 소폭 상승…1분기 연료비 조정단가 유지",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248151",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 14:46"
                        }
                    ]
 }

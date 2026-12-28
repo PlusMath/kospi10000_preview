@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-28":  [
-                       {
-                           "title":  "11월 4주차 한화솔루션 주가 상승 마감",
-                           "link":  "https://www.joongangenews.com/news/articleView.html?idxno=567314",
-                           "source":  "joongangenews.com",
-                           "time":  "11-28 11:00"
-                       }
-                   ],
     "2026-11-29":  [
                        {
                            "title":  "탠덤셀에 2.1조원 쏟는다…한화솔루션, 기술 투자와 재무 부담 사이",
@@ -363,6 +355,34 @@
                            "link":  "https://www.huffingtonpost.kr/article/263256",
                            "source":  "huffingtonpost.kr",
                            "time":  "12-25 07:00"
+                       }
+                   ],
+    "2026-12-28":  [
+                       {
+                           "title":  "한화솔루션·대명에너지 \u0027기지개\u0027...신재생에너지 투자 기대 다시 커진...",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518376",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-28 15:10"
+                       },
+                       {
+                           "title":  "한화솔루션 2만2900원…한화임팩트 지분 유동화 추진",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248109",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-28 14:16"
+                       },
+                       {
+                           "title":  "여수환경운동연합, 한화솔루션 반복되는 \u0027환경법 위반\u0027 책임 강화 촉구",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=308992",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-28 09:10"
+                       }
+                   ],
+    "2026-12-27":  [
+                       {
+                           "title":  "한화솔루션 여수 또 \u0027자가측정 위반\u0027...재발 방지 무색",
+                           "link":  "https://www.ikbc.co.kr/article/view/kbc202612270042",
+                           "source":  "ikbc.co.kr",
+                           "time":  "12-27 21:10"
                        }
                    ]
 }
