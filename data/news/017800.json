@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "현대엘리베이터, 업계 최초 자율준수무역거래자 AA등급 획득",
-                           "link":  "https://www.dynews.co.kr/news/articleView.html?idxno=876093",
-                           "source":  "dynews.co.kr",
-                           "time":  "11-29 16:52"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "DS투자증권 \"현대엘리베이터, 서비스 성장·주주환원 주목…목표가 11만...",
@@ -179,22 +171,36 @@
                    ],
     "2026-12-28":  [
                        {
-                           "title":  "현대엘리베이터, 직장내 인권 캠페인 \u0027라잇 나우\u0027 진행",
-                           "link":  "https://www.news1.kr/industry/general-industry/6400162",
-                           "source":  "뉴스1",
-                           "time":  "12-28 11:29"
-                       },
-                       {
-                           "title":  "[인권경영] 현대엘리베이터 \u0027라잇 나우\u0027 문화 확산...\"작은 의견도 조직...",
-                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309105",
-                           "source":  "financialpost.co.kr",
-                           "time":  "12-28 15:30"
+                           "title":  "현대엘리베이터, 인권경영 체계 강화… 고충접수 확대·신고자 보호",
+                           "link":  "http://www.biztribune.co.kr/news/articleView.html?idxno=365224",
+                           "source":  "biztribune.co.kr",
+                           "time":  "12-28 17:20"
                        },
                        {
                            "title":  "[산업 레이더] 두산그룹·두산로보틱스·현대엘리베이터, 연말 행보… 성...",
                            "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204812",
                            "source":  "thevaluenews.co.kr",
                            "time":  "12-28 15:30"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "현대엘리베이터, 직장 내 인권 캠페인 \u0027라잇 나우\u0027 진행",
+                           "link":  "https://www.getnews.co.kr/news/articleView.html?idxno=892282",
+                           "source":  "getnews.co.kr",
+                           "time":  "12-29 09:16"
+                       },
+                       {
+                           "title":  "현대엘리베이터, 12월 엘리베이터 브랜드평판 빅데이터 1위…오티스·티...",
+                           "link":  "https://www.thebigdata.co.kr/view.php?ud=202612290746151206d0a8833aad_23",
+                           "source":  "thebigdata.co.kr",
+                           "time":  "12-29 07:54"
+                       },
+                       {
+                           "title":  "[위클리오늘] 산업일반 소식_SK오션플랜트, 현대엘리베이터(12.29)",
+                           "link":  "http://www.weeklytoday.com/news/articleView.html?idxno=807171",
+                           "source":  "weeklytoday.com",
+                           "time":  "12-29 11:28"
                        }
                    ]
 }

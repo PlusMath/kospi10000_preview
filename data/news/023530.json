@@ -149,22 +149,30 @@
                    ],
     "2026-12-28":  [
                        {
-                           "title":  "롯데쇼핑 영업이익 62% 늘어도 PBR 0.14배, 신동빈 \u002710년 정체\u0027 벗어날 성...",
-                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=455390",
+                           "title":  "대신증권 \"롯데쇼핑, 내년 상반기까지 고난..목표가 하향\"",
+                           "link":  "http://www.breaknews.com/1264567",
+                           "source":  "breaknews.com",
+                           "time":  "12-28 16:48"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "[클릭 e종목]\u0027실적 부진\u0027 롯데쇼핑, 목표가↓…최선호주 유지, 왜?",
+                           "link":  "https://view.asiae.co.kr/article/2026122817254566979",
+                           "source":  "아시아경제",
+                           "time":  "12-29 07:00"
+                       },
+                       {
+                           "title":  "한화투자증권 \"롯데쇼핑 목표주가 하향, 백화점 실적 부진하고 희망퇴직...",
+                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=455482",
                            "source":  "businesspost.co.kr",
-                           "time":  "12-28 14:34"
+                           "time":  "12-29 10:42"
                        },
                        {
-                           "title":  "롯데쇼핑, 4분기 영업익 전망 1100억 \u0027싹둑\u0027… \"두루 부진\"",
-                           "link":  "https://www.ilovepc.co.kr/news/articleView.html?idxno=61779",
-                           "source":  "ilovepc.co.kr",
-                           "time":  "12-28 11:46"
-                       },
-                       {
-                           "title":  "[연말결산] 롯데쇼핑, 재무 관리·혁신 투자 \u0027양면과제\u0027… 실용주의 노...",
-                           "link":  "https://www.economytalk.kr/news/articleView.html?idxno=426082",
-                           "source":  "economytalk.kr",
-                           "time":  "12-28 06:38"
+                           "title":  "롯데쇼핑 채용·연봉·복지 총정리… 신동빈 회장과 4인 대표 체제",
+                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088702",
+                           "source":  "newsclaim.co.kr",
+                           "time":  "12-29 00:00"
                        }
                    ]
 }

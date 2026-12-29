@@ -7,14 +7,6 @@
                            "time":  "11-30 20:28"
                        }
                    ],
-    "2026-11-29":  [
-                       {
-                           "title":  "AI 데이터센터 전력망 투자 확대…LS ELECTRIC·HD현대일렉트릭 노려라",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509330",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-29 17:56"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "HD현대일렉트릭 48만3500원…3분기 수주잔고 88억달러",
@@ -391,6 +383,14 @@
                            "link":  "https://kpenews.com/View.aspx?No=4375923",
                            "source":  "kpenews.com",
                            "time":  "12-28 07:56"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "[Biz\u0026Law] HD현대일렉트릭, 美 보복해고 피소…경영진 회유·압박 의혹",
+                           "link":  "http://www.the-biz.co.kr/news/articleView.html?idxno=734259",
+                           "source":  "the-biz.co.kr",
+                           "time":  "12-29 14:54"
                        }
                    ]
 }

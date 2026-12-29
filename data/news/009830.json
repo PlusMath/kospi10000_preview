@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "탠덤셀에 2.1조원 쏟는다…한화솔루션, 기술 투자와 재무 부담 사이",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509260",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-29 10:32"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "한화솔루션, 첨단소재 매각설에 \"결정된 바 없어\"",
@@ -383,6 +375,26 @@
                            "link":  "https://www.ikbc.co.kr/article/view/kbc202612270042",
                            "source":  "ikbc.co.kr",
                            "time":  "12-27 21:10"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "IBK기업은행-한화솔루션, \u0027그린e안심결제시스템\u0027 업무협약",
+                           "link":  "https://hbnpress.com/news/view/1065596251131631",
+                           "source":  "hbnpress.com",
+                           "time":  "12-29 16:00"
+                       },
+                       {
+                           "title":  "한화솔루션, 한화첨단소재 매각 추진 보도에 대한 입장",
+                           "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16312899",
+                           "source":  "topstarnews.net",
+                           "time":  "12-29 16:00"
+                       },
+                       {
+                           "title":  "한화솔루션 18.72% 상승…거래량 948만 주 넘어",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248369",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-29 15:00"
                        }
                    ]
 }

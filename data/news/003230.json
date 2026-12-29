@@ -460,5 +460,37 @@
                            "source":  "seoultimes.news",
                            "time":  "12-28 08:00"
                        }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "방어주 넘어 성장주로…삼양식품·누보 \u0027K푸드\u0027 모멘텀 기대",
+                           "link":  "https://www.hankyung.com/article/2026122972476",
+                           "source":  "한국경제",
+                           "time":  "12-29 08:19"
+                       },
+                       {
+                           "title":  "[단독] 삼양식품 \u0027AI·로봇 공정\u0027으로 제조 혁신...원가 \u002735%\u0027 절감",
+                           "link":  "https://www.newspim.com/news/view/20261229000234",
+                           "source":  "newspim.com",
+                           "time":  "12-29 15:05"
+                       },
+                       {
+                           "title":  "불닭 포장에 거꾸로 태극기?…삼양식품, \"한국산 표시 디자인일 뿐\"",
+                           "link":  "https://www.1conomynews.co.kr/news/articleView.html?idxno=52389",
+                           "source":  "1conomynews.co.kr",
+                           "time":  "12-29 10:24"
+                       },
+                       {
+                           "title":  "리스큐어·삼양식품, 포스트바이오틱스 혈당 개선 가능성 확인",
+                           "link":  "https://www.medicopharma.co.kr/news/articleView.html?idxno=71122",
+                           "source":  "medicopharma.co.kr",
+                           "time":  "12-29 08:22"
+                       },
+                       {
+                           "title":  "중국서 11억 개, 글로벌 생산능력 40억 개… 삼양식품, 수출 넘어 현지 ...",
+                           "link":  "https://www.economytalk.kr/news/articleView.html?idxno=426138",
+                           "source":  "economytalk.kr",
+                           "time":  "12-29 04:42"
+                       }
                    ]
 }

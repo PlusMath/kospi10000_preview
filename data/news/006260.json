@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "경제단체 수장 임기 줄줄이 만료…대한상의 회장에 LS 구자열 유력",
-                           "link":  "https://www.news1.kr/industry/general-industry/6368842",
-                           "source":  "뉴스1",
-                           "time":  "11-29 06:30"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "LS 21만2500원 마감…12.37% 상승",
@@ -153,6 +145,14 @@
                            "link":  "https://www.koreaherald.com/article/10981720?ref=naver",
                            "source":  "코리아헤럴드",
                            "time":  "12-28 14:07"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "LS Electric leads power equipment peers in operating margin gains",
+                           "link":  "https://www.koreatimes.co.kr/path/A2026122915340003387",
+                           "source":  "koreatimes.co.kr",
+                           "time":  "12-29 15:44"
                        }
                    ]
 }

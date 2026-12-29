@@ -514,5 +514,37 @@
                            "source":  "ekn.kr",
                            "time":  "12-28 12:30"
                        }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "[민주 유통가] 퍼실·KT\u0026G·한샘",
+                           "link":  "http://www.iminju.net/news/articleView.html?idxno=174718",
+                           "source":  "iminju.net",
+                           "time":  "12-29 15:10"
+                       },
+                       {
+                           "title":  "KT\u0026G, 드로잉 작가 협업 \u0027릴 하이브리드 3.0 아트 컬렉션\u0027 출시",
+                           "link":  "http://www.biztribune.co.kr/news/articleView.html?idxno=365255",
+                           "source":  "biztribune.co.kr",
+                           "time":  "12-29 14:50"
+                       },
+                       {
+                           "title":  "\"1600억이나 투자했는데\"…KT\u0026G \u0027루프\u0027, 면세점 첫무대부터 안갯속",
+                           "link":  "https://www.ezyeconomy.com/news/articleView.html?idxno=243336",
+                           "source":  "ezyeconomy.com",
+                           "time":  "12-29 14:16"
+                       },
+                       {
+                           "title":  "경총, 네이버·아모레퍼시픽·KT\u0026G·행복나눔재단 등 \u0027청년도약 멤버십...",
+                           "link":  "https://www.getnews.co.kr/news/articleView.html?idxno=892304",
+                           "source":  "getnews.co.kr",
+                           "time":  "12-29 14:00"
+                       },
+                       {
+                           "title":  "KT\u0026G, 영진약품에 190억원 긴급수혈 경영개선 나서",
+                           "link":  "https://www.the-today.com/news/articleView.html?idxno=95872",
+                           "source":  "the-today.com",
+                           "time":  "12-29 13:44"
+                       }
                    ]
 }

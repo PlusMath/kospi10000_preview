@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "농심, PMGC 건틀릿 7위…키움 DRX와 그린조 출전",
-                           "link":  "https://www.kmib.co.kr/article/20261129500180",
-                           "source":  "국민일보",
-                           "time":  "11-29 11:36"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "1985년생 국민 스낵의 변신…농심 오징어집, 41년 만에 매운맛 입었다",
@@ -449,6 +441,32 @@
                            "link":  "https://www.busan.com/view/busan/view.php?code=2026122814041683831",
                            "source":  "busan.com",
                            "time":  "12-28 14:05"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "농심, 中 상하이 힐튼호텔에 신라면 체험 공간 조성",
+                           "link":  "https://biz.chosun.com/distribution/food/2026/12/29/KK3GTFIDZVFMRGO6ILAD2HHYTU/?utm_source=naver\u0026utm_medium=original\u0026utm_campaign=biz",
+                           "source":  "조선비즈",
+                           "time":  "12-29 14:30"
+                       },
+                       {
+                           "title":  "농심 상하이 체험 마케팅, \u0027신라면 분식\u0027 눈길",
+                           "link":  "https://www.newsq.co.kr/news/articleView.html?idxno=501541",
+                           "source":  "newsq.co.kr",
+                           "time":  "12-29 15:22"
+                       },
+                       {
+                           "title":  "[식품업계 소식]농심, 빙그레, 풀무원",
+                           "link":  "https://www.ngonews.kr/news/articleView.html?idxno=247385",
+                           "source":  "ngonews.kr",
+                           "time":  "12-29 14:30"
+                       },
+                       {
+                           "title":  "농심, 코코이찌방야 우수 가맹점 3곳 포상…내년 초 \u0027Select 모델\u0027 확대",
+                           "link":  "https://www.cstimes.com/news/articleView.html?idxno=733667",
+                           "source":  "cstimes.com",
+                           "time":  "12-29 14:14"
                        }
                    ]
 }

@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "삼성중공업, 신용등급 A로 상향…\u0027재무 정상화\u0027 속도",
-                           "link":  "https://www.bloter.net/news/articleView.html?idxno=679905",
-                           "source":  "bloter.net",
-                           "time":  "11-29 14:00"
-                       },
-                       {
-                           "title":  "고선가 선박이 실적으로 바뀐다…한화오션·삼성중공업 힘찬 \u0027뱃노래\u0027",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509314",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-29 15:44"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "삼성중공업, 자사주 9703억어치 소각…\"주주가치 제고\"",
@@ -453,6 +439,20 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248082",
                            "source":  "job-post.co.kr",
                            "time":  "12-28 14:02"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "삼성중공업 1만5,840원…장중 1만6,000원 근접",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248388",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-29 15:06"
+                       },
+                       {
+                           "title":  "삼성중공업 4%대 낙폭…조선주 대체로 약세, HD한국조선해양은 1%대",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639681",
+                           "source":  "cbci.co.kr",
+                           "time":  "12-29 06:20"
                        }
                    ]
 }

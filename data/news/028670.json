@@ -119,18 +119,14 @@
                            "link":  "https://www.energy-news.co.kr/news/articleView.html?idxno=230912",
                            "source":  "energy-news.co.kr",
                            "time":  "12-28 12:22"
-                       },
+                       }
+                   ],
+    "2026-12-29":  [
                        {
-                           "title":  "팬오션 vs 대한해운, LNG선 이익 192억 갈린 이유는",
-                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=898634",
-                           "source":  "hansbiz.co.kr",
-                           "time":  "12-28 09:30"
-                       },
-                       {
-                           "title":  "인사/ 팬오션",
-                           "link":  "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148786",
-                           "source":  "ksg.co.kr",
-                           "time":  "12-28 09:20"
+                           "title":  "팬오션, VLCC 2→14척...내년 운임 2025년보다 두 배 전망",
+                           "link":  "https://www.fnnews.com/news/202612290813332019",
+                           "source":  "파이낸셜뉴스",
+                           "time":  "12-29 09:02"
                        }
                    ]
 }

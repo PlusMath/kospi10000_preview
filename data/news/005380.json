@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "국민성장펀드, 현대차·두산·대한항공 4.3조 지원",
-                           "link":  "http://www.yonhapnewstv.co.kr/news/MYH20261129152929aSi",
-                           "source":  "연합뉴스TV",
-                           "time":  "11-29 15:30"
-                       },
-                       {
-                           "title":  "국민성장펀드, 새만금 GPU 도입에 2조2000억 지원···현대차그룹 ‘피...",
-                           "link":  "https://www.khan.co.kr/article/202611291507001",
-                           "source":  "경향신문",
-                           "time":  "11-29 15:07"
-                       },
-                       {
-                           "title":  "45도 사막서 지구 883바퀴 달렸다… 현대차, 품질 신화 쐈다",
-                           "link":  "https://www.mk.co.kr/article/12220910",
-                           "source":  "매일경제",
-                           "time":  "11-29 14:27"
-                       },
-                       {
-                           "title":  "‘70만 원일 때 다 팔걸’…김구라, 현대차 주가에 한숨 쉰 이유 [잇슈#...",
-                           "link":  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725374\u0026ref=A",
-                           "source":  "KBS",
-                           "time":  "11-29 15:14"
-                       },
-                       {
-                           "title":  "현대차, 내년 창립 60주년…생산·상품·자율주행 ‘미래 성장’ 시험대",
-                           "link":  "https://www.dt.co.kr/article/12097830?ref=naver",
-                           "source":  "dt.co.kr",
-                           "time":  "11-29 15:43"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "현대차·기아 ‘모베드’ 양산 1호, 방사성폐기물 시설 순찰한다",
@@ -869,6 +837,20 @@
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518415",
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-28 15:56"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "로봇에 꽂힌 삼성·현대차·LG…美서 핵심 기술 확보전",
+                           "link":  "https://www.dt.co.kr/article/12102994?ref=naver",
+                           "source":  "dt.co.kr",
+                           "time":  "12-29 15:26"
+                       },
+                       {
+                           "title":  "현대차 안방서 무슨 일이…10만 대 줄고 기아에 승용차 1위도 내줬다",
+                           "link":  "https://thedrive.co.kr/news/newsview.php?ncode=1065592603621363",
+                           "source":  "thedrive.co.kr",
+                           "time":  "12-29 15:04"
                        }
                    ]
 }

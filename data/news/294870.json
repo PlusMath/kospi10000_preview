@@ -212,5 +212,31 @@
                            "source":  "breaknews.com",
                            "time":  "12-28 15:54"
                        }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "아파트 정원에 담은 한국의 멋…IPARK현대산업개발, 아이파크 조경 디자...",
+                           "link":  "https://www.fnnews.com/news/202612291419569721",
+                           "source":  "파이낸셜뉴스",
+                           "time":  "12-29 14:36"
+                       },
+                       {
+                           "title":  "IPARK현대산업개발, 장애인 예술단 연말 음악회 ‘겨울의 소리’",
+                           "link":  "https://www.mk.co.kr/article/12242563",
+                           "source":  "매일경제",
+                           "time":  "12-29 07:55"
+                       },
+                       {
+                           "title":  "IPARK현대산업개발, 도시정비 수주 신기록 … 연간 6조8216억원 달성",
+                           "link":  "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950149.html",
+                           "source":  "biz.newdaily.co.kr",
+                           "time":  "12-29 11:36"
+                       },
+                       {
+                           "title":  "[코스피·코스닥,현대로템 한화오션 브이엠 SNT에너지 IPARK현대산업개발...",
+                           "link":  "https://www.public25.com/news/articleView.html?idxno=61151",
+                           "source":  "public25.com",
+                           "time":  "12-29 07:44"
+                       }
                    ]
 }

@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "카카오페이·NHN KCP·보안주 주목…스테이블코인 법제화가 바꿀 시장",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509208",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-29 07:20"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "대신證 \"NHN, GPU 서비스 성장에 기업가치 재평가 기대…목표가 8만5000원...",
@@ -377,6 +369,20 @@
                            "link":  "https://www.etoday.co.kr/news/view/2665934",
                            "source":  "etoday.co.kr",
                            "time":  "12-28 16:00"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "NHN·KT·네이버·카카오까지 연쇄 해킹 비상…과기부, 클라우드 업계 긴...",
+                           "link":  "https://www.newsis.com/view/NISX20261229_0003927848",
+                           "source":  "뉴시스",
+                           "time":  "12-29 15:19"
+                       },
+                       {
+                           "title":  "NHN 해킹 신고 날 보안인증 연장한 정부…사후 점검도 손 놨다",
+                           "link":  "https://www.bloter.net/news/articleView.html?idxno=682671",
+                           "source":  "bloter.net",
+                           "time":  "12-29 16:02"
                        }
                    ]
 }

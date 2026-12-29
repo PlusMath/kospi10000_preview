@@ -206,5 +206,37 @@
                            "source":  "ajunews.com",
                            "time":  "12-28 11:08"
                        }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "LS에코에너지 5만7,600원…베트남 데이터센터 부품 설비 투자",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248414",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-29 15:22"
+                       },
+                       {
+                           "title":  "해저케이블 수요 커진다…LS에코에너지·LS마린솔루션 주목",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518790",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-29 14:32"
+                       },
+                       {
+                           "title":  "[특징주]LS에코에너지, 美 수출통제법 발효 수순에 9.67% 상승…비중국...",
+                           "link":  "https://www.namdonews.com/news/articleView.html?idxno=933395",
+                           "source":  "namdonews.com",
+                           "time":  "12-29 09:10"
+                       },
+                       {
+                           "title":  "[특징주] 中 희토류 수출 통제 우려에 LS에코에너지·유니온머티리얼 등...",
+                           "link":  "https://www.etoday.co.kr/news/view/2666167",
+                           "source":  "etoday.co.kr",
+                           "time":  "12-29 09:08"
+                       },
+                       {
+                           "title":  "전선주 LS에코에너지 20%대 강세 홀로…나머지는 대체로 하락",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639678",
+                           "source":  "cbci.co.kr",
+                           "time":  "12-29 06:10"
+                       }
                    ]
 }

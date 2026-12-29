@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "개별 판매 넘어 그룹사 차원 유통망 공유… 하이브, ‘2027 시즌그리팅 ...",
-                           "link":  "https://sports.donga.com/ent/article/all/20261129/135109251/1",
-                           "source":  "sports.donga.com",
-                           "time":  "11-29 13:46"
-                       },
-                       {
-                           "title":  "드림어스컴퍼니, 하이브 아티스트 시즌그리팅 팝업 개최",
-                           "link":  "http://www.beyondpost.co.kr/view.php?ud=20261129092622696146a9e4dd7f_30",
-                           "source":  "beyondpost.co.kr",
-                           "time":  "11-29 09:28"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "‘하이브 레이블’ 방탄소년단·르세라핌·코르티스, 美 빌보드 연말 결...",
@@ -413,6 +399,20 @@
                            "link":  "https://www.aitimes.com/news/articleView.html?idxno=218921",
                            "source":  "aitimes.com",
                            "time":  "12-28 14:30"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "\u0027하이브 신인\u0027 튜이드 \"정해진 답 넘어\"..데뷔 100일 맞이 인터뷰",
+                           "link":  "https://www.ize.co.kr/news/articleView.html?idxno=83984",
+                           "source":  "ize.co.kr",
+                           "time":  "12-29 13:46"
+                       },
+                       {
+                           "title":  "하이브 신인 튜이드, \u0027에스콰이어\u0027 디지털 표지 장식…몽환적 비주얼",
+                           "link":  "https://www.ppss.kr/news/articleView.html?idxno=329074",
+                           "source":  "ppss.kr",
+                           "time":  "12-29 14:43"
                        }
                    ]
 }

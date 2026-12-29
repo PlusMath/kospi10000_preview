@@ -63,10 +63,24 @@
                    ],
     "2026-12-28":  [
                        {
+                           "title":  "박성혁 전 SK가스 DX추진실장, 경기도 AI국장 임명",
+                           "link":  "https://www.kyeonggi.com/article/20261228580474",
+                           "source":  "kyeonggi.com",
+                           "time":  "12-28 18:36"
+                       },
+                       {
                            "title":  "5908일 기다린 판결···SK가스·E1 LPG 담합 손배소 이제 1심",
                            "link":  "https://www.pointdaily.co.kr/news/articleView.html?idxno=331468",
                            "source":  "pointdaily.co.kr",
                            "time":  "12-28 11:22"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "[뉴 리더십] LPG 넘어 LNG·발전…SK가스 \u0027송경열\u0027호 도약 승부수",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=308871",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-29 06:40"
                        }
                    ]
 }

@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "[르포] \u0027광물이 보물이 되는 곳\u0027 고려아연 온산제련소를 가다",
-                           "link":  "https://www.nocutnews.co.kr/news/6613972?utm_source=naver\u0026utm_medium=article\u0026utm_campaign=20261129131201",
-                           "source":  "nocutnews.co.kr",
-                           "time":  "11-29 12:02"
-                       },
-                       {
-                           "title":  "고려아연, 온산에 게르마늄 공장 구축…핵심광물 공급망 공략 \u0027속도\u0027",
-                           "link":  "https://www.etnews.com/20261129000071",
-                           "source":  "etnews.com",
-                           "time":  "11-29 12:31"
-                       },
-                       {
-                           "title":  "[르포] 제련 잔재 쌓던 땅에 게르마늄 공장...고려아연, 2028년 생산 목표",
-                           "link":  "https://www.ajunews.com/view/20261127142122601",
-                           "source":  "ajunews.com",
-                           "time":  "11-29 12:02"
-                       },
-                       {
-                           "title":  "[르포] 버려지던 \u0027반도체·방산\u0027 광물 국산화…고려아연 제련소 가보니",
-                           "link":  "https://zdnet.co.kr/view/?no=20261129000849",
-                           "source":  "zdnet.co.kr",
-                           "time":  "11-29 12:01"
-                       },
-                       {
-                           "title":  "[현장르포] [K-메탈 대전환] 고려아연, 광산도 없이 세계 최대 제련소 된...",
-                           "link":  "https://www.topdaily.kr/articles/113176",
-                           "source":  "topdaily.kr",
-                           "time":  "11-29 12:00"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "호주發 1.2조 프로젝트 ‘급제동’… 고려아연 또 미뤘다",
@@ -707,6 +675,38 @@
                            "link":  "https://www.bloter.net/news/articleView.html?idxno=682086",
                            "source":  "bloter.net",
                            "time":  "12-28 09:30"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "고려아연, 차세대 배터리 소재 \u0027복합동박\u0027 개발…산업용 드론 적용",
+                           "link":  "https://www.fnnews.com/news/202612291456321210",
+                           "source":  "파이낸셜뉴스",
+                           "time":  "12-29 15:06"
+                       },
+                       {
+                           "title":  "[특징주] 고려아연, 3% 하락 마감…경영권 분쟁 소강 가능성(종합)",
+                           "link":  "https://www.yna.co.kr/view/AKR20261229049451008?input=1195m",
+                           "source":  "연합뉴스",
+                           "time":  "12-29 15:42"
+                       },
+                       {
+                           "title":  "한숨 돌린 고려아연…경영권 분쟁 내년 3월 다시 ‘분수령’",
+                           "link":  "https://www.edaily.co.kr/News/Read?newsId=04132806645683440\u0026mediaCodeNo=257\u0026utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=news_syndication\u0026utm_content=original_article",
+                           "source":  "이데일리",
+                           "time":  "12-29 15:38"
+                       },
+                       {
+                           "title":  "영풍·MBK, 고려아연 감사위원 후보 선정 외부에 맡긴다",
+                           "link":  "http://www.ikld.kr/news/articleView.html?idxno=346544",
+                           "source":  "ikld.kr",
+                           "time":  "12-29 15:54"
+                       },
+                       {
+                           "title":  "최윤범 신사업 승부수…고려아연, 복합동박 개발 드론·로봇 시장 공략",
+                           "link":  "https://www.metroseoul.co.kr/article/20261229500848",
+                           "source":  "metroseoul.co.kr",
+                           "time":  "12-29 15:58"
                        }
                    ]
 }

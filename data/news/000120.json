@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "CJ대한통운, 인천항에 국내 첫 해상 복합물류센터…\"아시아 허브 겨냥\"",
-                           "link":  "https://www.newsis.com/view/NISX20261129_0003887602",
-                           "source":  "뉴시스",
-                           "time":  "11-29 13:40"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "CJ대한통운, 인천항 아암해상특송센터 가동",
@@ -309,34 +301,36 @@
                    ],
     "2026-12-28":  [
                        {
-                           "title":  "CJ대한통운, 내년 10월 중구 CJ제일제당센터로 사옥 이전",
-                           "link":  "https://www.yna.co.kr/view/AKR20261228078800030?input=1195m",
-                           "source":  "연합뉴스",
-                           "time":  "12-28 11:48"
+                           "title":  "CJ대한통운, 본사 옮긴다… 내년 CJ제일제당센터 입주",
+                           "link":  "https://www.viva100.com/article/20261228500928",
+                           "source":  "viva100.com",
+                           "time":  "12-28 17:22"
                        },
                        {
-                           "title":  "CJ대한통운, 장애인스포츠선수단 10개 종목 21명 고용…서울특별시장 표...",
-                           "link":  "http://www.sisacast.kr/news/articleView.html?idxno=103705",
-                           "source":  "sisacast.kr",
-                           "time":  "12-28 15:52"
+                           "title":  "[종목이 보영] CJ대한통운, 택배 치킨게임의 승자 될까?",
+                           "link":  "https://www.straightnews.co.kr/news/articleView.html?idxno=318640",
+                           "source":  "straightnews.co.kr",
+                           "time":  "12-28 17:20"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "CJ대한통운, 장애인체육 발전 공로로 2년 연속 서울특별시장 표창",
+                           "link":  "https://www.cnbizm.com/news/articleView.html?idxno=326253",
+                           "source":  "cnbizm.com",
+                           "time":  "12-29 11:04"
                        },
                        {
-                           "title":  "CJ대한통운 자동화로 연간 500억원 절감…물류 혁신에 주가 뛸까",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518411",
+                           "title":  "CJ대한통운 \u002738일 만의 유출 문자\u0027···72시간 의무 지켰나",
+                           "link":  "https://www.pointdaily.co.kr/news/articleView.html?idxno=331638",
+                           "source":  "pointdaily.co.kr",
+                           "time":  "12-29 11:22"
+                       },
+                       {
+                           "title":  "CJ대한통운·한진, 미국 물류주 혼조 속 운송 수요 회복 주목",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518573",
                            "source":  "pinpointnews.co.kr",
-                           "time":  "12-28 15:52"
-                       },
-                       {
-                           "title":  "AI물류 초격차... CJ대한통운 \"연평균 10~15% 성장 자신\"",
-                           "link":  "https://www.ilovepc.co.kr/news/articleView.html?idxno=61792",
-                           "source":  "ilovepc.co.kr",
-                           "time":  "12-28 15:10"
-                       },
-                       {
-                           "title":  "CJ대한통운, \u00272경원\u0027 세계 물류 시장서 DHL·UPS 어깨 나란히",
-                           "link":  "https://www.goodkyung.com/news/articleView.html?idxno=294896",
-                           "source":  "goodkyung.com",
-                           "time":  "12-28 14:56"
+                           "time":  "12-29 07:44"
                        }
                    ]
 }

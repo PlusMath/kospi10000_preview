@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "현대백화점, 국내 디자이너 패션브랜드 해외판로 지원",
-                           "link":  "https://www.mk.co.kr/article/12221013",
-                           "source":  "매일경제",
-                           "time":  "11-29 16:04"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "현대백화점, 칠레 몬테스와 1년간 개발한 와인 4000병 한정 판매",
@@ -425,6 +417,20 @@
                            "link":  "https://theviewers.co.kr/View.aspx?No=4376098",
                            "source":  "theviewers.co.kr",
                            "time":  "12-28 14:20"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "디오바스크, 현대백화점 목동·중동점 이어 충청점 입점…오프라인 유통...",
+                           "link":  "http://www.segyebiz.com/newsView/20261229510921?OutUrl=naver",
+                           "source":  "segyebiz.com",
+                           "time":  "12-29 14:50"
+                       },
+                       {
+                           "title":  "빈느, 현대백화점 판교점 코오드서 연말 기념 홀리데이 팝업 운영",
+                           "link":  "http://www.e2news.com/news/articleView.html?idxno=337536",
+                           "source":  "e2news.com",
+                           "time":  "12-29 14:00"
                        }
                    ]
 }

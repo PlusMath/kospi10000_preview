@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "금호타이어, ‘타이어프로 플러스’로 타이어 구매·관리 서비스 강화",
-                           "link":  "https://www.etoday.co.kr/news/view/2653627",
-                           "source":  "etoday.co.kr",
-                           "time":  "11-29 10:00"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "금호타이어, 아우디 신형 A6 올로드에 신차용 타이어 공급",
@@ -303,22 +295,36 @@
                    ],
     "2026-12-28":  [
                        {
-                           "title":  "금호타이어, 겨울용 타이어 구매시 최대 12개월 무이자 할부 혜택",
-                           "link":  "https://www.news1.kr/industry/auto-industry/6399950",
-                           "source":  "뉴스1",
-                           "time":  "12-28 10:06"
+                           "title":  "금호타이어, 겨울용 등 전 제품 무이자 할부 시행…카드사별 최대 12개월",
+                           "link":  "http://www.knpnews.com/news/articleView.html?idxno=35101",
+                           "source":  "knpnews.com",
+                           "time":  "12-28 22:54"
                        },
                        {
-                           "title":  "금호타이어, 레이싱에선 질주·겨울 도로에선 안전... \u0027스포츠 ESG\u0027도 달...",
-                           "link":  "https://www.stnsports.co.kr/news/articleView.html?idxno=327007",
-                           "source":  "stnsports.co.kr",
-                           "time":  "12-28 14:56"
+                           "title":  "박균택 의원, 금호타이어 함평공장 건설현장 방문",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518460",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-28 21:28"
                        },
                        {
-                           "title":  "[오늘의 모빌리티] 현대차그룹·한국앤컴퍼니그룹·금호타이어",
-                           "link":  "http://www.financialreview.co.kr/news/articleView.html?idxno=47535",
-                           "source":  "financialreview.co.kr",
-                           "time":  "12-28 14:54"
+                           "title":  "금호타이어, 겨울철 타이어 교체 시기 맞아 프로모션 진행",
+                           "link":  "https://www.m-i.kr/news/articleView.html?idxno=2036052",
+                           "source":  "m-i.kr",
+                           "time":  "12-28 23:36"
+                       },
+                       {
+                           "title":  "금호타이어 함평공장 2028년 상반기 생산 목표…안전·지역 일자리 논의",
+                           "link":  "https://www.jnilbo.com/news/articleView.html?idxno=90000099733",
+                           "source":  "jnilbo.com",
+                           "time":  "12-28 19:10"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "금호타이어, 올해 최고 수익에 \u0027고삐\u0027…겨울용 타이어 판촉",
+                           "link":  "https://www.jeonmae.co.kr/news/articleView.html?idxno=1326784",
+                           "source":  "jeonmae.co.kr",
+                           "time":  "12-29 10:18"
                        }
                    ]
 }

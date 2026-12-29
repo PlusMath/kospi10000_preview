@@ -28,5 +28,13 @@
                            "source":  "newsquest.co.kr",
                            "time":  "12-15 16:20"
                        }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "한국투자증권 \"메리츠금융지주, 해약환급금준비금 개선.. 수혜\"",
+                           "link":  "https://www.g-enews.com/view.php?ud=20261229083736331944093b5d4e_1",
+                           "source":  "g-enews.com",
+                           "time":  "12-29 08:44"
+                       }
                    ]
 }

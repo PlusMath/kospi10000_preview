@@ -300,5 +300,25 @@
                            "source":  "머니투데이",
                            "time":  "12-28 15:05"
                        }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "GC녹십자, \"해킹 피해…핵심 기술 유출 없어\"",
+                           "link":  "https://news.dealsitetv.com/articles/180585",
+                           "source":  "dealsitetv.com",
+                           "time":  "12-29 14:34"
+                       },
+                       {
+                           "title":  "GC녹십자, 내부 문서 유출···정보보안 예산 전년 비 31%",
+                           "link":  "http://www.koreastocknews.com/news/articleView.html?idxno=123116",
+                           "source":  "koreastocknews.com",
+                           "time":  "12-29 11:56"
+                       },
+                       {
+                           "title":  "GC녹십자 오창공장, \u0027유럽 GMP 인증\u0027 획득",
+                           "link":  "https://www.dailymedi.com/news/news_view.php?wr_id=944143",
+                           "source":  "dailymedi.com",
+                           "time":  "12-29 11:40"
+                       }
                    ]
 }

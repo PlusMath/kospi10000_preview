@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "[단독] \"공포 정치, 도 넘었다\"...DL이앤씨 심야 소집 폭로",
-                           "link":  "https://www.ytn.co.kr/_ln/0103_202611291446004085",
-                           "source":  "YTN",
-                           "time":  "11-29 14:46"
-                       },
-                       {
-                           "title":  "플랜트 잔고 64% 감소…DL이앤씨 수주 전략 부담(3부)",
-                           "link":  "https://www.the-today.com/news/articleView.html?idxno=94228",
-                           "source":  "the-today.com",
-                           "time":  "11-29 10:42"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "DL이앤씨, 송도 아파트 부실시공 의혹…서울시 영업정지 사전 통지",
@@ -565,6 +551,32 @@
                            "link":  "https://www.etoday.co.kr/news/view/2665938",
                            "source":  "etoday.co.kr",
                            "time":  "12-28 15:28"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "DL이앤씨, 해운대 ‘e편한세상 센텀 리버루체’ 30일 당첨 발표",
+                           "link":  "https://www.khan.co.kr/article/202612291511001",
+                           "source":  "경향신문",
+                           "time":  "12-29 15:11"
+                       },
+                       {
+                           "title":  "이사회 사과해도 DL이앤씨 노조 이해욱 회장 형사 고소",
+                           "link":  "https://www.businesskorea.co.kr/news/articleView.html?idxno=284891",
+                           "source":  "businesskorea.co.kr",
+                           "time":  "12-29 15:44"
+                       },
+                       {
+                           "title":  "[어바웃 C] 박상신 DL이앤씨 부회장, 재임기간 9할은 \u0027사업본부장\u0027",
+                           "link":  "https://www.bloter.net/news/articleView.html?idxno=682668",
+                           "source":  "bloter.net",
+                           "time":  "12-29 15:44"
+                       },
+                       {
+                           "title":  "지방서도 통했다…DL이앤씨, 지방광역시 분양률 86.8%→95%",
+                           "link":  "https://www.smarttoday.co.kr/ko-kr/articles/114952",
+                           "source":  "smarttoday.co.kr",
+                           "time":  "12-29 15:32"
                        }
                    ]
 }

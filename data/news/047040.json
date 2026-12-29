@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "건설업 원가율 개선 기대...현대건설·GS건설·대우건설 무슨 호재 있나",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509312",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-29 15:24"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "대우건설 컨소시엄 \u0027경북도청 푸르지오 퍼스티온\u0027 흥행…견본주택 3일간...",
@@ -605,6 +597,32 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248127",
                            "source":  "job-post.co.kr",
                            "time":  "12-28 14:28"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "대우건설, 정비사업 8조·해외 LNG 3.2조…수주 곳간 채웠다",
+                           "link":  "https://www.newsis.com/view/NISX20261229_0003927773",
+                           "source":  "뉴시스",
+                           "time":  "12-29 15:07"
+                       },
+                       {
+                           "title":  "대우건설 1만1,900원…도시정비 누적 수주 8조원 넘어",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248404",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-29 15:18"
+                       },
+                       {
+                           "title":  "정비수주 8조 대우건설…분양성적 온도차",
+                           "link":  "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011269",
+                           "source":  "asiatoday.co.kr",
+                           "time":  "12-29 11:16"
+                       },
+                       {
+                           "title":  "해외 플랜트·국내 정비사업 동시 성과…대우건설 정원주 ‘뚝심 경영’...",
+                           "link":  "https://www.kukinews.com/article/view/kuk202612290064?mtm_campaign=naver",
+                           "source":  "kukinews.com",
+                           "time":  "12-29 10:48"
                        }
                    ]
 }

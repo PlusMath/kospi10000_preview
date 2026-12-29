@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "11월 29일 카카오뱅크 OX 퀴즈 정답…스텔스통장 이자는 매달 지급될까...",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=413268",
-                           "source":  "vegannews.co.kr",
-                           "time":  "11-29 15:04"
-                       },
-                       {
-                           "title":  "카카오뱅크, 중·저신용 대출 누적 17조원 공급…3분기 목표치 상회",
-                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=328902",
-                           "source":  "thepublic.kr",
-                           "time":  "11-29 09:04"
-                       },
-                       {
-                           "title":  "카카오뱅크, 애플페이로 접점 넓히고 AI는 내재화…플랫폼 고도화 속도",
-                           "link":  "https://www.viva100.com/article/20261127500486",
-                           "source":  "viva100.com",
-                           "time":  "11-29 10:22"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "ㅋㄹㄴㅎㄷ…11월 30일 \u0027카카오뱅크 AI 이모지 퀴즈\u0027 정답은? (오후 12시...",
@@ -521,6 +501,26 @@
                            "link":  "https://dealsite.co.kr/articles/175331",
                            "source":  "dealsite.co.kr",
                            "time":  "12-28 13:02"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "12월 29일 카카오뱅크 AI 이모지 퀴즈 낮 정답 ‘에누리’",
+                           "link":  "https://www.vegannews.co.kr/news/article.html?no=432919",
+                           "source":  "vegannews.co.kr",
+                           "time":  "12-29 13:10"
+                       },
+                       {
+                           "title":  "카카오뱅크, 중소벤처기업 금융지원상에서 \u0027중기부장관·금융위원장 표...",
+                           "link":  "https://www.rcast.co.kr/news/articleView.html?idxno=32422",
+                           "source":  "rcast.co.kr",
+                           "time":  "12-29 08:02"
+                       },
+                       {
+                           "title":  "윤호영 카카오뱅크 대표, 2800만 고객 기반으로 글로벌·AI까지 성장 무...",
+                           "link":  "https://magazine.hankyung.com/business/article/202612225624b",
+                           "source":  "magazine.hankyung.com",
+                           "time":  "12-29 06:01"
                        }
                    ]
 }

@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "두산에너빌리티에 7000억원 금융 지원…한전기술·우리기술도 수혜 기대",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509224",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-29 08:50"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "국내 원전주 강세…두산에너빌리티·한전기술 등 주가 향방은?",
@@ -229,6 +221,14 @@
                            "link":  "https://www.news1.kr/economy/env-policy/6400154",
                            "source":  "뉴스1",
                            "time":  "12-28 11:22"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "두산에너빌리티·한전기술 2%대 하락…원전주 약세, 한전KPS·한국전력은...",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639680",
+                           "source":  "cbci.co.kr",
+                           "time":  "12-29 06:16"
                        }
                    ]
 }

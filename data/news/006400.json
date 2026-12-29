@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "3차 ESS 1194MW 삼성SDI 63%·SK온 37% 양분..내달 4일 최종 확정",
-                           "link":  "https://kpenews.com/View.aspx?No=4334308",
-                           "source":  "kpenews.com",
-                           "time":  "11-29 10:54"
-                       },
-                       {
-                           "title":  "삼성SDI 주가 8%대 급등, 45만원선 탈환…새주 향방은?",
-                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=631480",
-                           "source":  "cbci.co.kr",
-                           "time":  "11-29 08:20"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "포스코퓨처엠 18만1400원…삼성SDI 공급계약 일부 LFP로 전환",
@@ -519,6 +505,32 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248071",
                            "source":  "job-post.co.kr",
                            "time":  "12-28 13:58"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "[거래소 외국인] 삼성전자·SK하이닉스 팔고 삼성SDI 샀다…대형주 수급...",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518860",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-29 15:58"
+                       },
+                       {
+                           "title":  "삼성SDI 46만9,000원…전일보다 4만8,500원 올라",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248368",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-29 15:00"
+                       },
+                       {
+                           "title":  "ESS가 깨운 2차전지株…삼진엘앤디·삼성SDI 뜀박질",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518797",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-29 14:42"
+                       },
+                       {
+                           "title":  "삼성SDI 주가 10% 급등…중국 배터리 수출 환급 폐지, ESS 수익성 개선 ...",
+                           "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16312743",
+                           "source":  "topstarnews.net",
+                           "time":  "12-29 12:46"
                        }
                    ]
 }

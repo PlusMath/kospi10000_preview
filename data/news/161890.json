@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "한중 관계 개선에 엔터·화장품 \u0027화색도네\u0027…한국콜마·코스맥스도 관심",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509210",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-29 07:28"
-                       },
-                       {
-                           "title":  "한국콜마, \"\u0027남성 육아휴직 18배 급증\u0027…퇴직률도 대폭 감소\"",
-                           "link":  "http://www.bizwnews.com/news/articleView.html?idxno=153312",
-                           "source":  "bizwnews.com",
-                           "time":  "11-29 07:22"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "\"별도 매출 35% 폭증한 한국콜마, 내년 영업이익 3390억 정조준…\u0027매출 ...",
@@ -263,6 +249,26 @@
                            "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088746",
                            "source":  "newsclaim.co.kr",
                            "time":  "12-28 11:30"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "[경제 단신] 한국콜마, ODM 첫 유튜브 실버버튼 외",
+                           "link":  "https://www.segye.com/newsView/20261228513556?OutUrl=naver",
+                           "source":  "세계일보",
+                           "time":  "12-29 05:02"
+                       },
+                       {
+                           "title":  "[컬처핏A+(87)] 한국콜마, 특허 기술로 고객의 요구 실현…ODM 경쟁력 잇...",
+                           "link":  "https://www.news2day.co.kr/article/20261229500172",
+                           "source":  "news2day.co.kr",
+                           "time":  "12-29 15:26"
+                       },
+                       {
+                           "title":  "한국콜마, 다각도로 성장 중… 신용평가도 맑음, 뷰티·콘텐츠도 신장",
+                           "link":  "https://www.s-journal.co.kr/news/articleView.html?idxno=46792",
+                           "source":  "s-journal.co.kr",
+                           "time":  "12-29 12:38"
                        }
                    ]
 }

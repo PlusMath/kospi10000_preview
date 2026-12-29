@@ -448,5 +448,19 @@
                            "source":  "womaneconomy.co.kr",
                            "time":  "12-28 11:00"
                        }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "AI가 가른 부품 업계…삼성전기·LG이노텍 \u0027온도차\u0027",
+                           "link":  "https://www.bloter.net/news/articleView.html?idxno=682632",
+                           "source":  "bloter.net",
+                           "time":  "12-29 13:42"
+                       },
+                       {
+                           "title":  "[더벨][보안 경영 리포트] LG이노텍, 보안 책임 분산…전담인력 \u0027보완 과...",
+                           "link":  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612241200432480108475",
+                           "source":  "thebell.co.kr",
+                           "time":  "12-29 09:42"
+                       }
                    ]
 }

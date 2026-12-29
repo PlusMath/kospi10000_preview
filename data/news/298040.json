@@ -290,5 +290,25 @@
                            "source":  "newsway.co.kr",
                            "time":  "12-28 13:54"
                        }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "효성중공업, 차입금 줄이고 1조원 증설…내년 성장 가속",
+                           "link":  "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011503",
+                           "source":  "asiatoday.co.kr",
+                           "time":  "12-29 15:56"
+                       },
+                       {
+                           "title":  "효성중공업 229만9,000원…청담 오피스 수주 공시",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248411",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-29 15:20"
+                       },
+                       {
+                           "title":  "파업 풀고 협상 재개했지만…효성중공업 임단협 연내 타결 불투명",
+                           "link":  "https://zdnet.co.kr/view/?no=20261228111154",
+                           "source":  "zdnet.co.kr",
+                           "time":  "12-29 09:01"
+                       }
                    ]
 }

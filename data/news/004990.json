@@ -192,5 +192,13 @@
                            "source":  "upkoreanews.kr",
                            "time":  "12-28 14:22"
                        }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "[비즈+] \u003c2\u003e롯데지주, 별도기준 순이익 3배로 늘었지만 영업현금 줄어",
+                           "link":  "https://www.seoultimes.news/news/article.html?no=2000103458",
+                           "source":  "seoultimes.news",
+                           "time":  "12-29 08:00"
+                       }
                    ]
 }

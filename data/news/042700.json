@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "HD현대마린 공매도 비중 36.73%…한미반도체 1천401억원",
-                           "link":  "http://www.kjdaily.com/article.php?aid=1795878634693762276",
-                           "source":  "kjdaily.com",
-                           "time":  "11-29 00:12"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "한미반도체, HBM 하이브리드 본더 전용공장 투자 446억원으로 확대",
@@ -427,22 +419,18 @@
                    ],
     "2026-12-28":  [
                        {
-                           "title":  "한미반도체, 임직원에 최고 수준 삼성생명 암보험 전액 지원",
-                           "link":  "https://www.news1.kr/industry/general-industry/6400305",
-                           "source":  "뉴스1",
-                           "time":  "12-28 14:10"
-                       },
+                           "title":  "한미반도체, 임직원 대상 암보험 지원",
+                           "link":  "https://www.thelec.kr/news/articleView.html?idxno=67464",
+                           "source":  "thelec.kr",
+                           "time":  "12-28 17:10"
+                       }
+                   ],
+    "2026-12-29":  [
                        {
-                           "title":  "한미반도체 15만9000원…1월 미국서 TC본더 전략 설명",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248105",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-28 14:14"
-                       },
-                       {
-                           "title":  "한미반도체, CES 2027서 HBM4 TC본더 앞세운다",
-                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309051",
-                           "source":  "financialpost.co.kr",
-                           "time":  "12-28 13:24"
+                           "title":  "반도체 장비주 반발 매수…한미반도체·원익IPS도 움직일까",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518613",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-29 08:50"
                        }
                    ]
 }

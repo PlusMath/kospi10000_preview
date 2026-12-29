@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "사법 리스크 털어낸 카카오 김범수…인적분할 앞두고 역할 주목",
-                           "link":  "https://www.khan.co.kr/article/202611291502001",
-                           "source":  "경향신문",
-                           "time":  "11-29 15:02"
-                       },
-                       {
-                           "title":  "김범수 카카오 창업자, SM 시세조종 혐의 무죄 확정…공소청 상고 포기",
-                           "link":  "https://www.delighti.co.kr/news/articleView.html?idxno=125847",
-                           "source":  "delighti.co.kr",
-                           "time":  "11-29 15:06"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "카카오, 계열사 30% 줄였더니 …생산유발효과는 12.4%↑",
@@ -393,6 +379,20 @@
                            "link":  "https://www.etnews.com/20261228000262",
                            "source":  "etnews.com",
                            "time":  "12-28 15:31"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "카카오, 이모티콘 저작권 교육에 \u0027AI 쟁점\u0027 담았다",
+                           "link":  "https://www.ddaily.co.kr/page/view/2026122915500787313",
+                           "source":  "ddaily.co.kr",
+                           "time":  "12-29 15:51"
+                       },
+                       {
+                           "title":  "카카오, AI 비서 \u0027하츠\u0027 비공개 테스트 돌입…내년 상반기 출시",
+                           "link":  "https://www.m-i.kr/news/articleView.html?idxno=2036395",
+                           "source":  "m-i.kr",
+                           "time":  "12-29 15:40"
                        }
                    ]
 }

@@ -252,5 +252,25 @@
                            "source":  "job-post.co.kr",
                            "time":  "12-28 14:34"
                        }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "SK텔레콤·KT·LG유플러스, 연말연시 비상근무…새해 첫날 MMS 13배 전망",
+                           "link":  "https://sateconomy.co.kr/news/view/1065592607600593",
+                           "source":  "sateconomy.co.kr",
+                           "time":  "12-29 15:20"
+                       },
+                       {
+                           "title":  "SK텔레콤, 새해 메시지 평소 13배 폭증 예상⋯AI 기반 통신 비상체제 돌...",
+                           "link":  "https://www.autodaily.co.kr/news/articleView.html?idxno=603277",
+                           "source":  "autodaily.co.kr",
+                           "time":  "12-29 15:10"
+                       },
+                       {
+                           "title":  "SK텔레콤, 새해 통신 혼잡 대비 전국 1280여곳 점검",
+                           "link":  "http://www.dailypop.kr/news/articleView.html?idxno=106402",
+                           "source":  "dailypop.kr",
+                           "time":  "12-29 15:20"
+                       }
                    ]
 }

@@ -394,5 +394,19 @@
                            "source":  "breaknews.com",
                            "time":  "12-25 12:14"
                        }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "NH투자증권 “이마트, 홈플러스 반사이익에 내년 영업익 93% 증가”",
+                           "link":  "https://sateconomy.co.kr/news/view/1065594967217327",
+                           "source":  "sateconomy.co.kr",
+                           "time":  "12-29 15:50"
+                       },
+                       {
+                           "title":  "NH투자증권, 동의대에 상생 쌀 1300kg 기부",
+                           "link":  "https://www.busan.com/view/busan/view.php?code=2026122309312810241",
+                           "source":  "busan.com",
+                           "time":  "12-29 14:31"
+                       }
                    ]
 }

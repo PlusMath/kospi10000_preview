@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "[남기두의 눈] 연임 공식 깬 KB금융…세대교체의 완성은 연말 인사에서",
-                           "link":  "http://www.rightknow.co.kr/news/articleView.html?idxno=35495",
-                           "source":  "rightknow.co.kr",
-                           "time":  "11-29 14:12"
-                       },
-                       {
-                           "title":  "KB금융, \u0027올해의 상생기업대상\u0027 대통령표창…중기·소상공인 동반성장 ...",
-                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=328917",
-                           "source":  "thepublic.kr",
-                           "time":  "11-29 09:04"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "\"국내 1위 안주하지 않는다\" 이재근호 KB금융, 다음 목표는 \u0027글로벌 리딩...",
@@ -417,6 +403,32 @@
                            "link":  "https://www.fntoday.co.kr/news/articleView.html?idxno=411940",
                            "source":  "fntoday.co.kr",
                            "time":  "12-28 14:20"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "KB금융, 국민연금공단 \u0027NPS 햇빛발전소\u0027 건립에 3억원 지원",
+                           "link":  "https://www.newsmap.co.kr/news/articleView.html?idxno=7480",
+                           "source":  "newsmap.co.kr",
+                           "time":  "12-29 15:54"
+                       },
+                       {
+                           "title":  "KB금융, 태양광 발전수익 활용한 지역사회 지원 나서",
+                           "link":  "http://www.popcornnews.net/news/articleView.html?idxno=145814",
+                           "source":  "popcornnews.net",
+                           "time":  "12-29 15:50"
+                       },
+                       {
+                           "title":  "[생산적 금융 1년①] KB금융, 93조 청사진의 첫 성적표…자금 흐름은 바...",
+                           "link":  "https://www.goodkyung.com/news/articleView.html?idxno=294936",
+                           "source":  "goodkyung.com",
+                           "time":  "12-29 15:32"
+                       },
+                       {
+                           "title":  "소나무 3만3천 그루 심은 효과에 발전수익은 이웃으로…KB금융, \u0027NPS 햇빛...",
+                           "link":  "https://www.thefairnews.co.kr/news/articleView.html?idxno=99278",
+                           "source":  "thefairnews.co.kr",
+                           "time":  "12-29 15:26"
                        }
                    ]
 }

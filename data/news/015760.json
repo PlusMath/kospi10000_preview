@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "한국전력, 에너지 공공기관 최초 \u00272026 굿 인플루언서 어워즈\u0027 수상",
-                           "link":  "http://www.jeollailbo.com/news/articleView.html?idxno=818186",
-                           "source":  "jeollailbo.com",
-                           "time":  "11-29 15:42"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "한국전력 2만6600원…3분기 연결 영업이익 1조6441억원",
@@ -171,6 +163,14 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248151",
                            "source":  "job-post.co.kr",
                            "time":  "12-28 14:46"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "[프로배구 전망] \u0027선두\u0027 수원 한국전력, OK저축은행 상대로 4연승 도전",
+                           "link":  "https://www.kgnews.co.kr/news/article.html?no=925480",
+                           "source":  "kgnews.co.kr",
+                           "time":  "12-29 15:24"
                        }
                    ]
 }

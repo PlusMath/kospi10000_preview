@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "포스코퓨처엠 노조, 본사 앞 출퇴근 농성 돌입… \"임금 보전 약속 이행...",
-                           "link":  "https://www.straightnews.co.kr/news/articleView.html?idxno=316489",
-                           "source":  "straightnews.co.kr",
-                           "time":  "11-29 13:16"
-                       },
-                       {
-                           "title":  "미래첨단소재 캐나다 공장 완공 2년째 미가동…포스코퓨처엠·GM 일정 조...",
-                           "link":  "https://www.g-enews.com/view.php?ud=202611282121315837fbbec65dfb_1",
-                           "source":  "g-enews.com",
-                           "time":  "11-29 05:30"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "포스코퓨처엠 18만1400원…삼성SDI 공급계약 일부 LFP로 전환",
@@ -287,22 +273,36 @@
                    ],
     "2026-12-28":  [
                        {
-                           "title":  "포스코퓨처엠 16만8000원…포항 LFP 양극재 첫 출하",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248146",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-28 14:34"
-                       },
-                       {
                            "title":  "\"이제는 배터리 차례\"... 에코프로비엠·포스코퓨처엠 들썩이자 매수 버...",
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518321",
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-28 13:48"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "중국이 장악한 LFP, 포스코퓨처엠·엘앤에프가 판 흔든다",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309273",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-29 11:40"
                        },
                        {
-                           "title":  "LG화학·포스코퓨처엠 \u0027신바람\u0027…리튬 반등이 배터리株 살릴까",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518247",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-28 09:58"
+                           "title":  "中 지분 낮추려 풋옵션까지 건 포스코퓨처엠 … 美 규제 리스크 덜었다",
+                           "link":  "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950131.html",
+                           "source":  "biz.newdaily.co.kr",
+                           "time":  "12-29 15:18"
+                       },
+                       {
+                           "title":  "포스코퓨처엠 17만8,900원…포항서 LFP 양극재 첫 출하",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248398",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-29 15:16"
+                       },
+                       {
+                           "title":  "[더벨][배터리 조달 청구서] 양극재에 4조 쏟은 포스코퓨처엠, 이익은 아...",
+                           "link":  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612241110256560106553",
+                           "source":  "thebell.co.kr",
+                           "time":  "12-29 07:02"
                        }
                    ]
 }

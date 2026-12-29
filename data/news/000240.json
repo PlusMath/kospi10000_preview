@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "한국앤컴퍼니그룹, 대전 지역 어린이 통학 환경 개선 나서",
-                           "link":  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498407",
-                           "source":  "enewstoday.co.kr",
-                           "time":  "11-29 13:46"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "\"겨울철 차 긴급출동 59%가 배터리 방전\"‥한국앤컴퍼니, 동절기 배터리...",
@@ -191,6 +183,20 @@
                            "link":  "https://www.metroseoul.co.kr/article/20261228500293",
                            "source":  "metroseoul.co.kr",
                            "time":  "12-28 14:46"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "한국앤컴퍼니그룹, 연말 이웃사랑 성금 9억 기탁…누적 173억",
+                           "link":  "https://www.news1.kr/industry/auto-industry/6401501",
+                           "source":  "뉴스1",
+                           "time":  "12-29 11:35"
+                       },
+                       {
+                           "title":  "[산업계 동향] 한국앤컴퍼니그룹ㆍ고려아연ㆍ롯데렌터카 (12.29)",
+                           "link":  "http://www.weeklytoday.com/news/articleView.html?idxno=807195",
+                           "source":  "weeklytoday.com",
+                           "time":  "12-29 14:20"
                        }
                    ]
 }

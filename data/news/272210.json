@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "한화시스템, 나토 품질보증 인증 ‘AQAP-2110’ 획득…3분기 \u0027나토\u0027 관심...",
-                           "link":  "https://www.thebigdata.co.kr/view.php?ud=202611291537591661d0a8833aad_23",
-                           "source":  "thebigdata.co.kr",
-                           "time":  "11-29 15:40"
-                       },
-                       {
-                           "title":  "한화시스템, NATO 품질인증 획득…“글로벌 수출 경쟁력 높여”",
-                           "link":  "https://www.munhwa.com/article/11634852?ref=naver",
-                           "source":  "문화일보",
-                           "time":  "11-29 11:52"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "한화시스템 5만7500원…3분기 영업이익 전년보다 60.5% 증가",
@@ -263,6 +249,14 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248163",
                            "source":  "job-post.co.kr",
                            "time":  "12-28 14:50"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "한화시스템, 233억원 규모 국방 AI 개발 착수…무인전투체계 자율화 추...",
+                           "link":  "https://www.joongangenews.com/news/articleView.html?idxno=573928",
+                           "source":  "joongangenews.com",
+                           "time":  "12-29 16:00"
                        }
                    ]
 }

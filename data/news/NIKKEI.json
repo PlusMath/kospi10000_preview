@@ -266,5 +266,19 @@
                            "source":  "asiatoday.co.kr",
                            "time":  "12-27 08:20"
                        }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "日 증시, 반도체주 강세에 상승 출발…닛케이 0.58%↑",
+                           "link":  "https://www.newsis.com/view/NISX20261229_0003926992",
+                           "source":  "뉴시스",
+                           "time":  "12-29 10:25"
+                       },
+                       {
+                           "title":  "\"쿠바는 이란 아냐\" 확전 우려 완화에 亞증시 상승…닛케이 0.8%↑",
+                           "link":  "https://www.news1.kr/world/international-economy/6401322",
+                           "source":  "뉴스1",
+                           "time":  "12-29 10:24"
+                       }
                    ]
 }

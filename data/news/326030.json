@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "반도체 독주 끝나나… SK바이오팜·한미약품·현대차 노려라",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509212",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-29 07:34"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "\u0027차세대 모달리티 TPD\u0027…대웅·SK바이오팜, 기존 항암제 한계 넘을까",
@@ -297,6 +289,14 @@
                            "link":  "https://www.mkhealth.co.kr/news/articleView.html?idxno=81384",
                            "source":  "mkhealth.co.kr",
                            "time":  "12-25 10:00"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "SK바이오팜 \u0027수노시\u0027, 내년 4개 적응증 확대 분기점…임상 요건 제각각",
+                           "link":  "https://www.medicopharma.co.kr/news/articleView.html?idxno=71104",
+                           "source":  "medicopharma.co.kr",
+                           "time":  "12-29 07:10"
                        }
                    ]
 }

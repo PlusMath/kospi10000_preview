@@ -241,34 +241,36 @@
                    ],
     "2026-12-28":  [
                        {
-                           "title":  "미래에셋생명, 건강보험 중심 체질 개선…신계약 CSM 2년 새 2.3배",
-                           "link":  "https://www.news1.kr/finance/insurance-card/6399766",
-                           "source":  "뉴스1",
-                           "time":  "12-28 08:36"
-                       },
-                       {
-                           "title":  "미래에셋생명, 고객 응대 직원 대상 \u0027마음토크쇼\u0027 진행… 심리 지원 강...",
-                           "link":  "http://www.biztribune.co.kr/news/articleView.html?idxno=365180",
-                           "source":  "biztribune.co.kr",
-                           "time":  "12-28 13:54"
-                       },
+                           "title":  "\u0027빌린 자본\u0027 빼도 탄탄…미래에셋생명 \"기본자본비율 규제 기준의 1.9배...",
+                           "link":  "https://www.hankyung.com/article/2026122864536",
+                           "source":  "한국경제",
+                           "time":  "12-28 18:17"
+                       }
+                   ],
+    "2026-12-29":  [
                        {
                            "title":  "미래에셋생명, \u0027함께하는 행복한 경로당 만들기\u0027 봉사활동",
-                           "link":  "http://www.newsfc.co.kr/news/articleView.html?idxno=83477",
-                           "source":  "newsfc.co.kr",
-                           "time":  "12-28 11:26"
+                           "link":  "https://www.asiatime.co.kr/article/20261228500405",
+                           "source":  "asiatime.co.kr",
+                           "time":  "12-29 09:02"
                        },
                        {
-                           "title":  "어르신과 함께한 14년의 나눔…미래에셋생명, 세대 잇는 사회공헌",
-                           "link":  "https://www.ntoday.co.kr/news/articleView.html?idxno=131992",
-                           "source":  "ntoday.co.kr",
-                           "time":  "12-28 09:26"
+                           "title":  "미래에셋생명, 고객돈 보수적 관리에도 이익전망 밝아",
+                           "link":  "https://www.straightnews.co.kr/news/articleView.html?idxno=318764",
+                           "source":  "straightnews.co.kr",
+                           "time":  "12-29 09:36"
                        },
                        {
-                           "title":  "미래에셋생명, 기본자본 규제 대비 \u0027이상무\u0027",
-                           "link":  "https://news.dealsitetv.com/articles/180408",
-                           "source":  "dealsitetv.com",
-                           "time":  "12-28 09:02"
+                           "title":  "뇌파로 스트레스 측정…미래에셋생명, \u0027찾아가는 마음충전소\u0027 열었다",
+                           "link":  "http://www.newsroad.co.kr/news/articleView.html?idxno=70272",
+                           "source":  "newsroad.co.kr",
+                           "time":  "12-29 09:00"
+                       },
+                       {
+                           "title":  "미래에셋생명, 고객 만나는 직원들 위해 스트레스 관리 특강 눈길",
+                           "link":  "https://www.seoultimes.news/news/article.html?no=2000103945",
+                           "source":  "seoultimes.news",
+                           "time":  "12-29 08:30"
                        }
                    ]
 }

@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "\"사이버 공격 막아라\" 기업은행, 모의해킹 긴급 확대⋯4대은행도 총력전",
-                           "link":  "https://www.etoday.co.kr/news/view/2652867",
-                           "source":  "etoday.co.kr",
-                           "time":  "11-29 15:30"
-                       },
-                       {
-                           "title":  "[게임노트] \u0027오드리박 경기 조율\u0027 IBK기업은행, \u0027부키리치 출전 효과 마...",
-                           "link":  "https://www.thesportstimes.co.kr/news/articleView.html?idxno=377979",
-                           "source":  "thesportstimes.co.kr",
-                           "time":  "11-29 08:43"
-                       },
-                       {
-                           "title":  "25-5 실화인가…IBK기업은행, 정관장 5득점으로 묶었다! V리그 역대 최다...",
-                           "link":  "http://www.osen.co.kr/article/G1112916374",
-                           "source":  "osen.co.kr",
-                           "time":  "11-29 00:02"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "IBK기업은행, 나라사랑카드 새단장…무광 블랙 디자인 적용",
@@ -375,6 +355,32 @@
                            "link":  "http://www.sisacast.kr/news/articleView.html?idxno=103614",
                            "source":  "sisacast.kr",
                            "time":  "12-28 15:52"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "[경제스냅] IBK기업은행, \u0027LG전자 가전 구독 할인\u0027 특화 카드 출시",
+                           "link":  "https://www.yna.co.kr/view/AKR20261229133300002?input=1195m",
+                           "source":  "연합뉴스",
+                           "time":  "12-29 15:38"
+                       },
+                       {
+                           "title":  "IBK기업은행, 한화솔루션과 \u0027IBK그린e안심결제시스템\u0027 업무협약",
+                           "link":  "https://www.yna.co.kr/view/AKR20261229131500002?input=1195m",
+                           "source":  "연합뉴스",
+                           "time":  "12-29 15:32"
+                       },
+                       {
+                           "title":  "[단독] IBK기업은행, 전 영업점 사기 의심 대출 전결권 제한",
+                           "link":  "http://www.inews24.com/view/9992963",
+                           "source":  "inews24.com",
+                           "time":  "12-29 15:16"
+                       },
+                       {
+                           "title":  "기업은행, 강원지역 미래·기반산업에 1000억원 금융지원",
+                           "link":  "http://www.bizwnews.com/news/articleView.html?idxno=156839",
+                           "source":  "bizwnews.com",
+                           "time":  "12-29 15:16"
                        }
                    ]
 }

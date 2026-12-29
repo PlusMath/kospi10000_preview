@@ -124,5 +124,19 @@
                            "source":  "klnews.co.kr",
                            "time":  "12-24 16:16"
                        }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "HD한국조선해양, 이익 늘었어도 현금 제자리, 왜?",
+                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=899143",
+                           "source":  "hansbiz.co.kr",
+                           "time":  "12-29 10:08"
+                       },
+                       {
+                           "title":  "HD한국조선해양, 최대 실적 넘어 암모니아선으로 미래 일감 확보",
+                           "link":  "http://www.datanews.co.kr/news/article.html?no=148353",
+                           "source":  "datanews.co.kr",
+                           "time":  "12-29 08:44"
+                       }
                    ]
 }

@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "방산·에너지 계열사가 끌었다…한화·효성 주가 \u0027점프\u0027",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509313",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-29 15:36"
-                       },
-                       {
-                           "title":  "[단독] HS효성, 글로벌 \u0027물류사업\u0027 본격화...10월 \u0027美 현지법인\u0027 영업 개...",
-                           "link":  "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011032",
-                           "source":  "asiatoday.co.kr",
-                           "time":  "11-29 10:24"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "﻿효성, 창립 60주년 맞아 ‘역대 최대 규모’ 임원 승진 인사 단행",
@@ -341,6 +327,14 @@
                            "link":  "https://www.peoplewatch.co.kr/article/view/ppw202612280014",
                            "source":  "peoplewatch.co.kr",
                            "time":  "12-28 15:16"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "공소청, \u0027효성 조석래 사망 의혹\u0027 영장심의위…불청구 적정성 논의",
+                           "link":  "https://www.newsis.com/view/NISX20261229_0003927912",
+                           "source":  "뉴시스",
+                           "time":  "12-29 15:40"
                        }
                    ]
 }

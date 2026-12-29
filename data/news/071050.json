@@ -128,5 +128,19 @@
                            "source":  "srtimes.kr",
                            "time":  "12-23 17:26"
                        }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "이훈 전 KIC CIO, 한국금융지주 복귀",
+                           "link":  "https://www.sedaily.com/article/20132121?ref=naver",
+                           "source":  "서울경제",
+                           "time":  "12-29 14:32"
+                       },
+                       {
+                           "title":  "미래에셋증권·한국금융지주 \u0027점프\u0027… 증권업종 투자심리 개선 뚜렷",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518667",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-29 10:14"
+                       }
                    ]
 }

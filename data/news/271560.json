@@ -7,14 +7,6 @@
                            "time":  "11-30 06:56"
                        }
                    ],
-    "2026-11-29":  [
-                       {
-                           "title":  "[요즘신상] 크리스마스 기다리는 재미 더했다… 오리온·오뚜기·맥도날...",
-                           "link":  "https://www.newscj.com/news/articleView.html?idxno=3453097",
-                           "source":  "newscj.com",
-                           "time":  "11-29 18:08"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "오리온 초코파이·팔도 도시락 이어 블랙야크 패딩까지…러시아 사로잡...",
@@ -363,6 +355,26 @@
                            "link":  "http://www.dailypop.kr/news/articleView.html?idxno=106312",
                            "source":  "dailypop.kr",
                            "time":  "12-28 11:36"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "오리온, 사회공헌 ‘따뜻한 정나눔’ 전개…글로벌 임직원 4000명 참여",
+                           "link":  "https://www.sedaily.com/article/20132143?ref=naver",
+                           "source":  "서울경제",
+                           "time":  "12-29 14:57"
+                       },
+                       {
+                           "title":  "코스피 19% 뛸 때 식품주 시총 2조 증발…오리온·롯데웰푸드만 웃었다",
+                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=899295",
+                           "source":  "hansbiz.co.kr",
+                           "time":  "12-29 14:06"
+                       },
+                       {
+                           "title":  "[Q4 전망] \u0027해외 비중 70%\u0027 돌파한 오리온, 내년 \u0027매출 4조\u0027 정조준…\"원...",
+                           "link":  "https://www.economytalk.kr/news/articleView.html?idxno=426146",
+                           "source":  "economytalk.kr",
+                           "time":  "12-29 12:16"
                        }
                    ]
 }

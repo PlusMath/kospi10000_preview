@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "화장품 용기도 생분해 소재로…CJ제일제당, 바닐라코와 성수 팝업",
-                           "link":  "https://www.newsis.com/view/NISX20261129_0003887474",
-                           "source":  "뉴시스",
-                           "time":  "11-29 11:41"
-                       },
-                       {
-                           "title":  "[잘먹잘살+]세븐일레븐·BGF리테일·BBQ·CJ제일제당·이랜드월드·알럭...",
-                           "link":  "https://www.businessplus.kr/news/articleView.html?idxno=120668",
-                           "source":  "businessplus.kr",
-                           "time":  "11-29 10:58"
-                       },
-                       {
-                           "title":  "CJ제일제당, 통고구마 간식 ‘맛고구마’ 출시…3분기 \u0027간식\u0027 관심도 전...",
-                           "link":  "https://www.thebigdata.co.kr/view.php?ud=202611291316512976d0a8833aad_23",
-                           "source":  "thebigdata.co.kr",
-                           "time":  "11-29 13:20"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "CJ제일제당 햇반, 출시 30주년 맞아 AI 공모전 마무리…소비자가 그린 미...",
@@ -471,6 +451,26 @@
                            "link":  "http://www.iminju.net/news/articleView.html?idxno=174720",
                            "source":  "iminju.net",
                            "time":  "12-28 15:08"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "\"흑백요리사3 특수가 시작됐다\"...CJ제일제당·한샘, 메가 IP 올라탄 유통...",
+                           "link":  "https://www.techm.kr/news/articleView.html?idxno=158745",
+                           "source":  "techm.kr",
+                           "time":  "12-29 14:52"
+                       },
+                       {
+                           "title":  "CJ씨푸드, 매출 대비 89.0% 규모 CJ제일제당 상품공급 계약 연장",
+                           "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16312745",
+                           "source":  "topstarnews.net",
+                           "time":  "12-29 13:12"
+                       },
+                       {
+                           "title":  "[데이터 줌인] 등기이사 보수, 직원 급여의 몇 배?…CJ제일제당·농심·...",
+                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204836",
+                           "source":  "thevaluenews.co.kr",
+                           "time":  "12-29 10:10"
                        }
                    ]
 }

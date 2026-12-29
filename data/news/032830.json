@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "[BK 프리뷰] ‘설욕 다짐’ BNK vs ‘단독 선두 도전’ 삼성생명",
-                           "link":  "https://basketkorea.com/news/newsview.php?ncode=1065570135465357",
-                           "source":  "basketkorea.com",
-                           "time":  "11-29 08:44"
-                       },
-                       {
-                           "title":  "\"삼성생명 삼성동 땅, 알박기도 아닌데 초대박\" ..현대차 그룹 덕분에 8...",
-                           "link":  "https://realty.chosun.com/site/data/html_dir/2026/11/27/2026112700853.html",
-                           "source":  "realty.chosun.com",
-                           "time":  "11-29 06:02"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "삼성생명-신한은행 양강? 시즌은 길다…BNK-KB스타즈 ‘같이’ 올라온다...",
@@ -241,6 +227,26 @@
                            "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16311903",
                            "source":  "topstarnews.net",
                            "time":  "12-28 15:30"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "삼성생명, 연금계좌 세액공제 안내…31일 납입분까지 인정",
+                           "link":  "https://www.industrynews.co.kr/news/articleView.html?idxno=92438",
+                           "source":  "industrynews.co.kr",
+                           "time":  "12-29 15:32"
+                       },
+                       {
+                           "title":  "\"나혼자 우승해서 미안해\" 女단식2연패 삼성생명 주천희 눈물 펑펑...\"전...",
+                           "link":  "https://www.sportschosun.com/sports-news/2026-12-29/202612290100167020012457",
+                           "source":  "sportschosun.com",
+                           "time":  "12-29 14:49"
+                       },
+                       {
+                           "title":  "[금융계 동향] 삼성생명·DB손해보험·하나금융그룹",
+                           "link":  "http://www.iminju.net/news/articleView.html?idxno=174792",
+                           "source":  "iminju.net",
+                           "time":  "12-29 14:14"
                        }
                    ]
 }

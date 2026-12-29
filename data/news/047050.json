@@ -208,5 +208,25 @@
                            "source":  "뉴시스",
                            "time":  "12-28 11:20"
                        }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "신한투자증권 \"포스코인터내셔널, 인니 가스전 인수로 신성장동력 확보...",
+                           "link":  "http://www.breaknews.com/1264935",
+                           "source":  "breaknews.com",
+                           "time":  "12-29 13:26"
+                       },
+                       {
+                           "title":  "\"배당 주고 나면 남는 현금 180억원뿐…포스코인터내셔널, 심해 개발비...",
+                           "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=307921",
+                           "source":  "newsquest.co.kr",
+                           "time":  "12-29 15:36"
+                       },
+                       {
+                           "title":  "\"영업현금 반토막·FCF 적자전환…포스코인터내셔널, 안다만 가스전 베...",
+                           "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=307917",
+                           "source":  "newsquest.co.kr",
+                           "time":  "12-29 14:54"
+                       }
                    ]
 }

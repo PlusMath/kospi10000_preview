@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "[제약공시 책갈피] 11월 4주차 - 한미사이언스·동국제약 外",
-                           "link":  "https://www.medipana.com/news/articleView.html?idxno=422874",
-                           "source":  "medipana.com",
-                           "time":  "11-29 06:00"
-                       },
-                       {
-                           "title":  "한미사이언스, 오프라인 체험·온라인 기획전 연계…케어미 판촉 강화",
-                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=328859",
-                           "source":  "thepublic.kr",
-                           "time":  "11-29 09:02"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "한미사이언스 \u0027케어미\u0027, 파크골프대회서 액티브 시니어 만났다",
@@ -157,6 +143,20 @@
                            "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639293",
                            "source":  "cbci.co.kr",
                            "time":  "12-26 12:30"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "한미사이언스 \u0027ADESII\u0027·\u0027텐텐맛 멀티비타민\u0027 정부 인증",
+                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089028",
+                           "source":  "newsclaim.co.kr",
+                           "time":  "12-29 16:02"
+                       },
+                       {
+                           "title":  "[제약 레이더] 셀트리온·한미사이언스·JW중외제약, 경쟁력 확보…면역...",
+                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204861",
+                           "source":  "thevaluenews.co.kr",
+                           "time":  "12-29 16:00"
                        }
                    ]
 }

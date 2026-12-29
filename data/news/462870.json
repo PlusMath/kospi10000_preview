@@ -103,16 +103,24 @@
                    ],
     "2026-12-28":  [
                        {
-                           "title":  "시프트업 \u0027니케\u0027 또 보안 허점 노출..미관리 도메인 교체",
-                           "link":  "http://www.4th.kr/news/articleView.html?idxno=2125016",
-                           "source":  "4th.kr",
-                           "time":  "12-28 10:54"
+                           "title":  "시프트업 \u0027승리의 여신: 니케\u0027 새해 업데이트 공개...신규 SSR \u0027도로시: ...",
+                           "link":  "http://www.ftoday.co.kr/news/articleView.html?idxno=373037",
+                           "source":  "ftoday.co.kr",
+                           "time":  "12-28 17:36"
                        },
                        {
-                           "title":  "바이오하자드 거장 미카미 신지의 귀환…시프트업 기업가치 바꿀까",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518023",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-28 00:06"
+                           "title":  "[게임 NOW] 웹젠·카카오게임즈·시프트업·그라비티",
+                           "link":  "https://www.wikileaks-kr.org/news/articleView.html?idxno=197034",
+                           "source":  "wikileaks-kr.org",
+                           "time":  "12-28 17:12"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "시프트업, \u0027니케\u0027 장기 흥행 가능성…기존 IP 경쟁력 \u0027주목\u0027",
+                           "link":  "http://www.newsprime.co.kr/news/article.html?no=761029",
+                           "source":  "newsprime.co.kr",
+                           "time":  "12-29 09:08"
                        }
                    ]
 }

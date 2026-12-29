@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "HD현대중공업 빠진 인도 5735억 블록 공장, 코친조선소 홀로서기 난항",
-                           "link":  "https://www.g-enews.com/view.php?ud=202611290924458039fbbec65dfb_1",
-                           "source":  "g-enews.com",
-                           "time":  "11-29 09:36"
-                       },
-                       {
-                           "title":  "LNG선이 한국 조선업 살릴까…HD현대중공업 최선호주 부상",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509223",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-29 08:46"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "HD현대중공업·한화오션 과징금 절반 깎았는데도… 대법, 공정위에 또 제...",
@@ -449,6 +435,20 @@
                            "link":  "http://www.kdfnews.com/news/articleView.html?idxno=192817",
                            "source":  "kdfnews.com",
                            "time":  "12-28 13:42"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "[단독] 75조 투입 캐나다 군함 ‘몸집 키운다’…HD현대중공업 ‘구원투...",
+                           "link":  "https://www.mk.co.kr/article/12245096",
+                           "source":  "매일경제",
+                           "time":  "12-29 15:42"
+                       },
+                       {
+                           "title":  "HD현대중공업 필두로 K조선 신용도 \u0027껑충\u0027…조선 3사 영업이익률 두 자...",
+                           "link":  "https://news.ifm.kr/news/articleView.html?idxno=488619",
+                           "source":  "ifm.kr",
+                           "time":  "12-29 11:56"
                        }
                    ]
 }

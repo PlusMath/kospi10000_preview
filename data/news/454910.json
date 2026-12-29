@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "두산로보틱스, 매출은 늘었는데 수주잔고 36% 감소…내년 시험대",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509217",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-29 08:04"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "두산로보틱스 장중 5만6000원…3분기 매출 약 162억원",
@@ -199,6 +191,32 @@
                            "link":  "https://www.lcnews.co.kr/news/articleView.html?idxno=213692",
                            "source":  "lcnews.co.kr",
                            "time":  "12-28 13:30"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "두산로보틱스, CES 2027 엔비디아 쇼케이스 참가 \u0027에이전틱 샌딩\u0027 공개",
+                           "link":  "https://www.cnbnews.com/news/articleView.html?idxno=1030568",
+                           "source":  "cnbnews.com",
+                           "time":  "12-29 10:24"
+                       },
+                       {
+                           "title":  "두산로보틱스, 새해 AI 디팔레타이저 출시…로봇 포트폴리오 확대",
+                           "link":  "https://zdnet.co.kr/view/?no=20261229104150",
+                           "source":  "zdnet.co.kr",
+                           "time":  "12-29 11:08"
+                       },
+                       {
+                           "title":  "[더벨]두산로보틱스, 미국법인 CFO에 \u0027전략통\u0027 이상공 선임",
+                           "link":  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612240953486120104016",
+                           "source":  "thebell.co.kr",
+                           "time":  "12-29 11:02"
+                       },
+                       {
+                           "title":  "韓 가동 로봇 2026년 정점…HD현대·두산로보틱스 \u0027AI 전환\u0027 기회",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309194",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-29 07:00"
                        }
                    ]
 }

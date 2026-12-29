@@ -46,5 +46,19 @@
                            "source":  "topstarnews.net",
                            "time":  "12-28 12:10"
                        }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "한국항공우주, 보잉 B737 부품 공급계약 45% 축소",
+                           "link":  "http://www.koreastocknews.com/news/articleView.html?idxno=123124",
+                           "source":  "koreastocknews.com",
+                           "time":  "12-29 15:50"
+                       },
+                       {
+                           "title":  "현대전 바꾼 드론의 힘…한화시스템·한국항공우주 \u0027날갯짓\u0027",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518762",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-29 14:04"
+                       }
                    ]
 }

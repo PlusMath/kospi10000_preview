@@ -7,14 +7,6 @@
                            "time":  "11-30 13:48"
                        }
                    ],
-    "2026-11-29":  [
-                       {
-                           "title":  "중국발 공급 조절에 철강주 꿈틀…POSCO홀딩스·현대제철도 펄펄 끓었다",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509324",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-29 17:14"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "POSCO홀딩스 25만7000원…3분기 주당 2000원 배당",
@@ -253,6 +245,14 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248101",
                            "source":  "job-post.co.kr",
                            "time":  "12-28 14:12"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "POSCO홀딩스 28만2,000원…리튬 생산능력 연 9만3,000톤",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248405",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-29 15:18"
                        }
                    ]
 }

@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "카카오페이 \u0027롱런\u0027 마라톤 캠페인에 35만명 참여…20억원 기부",
-                           "link":  "https://www.yna.co.kr/view/AKR20261129019200017?input=1195m",
-                           "source":  "연합뉴스",
-                           "time":  "11-29 09:51"
-                       },
-                       {
-                           "title":  "[금융레이더] 카카오페이",
-                           "link":  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611291546319380103",
-                           "source":  "dnews.co.kr",
-                           "time":  "11-29 16:00"
-                       },
-                       {
-                           "title":  "카카오페이 신사업 속도 늦춰지자 다날·헥토파이낸셜 결제 인프라 주목",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509282",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-29 12:56"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "[더밸류 브리핑] 오늘의 디지털금융 소식...카카오페이·빗썸·티머니",
@@ -311,6 +291,20 @@
                            "link":  "https://www.gametoc.co.kr/news/articleView.html?idxno=114339",
                            "source":  "gametoc.co.kr",
                            "time":  "12-28 11:42"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "12월 29일 카카오페이 퀴즈타임 오후 정답 ‘mini’",
+                           "link":  "https://www.vegannews.co.kr/news/article.html?no=432949",
+                           "source":  "vegannews.co.kr",
+                           "time":  "12-29 14:08"
+                       },
+                       {
+                           "title":  "[핀테크 라이징] ②카카오페이, 안정적 성장에 미래성장 동력까지 구축",
+                           "link":  "https://www.asiaa.co.kr/news/articleView.html?idxno=278016",
+                           "source":  "asiaa.co.kr",
+                           "time":  "12-29 10:44"
                        }
                    ]
 }

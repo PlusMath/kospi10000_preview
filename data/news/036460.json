@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-29":  [
-                       {
-                           "title":  "한국가스공사, \u00272026 혁신 우수사례 경진대회\u0027 개최",
-                           "link":  "https://www.m-i.kr/news/articleView.html?idxno=2024656",
-                           "source":  "m-i.kr",
-                           "time":  "11-29 14:32"
-                       }
-                   ],
     "2026-11-30":  [
                        {
                            "title":  "[D리그] \u0027전현우-양준우 39점 합작\u0027 한국가스공사, KCC 꺾으며 시즌 첫 ...",
@@ -339,6 +331,14 @@
                            "link":  "https://basketkorea.com/news/newsview.php?ncode=1065574424592173",
                            "source":  "basketkorea.com",
                            "time":  "12-27 09:55"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "한국가스공사, 국가핵심기반 재난관리평가 대통령 표창 수상",
+                           "link":  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100536",
+                           "source":  "shinailbo.co.kr",
+                           "time":  "12-29 15:46"
                        }
                    ]
 }
