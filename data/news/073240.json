@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "금호타이어, 아우디 신형 A6 올로드에 신차용 타이어 공급",
-                           "link":  "https://www.mt.co.kr/industry/2026/11/30/2026113009313186670",
-                           "source":  "머니투데이",
-                           "time":  "11-30 10:04"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "“OE 공급 확대”..금호타이어, 아우디 신형 ‘A6 올로드’에 ‘엑스타...",
@@ -321,10 +313,36 @@
                    ],
     "2026-12-29":  [
                        {
-                           "title":  "금호타이어, 올해 최고 수익에 \u0027고삐\u0027…겨울용 타이어 판촉",
-                           "link":  "https://www.jeonmae.co.kr/news/articleView.html?idxno=1326784",
-                           "source":  "jeonmae.co.kr",
-                           "time":  "12-29 10:18"
+                           "title":  "금호타이어 함평공장, 지역경제 활성화 모색",
+                           "link":  "http://www.jndn.com/article.php?aid=1798535221445808113",
+                           "source":  "jndn.com",
+                           "time":  "12-29 18:10"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "대신증권 \"금호타이어, 반도체 클러스터 주변부지 가치상승 기대\"",
+                           "link":  "https://www.yna.co.kr/view/AKR20261230024600008?input=1195m",
+                           "source":  "연합뉴스",
+                           "time":  "12-30 08:29"
+                       },
+                       {
+                           "title":  "금호타이어 괴롭힘 의혹 징계 착수...상벌위원회 개최",
+                           "link":  "https://www.ytn.co.kr/_ln/0103_202612300957189244",
+                           "source":  "YTN",
+                           "time":  "12-30 09:57"
+                       },
+                       {
+                           "title":  "금호타이어, 겨울용 타이어 구매 고객에 최대 12개월 무이자 할부 지원",
+                           "link":  "https://www.sedaily.com/article/20132693?ref=naver",
+                           "source":  "서울경제",
+                           "time":  "12-30 15:48"
+                       },
+                       {
+                           "title":  "\"금호타이어, \u0027관세·원가\u0027 직격탄에 영업이익 29% 급감…1000억 보험금으...",
+                           "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=307995",
+                           "source":  "newsquest.co.kr",
+                           "time":  "12-30 15:10"
                        }
                    ]
 }

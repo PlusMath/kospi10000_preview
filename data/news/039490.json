@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "키움증권, 임직원 212명 늘고도 1인당 순이익 10억…국내계 증권사 1위",
-                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=203781",
-                           "source":  "thevaluenews.co.kr",
-                           "time":  "11-30 15:14"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "키움증권 CJ 목표주가 하향, \"CJ올리브영 등 주요 자회사 성장 둔화\"",
@@ -375,6 +367,26 @@
                            "link":  "https://www.viva100.com/article/20261228500296",
                            "source":  "viva100.com",
                            "time":  "12-28 13:40"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "키움증권, MTS 통해 연금자산 투자대회 \u0027연금영웅전\u0027 시작",
+                           "link":  "https://www.mt.co.kr/stock/2026/12/30/2026123011092687118",
+                           "source":  "머니투데이",
+                           "time":  "12-30 13:19"
+                       },
+                       {
+                           "title":  "씽크풀, 키움증권 \u0027AI 투자 챗봇\u0027 개편…상품 검색 기능 확대",
+                           "link":  "https://www.edaily.co.kr/News/Read?newsId=04083606645683768\u0026mediaCodeNo=257\u0026utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=news_syndication\u0026utm_content=original_article",
+                           "source":  "이데일리",
+                           "time":  "12-30 15:25"
+                       },
+                       {
+                           "title":  "[오늘의 증권] 한국투자증권·미래에셋자산운용·키움증권·미래에셋증...",
+                           "link":  "http://www.financialreview.co.kr/news/articleView.html?idxno=47639",
+                           "source":  "financialreview.co.kr",
+                           "time":  "12-30 13:42"
                        }
                    ]
 }

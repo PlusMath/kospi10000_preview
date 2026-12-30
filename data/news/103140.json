@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "풍산·백마역 인근 84㎡ 229세대 장기일반민간임대 공급",
-                           "link":  "https://www.jasm.co.kr/news/view/326856/?sc=Naver",
-                           "source":  "jasm.co.kr",
-                           "time":  "11-30 09:36"
-                       },
-                       {
-                           "title":  "유럽 재무장 속도 빨라진다…풍산·SNT다이내믹스까지 방산주 다시 보자",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509423",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-30 08:34"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "K방산지도[6] 류진 풍산 회장의 \u0027팔까 말까\u0027 딜레마···방산 호황 속 ...",
@@ -173,6 +159,38 @@
                            "link":  "https://www.yna.co.kr/view/AKR20261229117700057?input=1195m",
                            "source":  "연합뉴스",
                            "time":  "12-29 15:22"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "신한증권, 풍산 목표가↓…\"영업실적에 구리 가격·환율 부담\"",
+                           "link":  "https://www.yna.co.kr/view/AKR20261230024700008?input=1195m",
+                           "source":  "연합뉴스",
+                           "time":  "12-30 08:29"
+                       },
+                       {
+                           "title":  "\"풍산, 내년 실적 추정치 25% 하향…목표주가도 내려\"-신한",
+                           "link":  "https://www.mt.co.kr/stock/2026/12/30/2026123008402416659",
+                           "source":  "머니투데이",
+                           "time":  "12-30 08:43"
+                       },
+                       {
+                           "title":  "구리값·환율 이중고…풍산 4분기 영업익 90% 급감 전망",
+                           "link":  "https://www.fnnews.com/news/202612300825412145",
+                           "source":  "파이낸셜뉴스",
+                           "time":  "12-30 08:32"
+                       },
+                       {
+                           "title":  "\u0027구리값·환율 부담\u0027 풍산, 4Q 어닝 쇼크 \u0027우려\u0027···내년 눈높이 \u0027후퇴...",
+                           "link":  "http://www.koreastocknews.com/news/articleView.html?idxno=123160",
+                           "source":  "koreastocknews.com",
+                           "time":  "12-30 15:44"
+                       },
+                       {
+                           "title":  "신한투자증권 \"풍산, 4분기 수익성 둔화…목표가 하향\"",
+                           "link":  "https://www.jasm.co.kr/news/view/329462/?sc=Naver",
+                           "source":  "jasm.co.kr",
+                           "time":  "12-30 08:14"
                        }
                    ]
 }

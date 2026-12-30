@@ -648,5 +648,37 @@
                            "source":  "wikitree.co.kr",
                            "time":  "12-29 15:36"
                        }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "이마트, 31일부터 2027년 첫 고래잇 페스타 개최",
+                           "link":  "https://www.newsis.com/view/NISI20261230_0021582346",
+                           "source":  "뉴시스",
+                           "time":  "12-30 15:52"
+                       },
+                       {
+                           "title":  "[유통단신] 신세계사이먼, 새해 할인 행사 개최 外 W컨셉·이마트·롯데...",
+                           "link":  "https://www.getnews.co.kr/news/articleView.html?idxno=892493",
+                           "source":  "getnews.co.kr",
+                           "time":  "12-30 15:50"
+                       },
+                       {
+                           "title":  "새해 장바구니 잡아라… 이마트·하이마트 할인 경쟁",
+                           "link":  "https://www.pressman.kr/news/articleView.html?idxno=105180",
+                           "source":  "pressman.kr",
+                           "time":  "12-30 15:40"
+                       },
+                       {
+                           "title":  "[유통 레이더] CJ온스타일·한섬·이마트, 새해 맞이 마케팅… 티빙 이용...",
+                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204907",
+                           "source":  "thevaluenews.co.kr",
+                           "time":  "12-30 15:40"
+                       },
+                       {
+                           "title":  "[유통레이더] 신세계백화점, 롯데백화점, 현대백화점, 이마트, 롯데하이...",
+                           "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1440073",
+                           "source":  "daily.hankooki.com",
+                           "time":  "12-30 15:38"
+                       }
                    ]
 }

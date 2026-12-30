@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "두산로보틱스 장중 5만6000원…3분기 매출 약 162억원",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=241882",
-                           "source":  "job-post.co.kr",
-                           "time":  "11-30 14:44"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "두산로보틱스, 원엑시아 기반 북미 거점 확대 본격화…인수 1년만에 솔...",
@@ -195,10 +187,10 @@
                    ],
     "2026-12-29":  [
                        {
-                           "title":  "두산로보틱스, CES 2027 엔비디아 쇼케이스 참가 \u0027에이전틱 샌딩\u0027 공개",
-                           "link":  "https://www.cnbnews.com/news/articleView.html?idxno=1030568",
-                           "source":  "cnbnews.com",
-                           "time":  "12-29 10:24"
+                           "title":  "두산로보틱스 5만9,500원…3분기 매출 59.1% 증가",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248467",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-29 16:48"
                        },
                        {
                            "title":  "두산로보틱스, 새해 AI 디팔레타이저 출시…로봇 포트폴리오 확대",
@@ -211,12 +203,20 @@
                            "link":  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612240953486120104016",
                            "source":  "thebell.co.kr",
                            "time":  "12-29 11:02"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "두산로보틱스, 엔비디아와 협업한 AI 에이전트 기반 샌딩 솔루션 CES 202...",
+                           "link":  "https://www.irobotnews.com/news/articleView.html?idxno=50340",
+                           "source":  "irobotnews.com",
+                           "time":  "12-30 00:36"
                        },
                        {
-                           "title":  "韓 가동 로봇 2026년 정점…HD현대·두산로보틱스 \u0027AI 전환\u0027 기회",
-                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309194",
-                           "source":  "financialpost.co.kr",
-                           "time":  "12-29 07:00"
+                           "title":  "중국 공장 낡은 설비 바꾼다…두산로보틱스·로보스타에 실적개선 기회...",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519278",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-30 15:36"
                        }
                    ]
 }

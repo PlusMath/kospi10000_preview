@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "현대백화점, 칠레 몬테스와 1년간 개발한 와인 4000병 한정 판매",
-                           "link":  "http://www.thefirstmedia.net/news/articleView.html?idxno=215057",
-                           "source":  "thefirstmedia.net",
-                           "time":  "11-30 15:16"
-                       },
-                       {
-                           "title":  "구마유시 방문, 커세어 현대백화점 판교점에 팝업 연다",
-                           "link":  "https://www.gamemeca.com/mv.php?inflow=naver_s\u0026gid=1784442",
-                           "source":  "gamemeca.com",
-                           "time":  "11-30 15:24"
-                       },
-                       {
-                           "title":  "유아 스킨케어 브랜드 수야무, 현대백화점 판교점 \u0027코오드\u0027 팝업 스토어...",
-                           "link":  "https://www.newspim.com/news/view/20261130001033",
-                           "source":  "newspim.com",
-                           "time":  "11-30 15:01"
-                       },
-                       {
-                           "title":  "[유통街소식] 코웨이ㆍ현대백화점",
-                           "link":  "http://www.smarttimes.co.kr/news/articleView.html?idxno=51025",
-                           "source":  "smarttimes.co.kr",
-                           "time":  "11-30 16:02"
-                       },
-                       {
-                           "title":  "창고43 온, 현대백화점 중동점 오픈 3주 만에 매출 1억원…방문객 1만명...",
-                           "link":  "https://www.wikitree.co.kr/articles/1179058",
-                           "source":  "wikitree.co.kr",
-                           "time":  "11-30 14:56"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "현대백화점, 서울시와 협력해 업사이클 머플러 2000개 기부",
@@ -431,6 +399,38 @@
                            "link":  "http://www.e2news.com/news/articleView.html?idxno=337536",
                            "source":  "e2news.com",
                            "time":  "12-29 14:00"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "브리즘, 현대백화점 목동점 매장 오픈…맞춤 안경·스마트 글라스 체험...",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248747",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-30 16:00"
+                       },
+                       {
+                           "title":  "현대백화점, 새해 첫 정기 할인 행사…300여개 브랜드 참여",
+                           "link":  "https://www.fetv.co.kr/news/articleView.html?idxno=316210",
+                           "source":  "fetv.co.kr",
+                           "time":  "12-30 15:24"
+                       },
+                       {
+                           "title":  "[30대 기업 결산] [현대백화점] 현대그린푸드, 단체급식 호황에…분할 ...",
+                           "link":  "https://www.topdaily.kr/articles/113705",
+                           "source":  "topdaily.kr",
+                           "time":  "12-30 15:58"
+                       },
+                       {
+                           "title":  "[유통레이더] 신세계백화점, 롯데백화점, 현대백화점, 이마트, 롯데하이...",
+                           "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1440073",
+                           "source":  "daily.hankooki.com",
+                           "time":  "12-30 15:38"
+                       },
+                       {
+                           "title":  "현대백화점그룹, \u0027붉은 양의 해\u0027 맞아 신년 세일·기념 굿즈 선보여",
+                           "link":  "https://www.nbntv.co.kr/news/articleView.html?idxno=4029973",
+                           "source":  "nbntv.co.kr",
+                           "time":  "12-30 14:16"
                        }
                    ]
 }

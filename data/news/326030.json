@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "\u0027차세대 모달리티 TPD\u0027…대웅·SK바이오팜, 기존 항암제 한계 넘을까",
-                           "link":  "https://www.insightkorea.co.kr/news/articleView.html?idxno=260053",
-                           "source":  "insightkorea.co.kr",
-                           "time":  "11-30 17:04"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "SK바이오팜, \u0027오파칼림\u0027 기술도입 내달 3일 종결 예정…FDA 임상 보류 변...",
@@ -293,10 +285,24 @@
                    ],
     "2026-12-29":  [
                        {
-                           "title":  "SK바이오팜 \u0027수노시\u0027, 내년 4개 적응증 확대 분기점…임상 요건 제각각",
-                           "link":  "https://www.medicopharma.co.kr/news/articleView.html?idxno=71104",
+                           "title":  "신약 1.1조 승부수 띄운 이동훈… SK바이오팜 새 성장축 시험대",
+                           "link":  "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011576",
+                           "source":  "asiatoday.co.kr",
+                           "time":  "12-29 17:48"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "SK바이오팜, 방사성의약품 국내 임상 본격화",
+                           "link":  "https://www.medicopharma.co.kr/news/articleView.html?idxno=71134",
                            "source":  "medicopharma.co.kr",
-                           "time":  "12-29 07:10"
+                           "time":  "12-30 12:00"
+                       },
+                       {
+                           "title":  "SK바이오팜 엑스코프리, 응급 발작 치료 가능성 확대…고용량 투여 연구...",
+                           "link":  "https://www.medicopharma.co.kr/news/articleView.html?idxno=71125",
+                           "source":  "medicopharma.co.kr",
+                           "time":  "12-30 06:56"
                        }
                    ]
 }

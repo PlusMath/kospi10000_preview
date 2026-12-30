@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "한화솔루션, 첨단소재 매각설에 \"결정된 바 없어\"",
-                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=888504",
-                           "source":  "hansbiz.co.kr",
-                           "time":  "11-30 10:46"
-                       },
-                       {
-                           "title":  "한화솔루션 2만1600원…3분기 영업흑자 전환",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=241841",
-                           "source":  "job-post.co.kr",
-                           "time":  "11-30 14:20"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "한화솔루션·LG화학, 中 저가 PVC 차단 나섰지만…美 물량 유입 우려",
@@ -395,6 +381,26 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248369",
                            "source":  "job-post.co.kr",
                            "time":  "12-29 15:00"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "한화솔루션 2만7,250원…전일보다 50원 올라",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248629",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-30 13:46"
+                       },
+                       {
+                           "title":  "한화솔루션 큐셀부문, 진천 돌봄아동에 후원과 놀이로 온정 전해",
+                           "link":  "https://www.ggilbo.com/news/articleView.html?idxno=1202550",
+                           "source":  "ggilbo.com",
+                           "time":  "12-30 13:28"
+                       },
+                       {
+                           "title":  "한화투자증권 \"中 태양광 구조조정…HD현대에너지솔루션·한화솔루션 수...",
+                           "link":  "http://www.popcornnews.net/news/articleView.html?idxno=145910",
+                           "source":  "popcornnews.net",
+                           "time":  "12-30 09:30"
                        }
                    ]
 }

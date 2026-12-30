@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "LG화학·롯데케미칼·한화솔루션, 화학물질 배출관리 강화된다",
-                           "link":  "https://sateconomy.co.kr/news/view/1065619554838150",
-                           "source":  "sateconomy.co.kr",
-                           "time":  "11-30 22:40"
-                       },
-                       {
-                           "title":  "석화 구조조정에도 신용도 하락…롯데케미칼, 본업 부진에 발목",
-                           "link":  "https://www.newsway.co.kr/news/view?ud=2026113016222089327",
-                           "source":  "newsway.co.kr",
-                           "time":  "11-30 17:46"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "롯데케미칼 11월 관심도 전월비 82.6% 급등...고부가 사업재편 및 기부소...",
@@ -231,6 +217,26 @@
                            "link":  "https://kpenews.com/View.aspx?No=4377651",
                            "source":  "kpenews.com",
                            "time":  "12-29 07:58"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "롯데케미칼, 자사주 매입 3분의 1로 축소…업황 부진에 재무 건전성 우...",
+                           "link":  "https://www.sedaily.com/article/20132657?ref=naver",
+                           "source":  "서울경제",
+                           "time":  "12-30 15:12"
+                       },
+                       {
+                           "title":  "롯데케미칼, 말레이 생산기지 매각 검토설...\"결정된 바 없어\"",
+                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=899660",
+                           "source":  "hansbiz.co.kr",
+                           "time":  "12-30 11:22"
+                       },
+                       {
+                           "title":  "롯데케미칼, 석화 불황에 주주환원 후퇴…자기주식 매입 목표 2천억 감...",
+                           "link":  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451940",
+                           "source":  "einfomax.co.kr",
+                           "time":  "12-30 15:08"
                        }
                    ]
 }

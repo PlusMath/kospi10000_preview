@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "대전신세계, 자원봉사 우수기업 현판 수여",
-                           "link":  "https://www.newsis.com/view/NISI20261130_0002306332",
-                           "source":  "뉴시스",
-                           "time":  "11-30 15:49"
-                       },
-                       {
-                           "title":  "한국의 타임스 스퀘어?…롯데 vs 신세계, 명동 랜드마크 경쟁",
-                           "link":  "http://www.segyebiz.com/newsView/20261130513480?OutUrl=naver",
-                           "source":  "segyebiz.com",
-                           "time":  "11-30 15:28"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "신세계·신라면세점, 인천공항에 위약금 2065억원 돌려달라…반환 소송",
@@ -451,6 +437,20 @@
                            "link":  "https://www.tvreport.co.kr/entertainment/article/1102011/",
                            "source":  "tvreport.co.kr",
                            "time":  "12-29 15:16"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "롯데·신세계그룹, 경영체제 재정비…2027 경영전략은",
+                           "link":  "http://www.srtimes.kr/news/articleView.html?idxno=221691",
+                           "source":  "srtimes.kr",
+                           "time":  "12-30 15:50"
+                       },
+                       {
+                           "title":  "대전신세계, 올해 사회공헌활동 108회...지역사회 나눔 실천",
+                           "link":  "http://www.dtnews24.com/news/articleView.html?idxno=819137",
+                           "source":  "dtnews24.com",
+                           "time":  "12-30 15:16"
                        }
                    ]
 }

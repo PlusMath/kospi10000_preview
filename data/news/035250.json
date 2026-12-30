@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "강원랜드, 외신기자 초청…탄광유산·하이원 관광시설 소개",
-                           "link":  "https://www.newsis.com/view/NISX20261130_0003888607",
-                           "source":  "뉴시스",
-                           "time":  "11-30 11:30"
-                       },
-                       {
-                           "title":  "강원랜드, 해외 언론인 초청...하이원리조트 관광 경쟁력 알려",
-                           "link":  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065588863025679",
-                           "source":  "megaeconomy.co.kr",
-                           "time":  "11-30 13:56"
-                       },
-                       {
-                           "title":  "강원랜드, 외신 15개사 초청···강원 관광 해외 홍보",
-                           "link":  "https://www.smartbizn.com/news/articleView.html?idxno=161033",
-                           "source":  "smartbizn.com",
-                           "time":  "11-30 15:10"
-                       },
-                       {
-                           "title":  "[뉴스워커_강원랜드] 카지노 넘어 탄광이 관광자원으로…해외 언론 15개...",
-                           "link":  "https://www.newsworker.co.kr/news/articleView.html?idxno=516944",
-                           "source":  "newsworker.co.kr",
-                           "time":  "11-30 14:38"
-                       },
-                       {
-                           "title":  "김도균 강원랜드 대표, AI 경영혁신 3대 전략 제시…지역 상생·이용자 ...",
-                           "link":  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089125",
-                           "source":  "shinailbo.co.kr",
-                           "time":  "11-30 09:52"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "강원랜드, 강원 사랑의 온도탑에 3억5000만원 기부",
@@ -651,6 +619,38 @@
                            "link":  "https://sports.donga.com/economy/article/all/20261229/135284015/1",
                            "source":  "sports.donga.com",
                            "time":  "12-29 15:00"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "\"배당에 전량 소각까지\"…강원랜드, 2741억 원 자사주 영구 축소",
+                           "link":  "https://www.news1.kr/industry/hotel-tourism/6402788",
+                           "source":  "뉴스1",
+                           "time":  "12-30 10:53"
+                       },
+                       {
+                           "title":  "강원랜드, 석탄산업전환지역 청소년 진로탐색 지원 \u0027스쿨어택\u0027 진행",
+                           "link":  "https://weekly.hankooki.com/news/articleView.html?idxno=7201229",
+                           "source":  "weekly.hankooki.com",
+                           "time":  "12-30 12:16"
+                       },
+                       {
+                           "title":  "강원랜드, 신입사원 71명 정규직 전환…미래 성장동력 확보 나선다",
+                           "link":  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065594025494646",
+                           "source":  "megaeconomy.co.kr",
+                           "time":  "12-30 15:32"
+                       },
+                       {
+                           "title":  "강원랜드, 가족에게 꽃을 건네고 사원증을 받은 71명 [PS]",
+                           "link":  "https://sports.donga.com/economy/article/all/20261230/135291572/1",
+                           "source":  "sports.donga.com",
+                           "time":  "12-30 15:28"
+                       },
+                       {
+                           "title":  "[인터뷰] 김도균 강원랜드 사장 \"카지노를 넘어 글로벌 공공형 복합리조...",
+                           "link":  "https://www.sisajournal.com/news/articleView.html?idxno=398853",
+                           "source":  "sisajournal.com",
+                           "time":  "12-30 14:00"
                        }
                    ]
 }

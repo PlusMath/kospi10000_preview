@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "1985년생 국민 스낵의 변신…농심 오징어집, 41년 만에 매운맛 입었다",
-                           "link":  "https://www.jnilbo.com/news/articleView.html?idxno=90000088144",
-                           "source":  "jnilbo.com",
-                           "time":  "11-30 14:47"
-                       },
-                       {
-                           "title":  "[A 증시리포트] 농심, 해외 성장에 수출공장 가세...내년 증익 기대",
-                           "link":  "https://www.asiaa.co.kr/news/articleView.html?idxno=273623",
-                           "source":  "asiaa.co.kr",
-                           "time":  "11-30 14:02"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "日 설원서 다채로운 신라면 즐긴다…농심, 스키장서 한정 메뉴 판매",
@@ -467,6 +453,26 @@
                            "link":  "https://www.cstimes.com/news/articleView.html?idxno=733667",
                            "source":  "cstimes.com",
                            "time":  "12-29 14:14"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "농심, 상하이 힐튼과 맞손... 中 신라면 마케팅 강화",
+                           "link":  "https://www.meconomynews.com/news/articleView.html?idxno=205333",
+                           "source":  "meconomynews.com",
+                           "time":  "12-30 15:26"
+                       },
+                       {
+                           "title":  "농심, 4분기 영업이익 36% 급증 전망… 녹산공장 가동으로 내년 수출 확...",
+                           "link":  "https://www.s-journal.co.kr/news/articleView.html?idxno=46933",
+                           "source":  "s-journal.co.kr",
+                           "time":  "12-30 15:12"
+                       },
+                       {
+                           "title":  "우박에 상처 입은 제주 농심 보듬다…안산농협, ‘감귤 팔아주기 운동’...",
+                           "link":  "https://www.kyeonggi.com/article/20261230580168",
+                           "source":  "kyeonggi.com",
+                           "time":  "12-30 13:33"
                        }
                    ]
 }

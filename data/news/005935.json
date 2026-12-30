@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "보통주와 함께 오른 삼성전자우…장중 15만3000원",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=241807",
-                           "source":  "job-post.co.kr",
-                           "time":  "11-30 13:58"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "삼성전자우 15만9000원…보통주와 3만5700원 차이",
@@ -201,6 +193,14 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248377",
                            "source":  "job-post.co.kr",
                            "time":  "12-29 15:02"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "삼성전자우 14만3,900원…보통주와 동반 하락",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248609",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-30 13:38"
                        }
                    ]
 }

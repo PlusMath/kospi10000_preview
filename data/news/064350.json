@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "한화투자증권 \"독일 방산업체 성장 전망 후퇴…현대로템·LIG넥스원 반사...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509758",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-30 19:00"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "현대로템 핵심 방산사업 수주 실패…무주 투자 ‘불투명’",
@@ -489,6 +481,38 @@
                            "link":  "https://www.m-i.kr/news/articleView.html?idxno=2036399",
                            "source":  "m-i.kr",
                            "time":  "12-29 15:36"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "현대로템, 해병대용 K2전차 양산 계약 체결…2030년까지 전력화",
+                           "link":  "https://www.kizmom.com/news/articleView.html?idxno=114993",
+                           "source":  "kizmom.com",
+                           "time":  "12-30 11:37"
+                       },
+                       {
+                           "title":  "드론·위성 분석해 작전 제시…한화·LIG·현대로템, 전장 AI 경쟁",
+                           "link":  "https://www.dailian.co.kr/news/view/1733757/?sc=Naver",
+                           "source":  "dailian.co.kr",
+                           "time":  "12-30 14:08"
+                       },
+                       {
+                           "title":  "[현대로템, 성장의 새 궤도]① K2 전차 앞세워 글로벌 방산 영토 확장",
+                           "link":  "https://www.asiatime.co.kr/article/20261230500029",
+                           "source":  "asiatime.co.kr",
+                           "time":  "12-30 09:08"
+                       },
+                       {
+                           "title":  "[현대로템, 성장의 새 궤도]② 철도 일감만 19조원…글로벌 시장서 재도...",
+                           "link":  "https://www.asiatime.co.kr/article/20261230500034",
+                           "source":  "asiatime.co.kr",
+                           "time":  "12-30 09:08"
+                       },
+                       {
+                           "title":  "[현대로템, 성장의 새 궤도]③ 땅에서 하늘까지…미래 산업으로 보폭 확...",
+                           "link":  "https://www.asiatime.co.kr/article/20261230500040",
+                           "source":  "asiatime.co.kr",
+                           "time":  "12-30 09:08"
                        }
                    ]
 }

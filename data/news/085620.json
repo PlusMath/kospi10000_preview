@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "미래에셋생명, 보험·투자 시너지…\u0027한국형 버크셔\u0027 속도",
-                           "link":  "https://www.fetv.co.kr/news/articleView.html?idxno=314537",
-                           "source":  "fetv.co.kr",
-                           "time":  "11-30 20:00"
-                       },
-                       {
-                           "title":  "[핀포인트] [미래에셋생명] 멀디 먼 \u0027한국형 버크셔\u0027 꿈",
-                           "link":  "https://news.dealsitetv.com/articles/139085",
-                           "source":  "dealsitetv.com",
-                           "time":  "11-30 14:52"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "[특징주] 미래에셋생명, 증안펀드·3분기 실적에 장 후반 \u0027上\u0027 기록",
@@ -271,6 +257,38 @@
                            "link":  "https://www.seoultimes.news/news/article.html?no=2000103945",
                            "source":  "seoultimes.news",
                            "time":  "12-29 08:30"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "내년부터 보험사 \u0027자본의 질\u0027 따진다 … 미래에셋생명, 규제 기준 1.9배...",
+                           "link":  "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050274.html",
+                           "source":  "biz.newdaily.co.kr",
+                           "time":  "12-30 15:44"
+                       },
+                       {
+                           "title":  "미래에셋생명, 사내 \u0027마음충전소\u0027 진행…뇌파 측정부터 1대1 맞춤 상담까...",
+                           "link":  "https://www.goodkyung.com/news/articleView.html?idxno=294908",
+                           "source":  "goodkyung.com",
+                           "time":  "12-30 08:00"
+                       },
+                       {
+                           "title":  "미래에셋생명, 임직원 정신건강 관리 강화…심리상담 프로그램 운영",
+                           "link":  "https://www.ziksir.com/news/articleView.html?idxno=158980",
+                           "source":  "ziksir.com",
+                           "time":  "12-30 10:32"
+                       },
+                       {
+                           "title":  "미래에셋생명, 고객 응대 직원 대상 \u0027마음토크쇼\u0027 개최",
+                           "link":  "https://www.press9.kr/news/articleView.html?idxno=91103",
+                           "source":  "press9.kr",
+                           "time":  "12-30 09:00"
+                       },
+                       {
+                           "title":  "미래에셋생명, 창구·보험금 심사 직원 \u0027마음 돌봄\u0027…상담 연 4회",
+                           "link":  "https://www.joongangenews.com/news/articleView.html?idxno=573834",
+                           "source":  "joongangenews.com",
+                           "time":  "12-30 09:00"
                        }
                    ]
 }

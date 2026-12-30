@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "\"8830억 쏟은 롯데바이오로직스, 3분기 누적 적자 1769억…롯데지주 \u0027신...",
-                           "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=306132",
-                           "source":  "newsquest.co.kr",
-                           "time":  "11-30 14:06"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "롯데지주 11월 한국인 관심도 4.2% 상승...세대교체 인사·사회공헌 활동...",
@@ -199,6 +191,20 @@
                            "link":  "https://www.seoultimes.news/news/article.html?no=2000103458",
                            "source":  "seoultimes.news",
                            "time":  "12-29 08:00"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "CJ·롯데지주, 배당금보다 상표권 사용료로 더 벌었다",
+                           "link":  "https://sateconomy.co.kr/news/view/1065577259586610",
+                           "source":  "sateconomy.co.kr",
+                           "time":  "12-30 10:50"
+                       },
+                       {
+                           "title":  "[비즈+] \u003c3\u003e롯데지주 부채비율 146.7%…별도 차입금 절반 이상 1년내 만...",
+                           "link":  "https://www.seoultimes.news/news/article.html?no=2000103459",
+                           "source":  "seoultimes.news",
+                           "time":  "12-30 08:00"
                        }
                    ]
 }

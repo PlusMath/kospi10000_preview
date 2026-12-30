@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "KCC, \u00272026 대한민국 과일산업대전\u0027 참가 성료",
-                           "link":  "http://www.ikld.kr/news/articleView.html?idxno=345141",
-                           "source":  "ikld.kr",
-                           "time":  "11-30 15:46"
-                       },
-                       {
-                           "title":  "“과일나무도 페인트로 보호”…KCC, 과일산업대전서 농업용 소재 선봬",
-                           "link":  "https://www.sentv.co.kr/article/view/sentv202611300183",
-                           "source":  "sentv.co.kr",
-                           "time":  "11-30 15:34"
-                       },
-                       {
-                           "title":  "[D리그] \u0027전현우-양준우 39점 합작\u0027 한국가스공사, KCC 꺾으며 시즌 첫 ...",
-                           "link":  "https://basketkorea.com/news/newsview.php?ncode=1065595986461232",
-                           "source":  "basketkorea.com",
-                           "time":  "11-30 15:54"
-                       },
-                       {
-                           "title":  "KCC, 과수 동해 예방부터 토양 관리까지…농가 맞춤형 솔루션 선보여",
-                           "link":  "https://www.e-science.co.kr/news/articleView.html?idxno=141091",
-                           "source":  "e-science.co.kr",
-                           "time":  "11-30 14:54"
-                       },
-                       {
-                           "title":  "KCC, 과수 농가 겨냥 친환경 도료·토양 소재 사업 확대…현장 접점 강화",
-                           "link":  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065591045446569",
-                           "source":  "megaeconomy.co.kr",
-                           "time":  "11-30 14:34"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "KCC, \u00272026 대한민국 과일산업대전\u0027 참가 성료",
@@ -501,6 +469,38 @@
                            "link":  "https://www.sidae.com/article/2026122909454853937",
                            "source":  "sidae.com",
                            "time":  "12-29 10:42"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "KCC, 은평천사원 아동 생활공간 개선 지원…페인트·도구세트 제공",
+                           "link":  "https://sports.hankooki.com/news/articleView.html?idxno=6946136",
+                           "source":  "sports.hankooki.com",
+                           "time":  "12-30 15:50"
+                       },
+                       {
+                           "title":  "[위클리오늘] 산업일반 소식_KCC, SK오션플랜트(12.30)",
+                           "link":  "http://www.weeklytoday.com/news/articleView.html?idxno=807297",
+                           "source":  "weeklytoday.com",
+                           "time":  "12-30 15:04"
+                       },
+                       {
+                           "title":  "KCC, 오늘의집과 손잡고 아동복지시설 새단장… 친환경 페인트 지원",
+                           "link":  "https://www.s-journal.co.kr/news/articleView.html?idxno=46917",
+                           "source":  "s-journal.co.kr",
+                           "time":  "12-30 14:34"
+                       },
+                       {
+                           "title":  "[산업 레이더] 삼표그룹·KCC·HS효성, 사회공헌 잇따라…복지 후원·공...",
+                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204895",
+                           "source":  "thevaluenews.co.kr",
+                           "time":  "12-30 14:30"
+                       },
+                       {
+                           "title":  "[건설 레이더] 한화 건설부문·호반그룹·KCC",
+                           "link":  "https://www.m-i.kr/news/articleView.html?idxno=2036866",
+                           "source":  "m-i.kr",
+                           "time":  "12-30 14:04"
                        }
                    ]
 }

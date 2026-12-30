@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "삼성에스디에스 20만4500원…3분기 매출 11.2% 증가",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=241892",
-                           "source":  "job-post.co.kr",
-                           "time":  "11-30 14:48"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "삼성에스디에스 21만5500원…분기 매출 3조7725억원",
@@ -265,10 +257,24 @@
                    ],
     "2026-12-29":  [
                        {
-                           "title":  "삼성에스디에스 29만4,500원…오후 들어 30만원 하회",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248389",
+                           "title":  "삼성에스디에스, 매출 대비 3.16% IT 아웃소싱 계약 체결",
+                           "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16313020",
+                           "source":  "topstarnews.net",
+                           "time":  "12-29 17:52"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "삼성에스디에스 29만3,000원…31만원대 고점서 내려",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248618",
                            "source":  "job-post.co.kr",
-                           "time":  "12-29 15:06"
+                           "time":  "12-30 13:42"
+                       },
+                       {
+                           "title":  "[특징주] 삼성에스디에스, 보안주 동반 강세에 CES 기대감까지⋯5%대↑",
+                           "link":  "https://www.etoday.co.kr/news/view/2666744",
+                           "source":  "etoday.co.kr",
+                           "time":  "12-30 09:50"
                        }
                    ]
 }

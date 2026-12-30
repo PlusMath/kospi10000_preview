@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "현대차·기아 ‘모베드’ 양산 1호, 방사성폐기물 시설 순찰한다",
-                           "link":  "https://www.chosun.com/economy/auto/2026/11/30/NAOVVSOJPJHMTOLLXFKSIV2WYE/?utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=naver-news",
-                           "source":  "조선일보",
-                           "time":  "11-30 15:46"
-                       },
-                       {
-                           "title":  "현대차 \u0027모베드\u0027 산업현장 첫 투입…피지컬AI 전환 속도(종합)",
-                           "link":  "https://www.edaily.co.kr/News/Read?newsId=03060246645650968\u0026mediaCodeNo=257\u0026utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=news_syndication\u0026utm_content=original_article",
-                           "source":  "이데일리",
-                           "time":  "11-30 15:55"
-                       },
-                       {
-                           "title":  "현대차 9조원 투자 새만금 RE100 산단, 전력망·환경 해법 찾는다",
-                           "link":  "https://www.khan.co.kr/article/202611301540001",
-                           "source":  "경향신문",
-                           "time":  "11-30 15:40"
-                       },
-                       {
-                           "title":  "정의선, 생산 대신 재무통 대표로…현대차 수익성에 칼 빼들었다",
-                           "link":  "https://www.dt.co.kr/article/12098021?ref=naver",
-                           "source":  "dt.co.kr",
-                           "time":  "11-30 15:55"
-                       },
-                       {
-                           "title":  "전기차 생산세액공제 도입 가시화…현대차·기아 경쟁력 회복 기대",
-                           "link":  "https://www.etoday.co.kr/news/view/2654799",
-                           "source":  "etoday.co.kr",
-                           "time":  "11-30 15:50"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "롯데이노베이트 EVSIS, 현대차그룹과 충전 기술 협력…글로벌 시장 공략...",
@@ -851,6 +819,38 @@
                            "link":  "https://thedrive.co.kr/news/newsview.php?ncode=1065592603621363",
                            "source":  "thedrive.co.kr",
                            "time":  "12-29 15:04"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "무뇨스 현대차 사장 “손꼽을 만큼 어려운 한 해…역대 최대 규모 신차...",
+                           "link":  "https://biz.heraldcorp.com/article/10984396?ref=naver",
+                           "source":  "헤럴드경제",
+                           "time":  "12-30 15:57"
+                       },
+                       {
+                           "title":  "현대차·기아, 올해 판매 목표 달성 불투명..내년 신차로 \u0027반등\u0027 노린다",
+                           "link":  "https://www.mt.co.kr/industry/2026/12/30/2026123015250891067",
+                           "source":  "머니투데이",
+                           "time":  "12-30 15:33"
+                       },
+                       {
+                           "title":  "[거래소 기관] 삼성바이오로직스·현대차·현대모비스 담고 삼성전자·...",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519301",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-30 15:58"
+                       },
+                       {
+                           "title":  "[2026 결산] 현대차그룹, 완성차 넘어 \u0027피지컬 AI\u0027로 사업 영토 확장한다",
+                           "link":  "https://www.epnc.co.kr/news/articleView.html?idxno=411939",
+                           "source":  "epnc.co.kr",
+                           "time":  "12-30 15:30"
+                       },
+                       {
+                           "title":  "[CES 2027]삼성·LG·현대차, 피지컬 AI 격돌···로봇 부품까지 \u0027각축\u0027",
+                           "link":  "http://www.finomy.com/news/articleView.html?idxno=271297",
+                           "source":  "finomy.com",
+                           "time":  "12-30 15:26"
                        }
                    ]
 }

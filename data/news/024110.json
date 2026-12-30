@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "IBK기업은행, 나라사랑카드 새단장…무광 블랙 디자인 적용",
-                           "link":  "https://www.ziksir.com/news/articleView.html?idxno=155202",
-                           "source":  "ziksir.com",
-                           "time":  "11-30 15:56"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "기업은행, 한국세계자연기금에 2억원 기부",
@@ -381,6 +373,32 @@
                            "link":  "http://www.bizwnews.com/news/articleView.html?idxno=156839",
                            "source":  "bizwnews.com",
                            "time":  "12-29 15:16"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "IBK기업은행, 법인사업자 범용 간편인증서 비대면 발급",
+                           "link":  "https://www.newsis.com/view/NISX20261230_0003929733",
+                           "source":  "뉴시스",
+                           "time":  "12-30 15:29"
+                       },
+                       {
+                           "title":  "IBK기업은행, 신보와 해외 진출 기업에 2000억 규모 금융 지원",
+                           "link":  "https://www.donga.com/news/Economy/article/all/20261230/135291754/1",
+                           "source":  "동아일보",
+                           "time":  "12-30 15:41"
+                       },
+                       {
+                           "title":  "세금계산서부터 공공입찰까지…기업은행, 법인 간편인증 확대",
+                           "link":  "https://sports.hankooki.com/news/articleView.html?idxno=6946140",
+                           "source":  "sports.hankooki.com",
+                           "time":  "12-30 15:54"
+                       },
+                       {
+                           "title":  "신한·기업은행, 해외 진출 기업 보증료·금리 부담 낮춘다",
+                           "link":  "https://www.newsworks.co.kr/news/articleView.html?idxno=908628",
+                           "source":  "newsworks.co.kr",
+                           "time":  "12-30 15:38"
                        }
                    ]
 }

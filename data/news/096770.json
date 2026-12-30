@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "SK온·SK이노베이션, 헝가리서 발달장애인 음악축제 3년 연속 개최…기...",
-                           "link":  "https://www.getnews.co.kr/news/articleView.html?idxno=888850",
-                           "source":  "getnews.co.kr",
-                           "time":  "11-30 09:14"
-                       },
-                       {
-                           "title":  "SK이노베이션 9만6400원…베트남 광구 생산 개시 보고",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=241894",
-                           "source":  "job-post.co.kr",
-                           "time":  "11-30 14:48"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "금융위, 상장사 합병가액 9일부터 공정가액 적용…SK이노베이션 합병은...",
@@ -265,10 +251,18 @@
                    ],
     "2026-12-29":  [
                        {
-                           "title":  "SK이노베이션 9만6,900원…SK아이이테크놀로지 합병 승인",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248406",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-29 15:18"
+                           "title":  "SK이노베이션 노조 정기대의원대회",
+                           "link":  "https://www.ulsanpress.net/news/articleView.html?idxno=590028",
+                           "source":  "ulsanpress.net",
+                           "time":  "12-29 21:42"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "국제 에너지 시장 흔들리자 S-Oil·SK이노베이션 정제마진에 시선",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519016",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-30 07:36"
                        }
                    ]
 }

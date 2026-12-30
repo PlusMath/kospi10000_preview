@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "셀트리온, 中 쑤저우에 오픈이노베이션센터 개소…亞 거점망 구축",
-                           "link":  "https://www.mk.co.kr/article/12221663",
-                           "source":  "매일경제",
-                           "time":  "11-30 14:32"
-                       },
-                       {
-                           "title":  "셀트리온, 中 바이오텍 발굴 나서…한중일서 신약개발 협력",
-                           "link":  "https://biz.sbs.co.kr/article_hub/20000349786?division=NAVER",
-                           "source":  "biz.sbs.co.kr",
-                           "time":  "11-30 15:57"
-                       },
-                       {
-                           "title":  "셀트리온, 유럽 조달시장 공급망 확대… 벨기에 4년 계약",
-                           "link":  "http://www.the-biz.co.kr/news/articleView.html?idxno=732418",
-                           "source":  "the-biz.co.kr",
-                           "time":  "11-30 14:16"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "상위 1%, 삼전·하닉 차익실현…셀트리온·반도체 장비株 담아 [주식 초...",
@@ -563,6 +543,26 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248385",
                            "source":  "job-post.co.kr",
                            "time":  "12-29 15:06"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "셀트리온, 자가면역질환 신약 \u0027CT-P77\u0027 韓·美 임상 1상 신청",
+                           "link":  "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950153.html",
+                           "source":  "biz.newdaily.co.kr",
+                           "time":  "12-30 14:46"
+                       },
+                       {
+                           "title":  "트럼프, 바이오시밀러 규제완화 3법 서명…삼성바이오에피스·셀트리온...",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333868",
+                           "source":  "thepublic.kr",
+                           "time":  "12-30 14:26"
+                       },
+                       {
+                           "title":  "셀트리온 23만2,000원…장중 고가서 3.34% 상승",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248632",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-30 13:56"
                        }
                    ]
 }

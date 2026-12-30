@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "GC녹십자, 빅파마 낙점 이중항체 ADC 개발…기술이전 기대감",
-                           "link":  "http://www.press9.kr/news/articleView.html?idxno=87243",
-                           "source":  "press9.kr",
-                           "time":  "11-30 14:00"
-                       },
-                       {
-                           "title":  "[ESMO 아시아]GC녹십자 뉴라펙, 호중구 높아진 환자 다음 항암치료 후 감...",
-                           "link":  "https://www.medicopharma.co.kr/news/articleView.html?idxno=70710",
-                           "source":  "medicopharma.co.kr",
-                           "time":  "11-30 06:52"
-                       },
-                       {
-                           "title":  "GC녹십자·SK바사·유한양행 등 10곳 1천억원 이상 수출",
-                           "link":  "https://www.bosa.co.kr/news/articleView.html?idxno=3017478",
-                           "source":  "bosa.co.kr",
-                           "time":  "11-30 06:00"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "녹십자홀딩스, 신규 임원으로 임규성 경영관리본부장 영입",
@@ -319,6 +299,20 @@
                            "link":  "https://www.dailymedi.com/news/news_view.php?wr_id=944143",
                            "source":  "dailymedi.com",
                            "time":  "12-29 11:40"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "[GC녹십자, 백신 명가의 책임下] 잇단 과징금·자진회수…흔들리는 내부...",
+                           "link":  "https://www.joongangenews.com/news/articleView.html?idxno=574311",
+                           "source":  "joongangenews.com",
+                           "time":  "12-30 15:30"
+                       },
+                       {
+                           "title":  "[뉴스줌인] \"폭언 이어 해킹까지\"…바람 잘 날 없는 \u0027GC녹십자\u0027",
+                           "link":  "http://www.dailypop.kr/news/articleView.html?idxno=106447",
+                           "source":  "dailypop.kr",
+                           "time":  "12-30 14:30"
                        }
                    ]
 }

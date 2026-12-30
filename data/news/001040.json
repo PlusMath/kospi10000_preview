@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "CJ그룹 인사 \u0027감감무소식\u0027…3년 전 장고 되풀이하나",
-                           "link":  "https://www.newsway.co.kr/news/view?ud=2026113014384941894",
-                           "source":  "newsway.co.kr",
-                           "time":  "11-30 15:26"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "CJ, 주가 하락에도 성장 기대 유효",
@@ -393,6 +385,26 @@
                            "link":  "https://enter.etoday.co.kr/news/view/307327",
                            "source":  "enter.etoday.co.kr",
                            "time":  "12-29 15:22"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "[그룹 레이더] CJ푸드빌·CJ CGV·CJ 4DPLEX, 연말연시… 신제품·시민 투...",
+                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204909",
+                           "source":  "thevaluenews.co.kr",
+                           "time":  "12-30 15:40"
+                       },
+                       {
+                           "title":  "CJ 4DPLEX Accelerates Global Expansion with 170 New Theater Agreements",
+                           "link":  "https://www.koreaittimes.com/news/articleView.html?idxno=160679",
+                           "source":  "koreaittimes.com",
+                           "time":  "12-30 15:34"
+                       },
+                       {
+                           "title":  "CJ 4DPLEX, 올해 글로벌 극장사와 170여개관 계약..美·中·호주 확대",
+                           "link":  "http://www.breaknews.com/1265506",
+                           "source":  "breaknews.com",
+                           "time":  "12-30 15:24"
                        }
                    ]
 }

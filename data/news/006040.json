@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "동원산업 밸류업 2년...배당성향 13.8%, 분리과세 문턱 25% 밑",
-                           "link":  "https://www.insight.co.kr/news/584176",
-                           "source":  "insight.co.kr",
-                           "time":  "11-30 16:34"
-                       },
-                       {
-                           "title":  "인간적인 신뢰가 가져다 준 김재철의 동원산업 창업 [마음을 여는 인맥...",
-                           "link":  "https://www.fntimes.com/html/view.php?ud=202611271533561117c1c16452b0_18",
-                           "source":  "fntimes.com",
-                           "time":  "11-30 06:02"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "[동원그룹 톺아보기] 동원산업, 계열사 상표권 사용료 인상 노림수는",
@@ -91,10 +77,24 @@
                            "time":  "12-29 09:10"
                        },
                        {
+                           "title":  "포장재·물류가 밀어 올린 동원산업, 매출 \u002710조원\u0027 돌파 눈앞",
+                           "link":  "https://www.todaykorea.co.kr/news/articleView.html?idxno=411176",
+                           "source":  "todaykorea.co.kr",
+                           "time":  "12-29 17:56"
+                       },
+                       {
                            "title":  "동원산업, 자회사 실적 개선에 내년 영업이익 6000억 돌파 전망",
                            "link":  "https://weekly.donga.com/3/all/11/6518569/1",
                            "source":  "weekly.donga.com",
                            "time":  "12-29 11:56"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "[클릭 e종목]\"여전히 저평가\" 동원산업, 호실적·주주환원 기대에 목표...",
+                           "link":  "https://view.asiae.co.kr/article/2026122918071244540",
+                           "source":  "아시아경제",
+                           "time":  "12-30 07:00"
                        }
                    ]
 }

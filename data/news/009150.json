@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "코스피 6.21% 폭등 마감...SK스퀘어 12%·삼성전기 11% 주가 강세",
-                           "link":  "https://www.gukjenews.com/news/articleView.html?idxno=3767559",
-                           "source":  "gukjenews.com",
-                           "time":  "11-30 15:42"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "삼성전기 6거래일 만에 40% 올랐으나…투자자 여전히 16.8% 손실(종합)",
@@ -365,6 +357,14 @@
                            "link":  "https://www.bloter.net/news/articleView.html?idxno=682632",
                            "source":  "bloter.net",
                            "time":  "12-29 13:42"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "삼성전기 87만6,000원…오후 90만원 하회",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248611",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-30 13:38"
                        }
                    ]
 }

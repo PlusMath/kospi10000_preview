@@ -1,30 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "KT\u0026G, 글로벌 차세대 제품군 성장 지속..인도네시아 궐련형 전자담배 직...",
-                           "link":  "https://kpenews.com/View.aspx?No=4336088",
-                           "source":  "kpenews.com",
-                           "time":  "11-30 15:58"
-                       },
-                       {
-                           "title":  "\u0027카자흐 이어 인니까지\u0027…KT\u0026G, 전자담배 해외 영토 넓힌다",
-                           "link":  "http://www.joseilbo.com/news/news_read.php?uid=580733\u0026class=17\u0026grp=",
-                           "source":  "joseilbo.com",
-                           "time":  "11-30 14:49"
-                       },
-                       {
-                           "title":  "[1.5℃ HOW] 환경재단, KT\u0026G 기부금 후테크 펀드에 출자",
-                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=888505",
-                           "source":  "hansbiz.co.kr",
-                           "time":  "11-30 14:30"
-                       },
-                       {
-                           "title":  "해태제과, \u0027꼬마버스 타요\u0027 과자에 교통안전 영상 담아…KT\u0026G, 인도네시...",
-                           "link":  "https://www.sisaon.co.kr/news/articleView.html?idxno=206512",
-                           "source":  "sisaon.co.kr",
-                           "time":  "11-30 14:20"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "KT\u0026G, 인도네시아서 전자담배 독자 판매... 해외 사업 확대",
@@ -517,34 +491,36 @@
                    ],
     "2026-12-29":  [
                        {
+                           "title":  "KT\u0026G, 드로잉 작가 성립과 협업…\u0027릴 하이브리드 3.0\u0027 한정판 선봬",
+                           "link":  "http://www.thefirstmedia.net/news/articleView.html?idxno=217558",
+                           "source":  "thefirstmedia.net",
+                           "time":  "12-29 19:28"
+                       },
+                       {
+                           "title":  "KT\u0026G 방경만 체제 3년…글로벌 니코틴 기업으로 체질 전환",
+                           "link":  "https://www.asiatime.co.kr/article/20261229500382",
+                           "source":  "asiatime.co.kr",
+                           "time":  "12-29 16:42"
+                       },
+                       {
                            "title":  "[민주 유통가] 퍼실·KT\u0026G·한샘",
                            "link":  "http://www.iminju.net/news/articleView.html?idxno=174718",
                            "source":  "iminju.net",
                            "time":  "12-29 15:10"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "KT\u0026G, 대전 중구 취약계층에 겨울나눔 꾸러미 전달",
+                           "link":  "https://www.kukinews.com/article/view/kuk202612300143?mtm_campaign=naver",
+                           "source":  "kukinews.com",
+                           "time":  "12-30 15:04"
                        },
                        {
-                           "title":  "KT\u0026G, 드로잉 작가 협업 \u0027릴 하이브리드 3.0 아트 컬렉션\u0027 출시",
-                           "link":  "http://www.biztribune.co.kr/news/articleView.html?idxno=365255",
-                           "source":  "biztribune.co.kr",
-                           "time":  "12-29 14:50"
-                       },
-                       {
-                           "title":  "\"1600억이나 투자했는데\"…KT\u0026G \u0027루프\u0027, 면세점 첫무대부터 안갯속",
-                           "link":  "https://www.ezyeconomy.com/news/articleView.html?idxno=243336",
-                           "source":  "ezyeconomy.com",
-                           "time":  "12-29 14:16"
-                       },
-                       {
-                           "title":  "경총, 네이버·아모레퍼시픽·KT\u0026G·행복나눔재단 등 \u0027청년도약 멤버십...",
-                           "link":  "https://www.getnews.co.kr/news/articleView.html?idxno=892304",
-                           "source":  "getnews.co.kr",
-                           "time":  "12-29 14:00"
-                       },
-                       {
-                           "title":  "KT\u0026G, 영진약품에 190억원 긴급수혈 경영개선 나서",
-                           "link":  "https://www.the-today.com/news/articleView.html?idxno=95872",
-                           "source":  "the-today.com",
-                           "time":  "12-29 13:44"
+                           "title":  "방경만 KT\u0026G 사장, 글로벌 확장·주주환원으로 성장 선순환 구축[2026 올...",
+                           "link":  "https://magazine.hankyung.com/business/article/202612237859b",
+                           "source":  "magazine.hankyung.com",
+                           "time":  "12-30 09:00"
                        }
                    ]
 }

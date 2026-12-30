@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "일진전기 장중 5만7800원까지 상승…거래대금 91억원",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=413870",
-                           "source":  "vegannews.co.kr",
-                           "time":  "11-30 14:20"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "일진전기 6만1200원…전선이 누적 매출 70.6%",
@@ -181,6 +173,20 @@
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518788",
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-29 14:26"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "230조 철도망 확충에 KTX 세대교체까지…현대로템·일진전기 수혜 기대",
+                           "link":  "https://www.greened.kr/news/articleView.html?idxno=358964",
+                           "source":  "greened.kr",
+                           "time":  "12-30 08:31"
+                       },
+                       {
+                           "title":  "LS 4%대 상승…전선주 고르게 올라, 일진전기·대한전선 4%대",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639959",
+                           "source":  "cbci.co.kr",
+                           "time":  "12-30 06:50"
                        }
                    ]
 }

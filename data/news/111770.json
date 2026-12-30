@@ -1,30 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "[지배구조 리포트] [영원무역] YMSA·텍비전으로 흐르는 자금…종착지는...",
-                           "link":  "https://dealsite.co.kr/articles/173417",
-                           "source":  "dealsite.co.kr",
-                           "time":  "11-30 08:56"
-                       },
-                       {
-                           "title":  "[지배구조리포트] [영원무역] 상장 17년 만에 첫 자사주 소각…밸류업 ...",
-                           "link":  "https://dealsite.co.kr/articles/173322",
-                           "source":  "dealsite.co.kr",
-                           "time":  "11-30 08:56"
-                       },
-                       {
-                           "title":  "[지배구조리포트] [영원무역] \u0027애물단지\u0027 스캇, 적자 줄이고 지분 분쟁...",
-                           "link":  "https://dealsite.co.kr/articles/173403",
-                           "source":  "dealsite.co.kr",
-                           "time":  "11-30 08:56"
-                       },
-                       {
-                           "title":  "[지배구조리포트] [영원무역] \u0027옥상옥 승계\u0027 성래은…안정적 그룹 지배...",
-                           "link":  "https://dealsite.co.kr/articles/173332",
-                           "source":  "dealsite.co.kr",
-                           "time":  "11-30 08:54"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "성래은 영원무역 부회장, 국내 여성 경영인 첫 서강대 명예박사",
@@ -121,6 +95,20 @@
                            "link":  "https://www.energy-news.co.kr/news/articleView.html?idxno=230746",
                            "source":  "energy-news.co.kr",
                            "time":  "12-18 12:12"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "영원무역, 창녕 경화회에 1억8800만원 상당 의류 1500벌 기부",
+                           "link":  "https://view.asiae.co.kr/article/2026123011121762836",
+                           "source":  "아시아경제",
+                           "time":  "12-30 11:35"
+                       },
+                       {
+                           "title":  "(주)영원무역 성기학 회장의 무한 고향사랑...창녕농업인들에게 1억8,80...",
+                           "link":  "https://www.pennmike.com/news/articleView.html?idxno=135613",
+                           "source":  "pennmike.com",
+                           "time":  "12-30 09:58"
                        }
                    ]
 }

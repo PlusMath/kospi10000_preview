@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "한화에어로스페이스 67만8000원…3분기 영업익 4520억원",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=241881",
-                           "source":  "job-post.co.kr",
-                           "time":  "11-30 14:44"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "한화에어로스페이스, 희망 2027 나눔캠페인 성금 기탁",
@@ -237,6 +229,14 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248160",
                            "source":  "job-post.co.kr",
                            "time":  "12-28 14:48"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "독자 개발 대전차 유도탄 떴다 … 한화에어로스페이스, 공대지 미사일 ...",
+                           "link":  "https://www.mk.co.kr/article/12246013",
+                           "source":  "매일경제",
+                           "time":  "12-30 14:45"
                        }
                    ]
 }

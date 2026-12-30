@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "삼양식품, \u0027올해의 상생기업\u0027 선정…중기부 장관 표창",
-                           "link":  "https://sateconomy.co.kr/news/view/1065589075894286",
-                           "source":  "sateconomy.co.kr",
-                           "time":  "11-30 14:26"
-                       },
-                       {
-                           "title":  "[EZ 진단] 불닭 글로벌 신화에도…삼양식품, 해외사업 \u0027경고등\u0027",
-                           "link":  "https://www.ezyeconomy.com/news/articleView.html?idxno=242315",
-                           "source":  "ezyeconomy.com",
-                           "time":  "11-30 11:08"
-                       },
-                       {
-                           "title":  "[데이터 뉴스룸] 식품업체 50곳 매출 1조 원 넘게 증가…삼양식품·농심...",
-                           "link":  "https://www.greened.kr/news/articleView.html?idxno=355882",
-                           "source":  "greened.kr",
-                           "time":  "11-30 10:10"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "삼양식품, 병아리콩 식물성 브랜드 \u0027칙키피\u0027 출시…한 봉지 단백질 18g",
@@ -463,34 +443,36 @@
                    ],
     "2026-12-29":  [
                        {
-                           "title":  "방어주 넘어 성장주로…삼양식품·누보 \u0027K푸드\u0027 모멘텀 기대",
-                           "link":  "https://www.hankyung.com/article/2026122972476",
-                           "source":  "한국경제",
-                           "time":  "12-29 08:19"
-                       },
-                       {
                            "title":  "[단독] 삼양식품 \u0027AI·로봇 공정\u0027으로 제조 혁신...원가 \u002735%\u0027 절감",
                            "link":  "https://www.newspim.com/news/view/20261229000234",
                            "source":  "newspim.com",
                            "time":  "12-29 15:05"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "삼양식품, 불닭 열풍에 커지는 해외사업…공급 역량 강화",
+                           "link":  "http://www.lkp.news/news/articleView.html?idxno=87746",
+                           "source":  "lkp.news",
+                           "time":  "12-30 15:36"
                        },
                        {
-                           "title":  "불닭 포장에 거꾸로 태극기?…삼양식품, \"한국산 표시 디자인일 뿐\"",
-                           "link":  "https://www.1conomynews.co.kr/news/articleView.html?idxno=52389",
-                           "source":  "1conomynews.co.kr",
-                           "time":  "12-29 10:24"
+                           "title":  "[투데이온] 삼양식품 영국법인, 런던 윔블던에 사무실 10년 임차…연 임...",
+                           "link":  "https://www.the-today.com/news/articleView.html?idxno=95927",
+                           "source":  "the-today.com",
+                           "time":  "12-30 10:20"
                        },
                        {
-                           "title":  "리스큐어·삼양식품, 포스트바이오틱스 혈당 개선 가능성 확인",
-                           "link":  "https://www.medicopharma.co.kr/news/articleView.html?idxno=71122",
-                           "source":  "medicopharma.co.kr",
-                           "time":  "12-29 08:22"
+                           "title":  "삼양식품, ‘불닭 신화’ 다음은 현지화…中 생산기지로 글로벌 확장 승...",
+                           "link":  "https://www.ceoscoredaily.com/page/view/2026122915302302054",
+                           "source":  "ceoscoredaily.com",
+                           "time":  "12-30 07:02"
                        },
                        {
-                           "title":  "중국서 11억 개, 글로벌 생산능력 40억 개… 삼양식품, 수출 넘어 현지 ...",
-                           "link":  "https://www.economytalk.kr/news/articleView.html?idxno=426138",
-                           "source":  "economytalk.kr",
-                           "time":  "12-29 04:42"
+                           "title":  "[오늘의 경제뉴스] 중국서 공장 짓는 삼양식품, 32년 만에 철수하는 롯...",
+                           "link":  "https://www.newsverse.kr/news/articleView.html?idxno=12420",
+                           "source":  "newsverse.kr",
+                           "time":  "12-30 02:22"
                        }
                    ]
 }

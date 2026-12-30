@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "HD현대중공업·한화오션 과징금 절반 깎았는데도… 대법, 공정위에 또 제...",
-                           "link":  "https://biz.chosun.com/topics/law_firm/2026/11/30/324DDZV4ONDPRMZE3G4FFVCTDU/?utm_source=naver\u0026utm_medium=original\u0026utm_campaign=biz",
-                           "source":  "조선비즈",
-                           "time":  "11-30 14:37"
-                       },
-                       {
-                           "title":  "HD현대중공업 11조 원·한화엔진 5조 원…엔진 일감 ‘풍년’",
-                           "link":  "http://www.datanews.co.kr/news/article.html?no=147890",
-                           "source":  "datanews.co.kr",
-                           "time":  "11-30 08:22"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "부산지방우정청·HD현대중공업, 조선산업 역사 우표로 소개",
@@ -449,6 +435,32 @@
                            "link":  "https://news.ifm.kr/news/articleView.html?idxno=488619",
                            "source":  "ifm.kr",
                            "time":  "12-29 11:56"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "HD현대중공업, 국내 조선업계 최초 ‘산업전환 특별협약’ 체결",
+                           "link":  "https://www.donga.com/news/Economy/article/all/20261230/135290889/1",
+                           "source":  "동아일보",
+                           "time":  "12-30 15:00"
+                       },
+                       {
+                           "title":  "HD현대중공업 노사, 국내 조선업 최초 AI·로봇에 공동 대응한다",
+                           "link":  "https://www.hankookilbo.com/news/article/A2026123010000000402?did=NA",
+                           "source":  "한국일보",
+                           "time":  "12-30 15:21"
+                       },
+                       {
+                           "title":  "HD현대중공업 27만9,500원…장중 저가 부근",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248710",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-30 15:32"
+                       },
+                       {
+                           "title":  "[산업 브리핑] HD현대중공업·삼표그룹·한컴·롯데이노베이트",
+                           "link":  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92507",
+                           "source":  "niceeconomy.co.kr",
+                           "time":  "12-30 15:02"
                        }
                    ]
 }

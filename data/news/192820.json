@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "한화證 \"코스맥스, 견조한 수주에 美 법인 성장세…목표가 37만원 유지\"",
-                           "link":  "https://www.newsis.com/view/NISX20261130_0003888015",
-                           "source":  "뉴시스",
-                           "time":  "11-30 08:25"
-                       },
-                       {
-                           "title":  "\"코스맥스, \u0027미국법인 고성장\u0027 내년 주가 상승 트리거로\"-한화",
-                           "link":  "https://www.mt.co.kr/stock/2026/11/30/2026113008334875871",
-                           "source":  "머니투데이",
-                           "time":  "11-30 09:02"
-                       },
-                       {
-                           "title":  "[카드뉴스] 끈적임 줄이고 보습 더하고…코스맥스, 차세대 선케어 소재...",
-                           "link":  "https://www.k-health.com/news/articleView.html?idxno=102528",
-                           "source":  "k-health.com",
-                           "time":  "11-30 15:56"
-                       },
-                       {
-                           "title":  "\"공장 풀가동 넘어 과부하…코스맥스, 3분기 영업이익 95% 폭증에 \u002710% 증...",
-                           "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=306156",
-                           "source":  "newsquest.co.kr",
-                           "time":  "11-30 15:56"
-                       },
-                       {
-                           "title":  "코스맥스, 압타머·리포좀 결합 전달체 \u0027압타좀\u0027 개발 박차",
-                           "link":  "http://www.bokuennews.com/news/article.html?no=287959",
-                           "source":  "bokuennews.com",
-                           "time":  "11-30 11:44"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "코스맥스, 압타머·리포좀 결합 \u0027압타좀\u0027 개발 착수",
@@ -451,6 +419,38 @@
                            "link":  "https://www.ekn.kr/web/view.php?key=20261229026049121",
                            "source":  "ekn.kr",
                            "time":  "12-29 12:00"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "코스맥스, 글로벌 ESG 평가 2년 연속 최고등급",
+                           "link":  "https://biz.heraldcorp.com/article/10983991?ref=naver",
+                           "source":  "헤럴드경제",
+                           "time":  "12-30 11:28"
+                       },
+                       {
+                           "title":  "美서도 통했다 \u0027K뷰티 성공 공식\u0027…코스맥스, 인디 브랜드 타고 증설",
+                           "link":  "https://www.news1.kr/industry/distribution/6402069",
+                           "source":  "뉴스1",
+                           "time":  "12-30 06:40"
+                       },
+                       {
+                           "title":  "코스맥스 32만9,000원…오후 0.45% 하락",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248719",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-30 15:36"
+                       },
+                       {
+                           "title":  "연 42억 개 체제·ESG 상위 1%·유럽 거점 확보...코스맥스, 2027년 \u0027글로...",
+                           "link":  "http://www.lkp.news/news/articleView.html?idxno=87787",
+                           "source":  "lkp.news",
+                           "time":  "12-30 15:22"
+                       },
+                       {
+                           "title":  "한국 끌고 미국 살아나고… 코스맥스, 연 매출 3조시대 눈앞",
+                           "link":  "https://www.globalepic.co.kr/view.php?ud=20261230130225864748439a4874_29",
+                           "source":  "globalepic.co.kr",
+                           "time":  "12-30 13:06"
                        }
                    ]
 }

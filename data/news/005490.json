@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "\"저PBR 지주사도 다시 보자\"… HD현대·POSCO홀딩스 밸류업 기대감 부각",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509557",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-30 13:48"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "POSCO홀딩스 25만7000원…3분기 주당 2000원 배당",
@@ -249,10 +241,24 @@
                    ],
     "2026-12-29":  [
                        {
-                           "title":  "POSCO홀딩스 28만2,000원…리튬 생산능력 연 9만3,000톤",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248405",
+                           "title":  "POSCO홀딩스 \"HMM 인수 참여 결정된 바 없어\"",
+                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=899459",
+                           "source":  "hansbiz.co.kr",
+                           "time":  "12-29 16:38"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "POSCO홀딩스 29만2,500원…장중 3.54% 상승",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248664",
                            "source":  "job-post.co.kr",
-                           "time":  "12-29 15:18"
+                           "time":  "12-30 14:56"
+                       },
+                       {
+                           "title":  "POSCO홀딩스 채용·연봉·복지 총정리… 장인화 회장과 트리플코어",
+                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089107",
+                           "source":  "newsclaim.co.kr",
+                           "time":  "12-30 07:46"
                        }
                    ]
 }

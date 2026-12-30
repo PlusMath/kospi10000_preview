@@ -84,5 +84,13 @@
                            "source":  "newsworker.co.kr",
                            "time":  "12-29 13:06"
                        }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "신한지주 8만6,200원…오후 1.71% 하락",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248712",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-30 15:34"
+                       }
                    ]
 }

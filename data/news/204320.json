@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "HL만도, 반도체 비용 부담에 목표가↓…\"로봇 성장 기대감은 유효\"",
-                           "link":  "https://www.fnnews.com/news/202611300852221076",
-                           "source":  "파이낸셜뉴스",
-                           "time":  "11-30 08:58"
-                       },
-                       {
-                           "title":  "로봇 모멘텀과 업종 재평가가 맞물려…현대모비스·HL만도·삼현 자동차...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509600",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-30 14:56"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "美·中 줄이고 인도 설비투자 4.7배 쏟았는데…HL만도, 매출은 급증했는...",
@@ -211,6 +197,14 @@
                            "link":  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726328",
                            "source":  "newsfreezone.co.kr",
                            "time":  "12-29 08:26"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "HL만도·DH오토웨어, 멕시코 대형 금융그룹과 회동…북미 공급망 지원 논...",
+                           "link":  "https://www.theguru.co.kr/news/article.html?no=111667",
+                           "source":  "theguru.co.kr",
+                           "time":  "12-30 16:02"
                        }
                    ]
 }

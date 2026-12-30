@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "SK에코플랜트·효성중공업, AI 데이터센터 차세대 전력 시스템 공동 개...",
-                           "link":  "https://www.seoultimes.news/news/article.html?no=2000102882",
-                           "source":  "seoultimes.news",
-                           "time":  "11-30 15:33"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "효성중공업, 성과급 1000만원 제안에도 파업 연장…본사 4·5급은 기본급...",
@@ -309,6 +301,32 @@
                            "link":  "https://zdnet.co.kr/view/?no=20261228111154",
                            "source":  "zdnet.co.kr",
                            "time":  "12-29 09:01"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "효성중공업 221만2,000원…오후 3.95% 하락",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248676",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-30 15:00"
+                       },
+                       {
+                           "title":  "데이터센터 짓는데 빚까지 동원…HD현대일렉트릭·효성중공업 눈여겨 봐...",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519176",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-30 11:06"
+                       },
+                       {
+                           "title":  "\u0027배터리 컨테이너만 49대\u0027…효성중공업, 호주 전력망 프로젝트용 BESS 첫...",
+                           "link":  "https://www.theguru.co.kr/news/article.html?no=111691",
+                           "source":  "theguru.co.kr",
+                           "time":  "12-30 10:12"
+                       },
+                       {
+                           "title":  "AI 데이터센터 전력 막히나…변압기 전쟁에 효성중공업·LS ELECTRIC 수혜 ...",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519076",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-30 09:00"
                        }
                    ]
 }

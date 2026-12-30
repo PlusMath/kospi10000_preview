@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "BGF리테일·경찰청, \u0027아동 안전 그림 공모전\u0027…어린이 66명 수상",
-                           "link":  "https://www.yna.co.kr/view/AKR20261130019800030?input=1195m",
-                           "source":  "연합뉴스",
-                           "time":  "11-30 09:33"
-                       },
-                       {
-                           "title":  "BGF리테일, 어린이 2200명 그림에 담은 안전…지역사회 보호 활동 확대",
-                           "link":  "https://www.e-science.co.kr/news/articleView.html?idxno=141014",
-                           "source":  "e-science.co.kr",
-                           "time":  "11-30 11:20"
-                       },
-                       {
-                           "title":  "[ESG 한발 더] 파리바게뜨·롯데면세점·BGF리테일·남양유업, 상생경영...",
-                           "link":  "https://www.news2day.co.kr/article/20261130500057",
-                           "source":  "news2day.co.kr",
-                           "time":  "11-30 09:26"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "[유통 레이더] BGF리테일·GS샵·롯데물산, 고객 접점 확대… 와인 할인...",
@@ -199,16 +179,18 @@
                    ],
     "2026-12-29":  [
                        {
-                           "title":  "BGF리테일, 이달에만 두 번째 개인정보 유출…CU 점주·근무자 등 4만846...",
-                           "link":  "https://www.ppss.kr/news/articleView.html?idxno=328967",
-                           "source":  "ppss.kr",
-                           "time":  "12-29 13:33"
-                       },
+                           "title":  "[유통 레이더] BGF리테일·풀무원·이마트24, 경쟁력 강화… 치트키 확대...",
+                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204851",
+                           "source":  "thevaluenews.co.kr",
+                           "time":  "12-29 16:50"
+                       }
+                   ],
+    "2026-12-30":  [
                        {
-                           "title":  "[핫이슈] CU 한 달 새 두 차례 해킹…BGF리테일 보안체계 도마",
-                           "link":  "http://www.newswatch.kr/news/articleView.html?idxno=82483",
-                           "source":  "newswatch.kr",
-                           "time":  "12-29 11:16"
+                           "title":  "BGF리테일, \u0027고객센터·CU스쿨\u0027 보안 취약성 알고도…개인정보 줄줄 샜다",
+                           "link":  "http://www.popcornnews.net/news/articleView.html?idxno=145868",
+                           "source":  "popcornnews.net",
+                           "time":  "12-30 08:30"
                        }
                    ]
 }

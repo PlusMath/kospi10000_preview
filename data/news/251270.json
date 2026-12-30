@@ -1,30 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "엔씨·넥슨·넷마블, AGF서 뭉친다…서브컬처 시장 공략 \u0027박차\u0027",
-                           "link":  "https://theviewers.co.kr/View.aspx?No=4335142",
-                           "source":  "theviewers.co.kr",
-                           "time":  "11-30 10:26"
-                       },
-                       {
-                           "title":  "넷마블 \u0027리니지2 레볼루션\u0027, 10주년 맞아 신서버 \u0027아덴\u0027 연다",
-                           "link":  "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525766",
-                           "source":  "ilyoseoul.co.kr",
-                           "time":  "11-30 08:04"
-                       },
-                       {
-                           "title":  "넷마블 \u0027페이트/그랜드 오더\u0027, 올해도 AGF 찾는다",
-                           "link":  "https://news.bizwatch.co.kr/article/mobile/2026/11/30/0013",
-                           "source":  "bizwatch.co.kr",
-                           "time":  "11-30 13:26"
-                       },
-                       {
-                           "title":  "넷마블, 글로벌 8500만 다운로드·장수 게임 매출 비중 12%…콘텐츠 생애...",
-                           "link":  "https://www.upkoreanews.kr/news/articleView.html?idxno=101421",
-                           "source":  "upkoreanews.kr",
-                           "time":  "11-30 10:02"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "넷마블, ‘페이트/그랜드 오더’ 메인스토리 제2부 4장 업데이트",
@@ -659,6 +633,20 @@
                            "link":  "https://www.ilovepc.co.kr/news/articleView.html?idxno=61801",
                            "source":  "ilovepc.co.kr",
                            "time":  "12-29 14:10"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "넷마블 \u0027쿵야 레스토랑즈\u0027, 로블록스 게임 공모전 성료…135개 팀 참가",
+                           "link":  "https://www.ppss.kr/news/articleView.html?idxno=329327",
+                           "source":  "ppss.kr",
+                           "time":  "12-30 15:55"
+                       },
+                       {
+                           "title":  "넷마블 \u0027페이트/그랜드 오더\u0027, 신규 이벤트 \u0027낙루의 날개\u0027 실시",
+                           "link":  "https://www.ppss.kr/news/articleView.html?idxno=329286",
+                           "source":  "ppss.kr",
+                           "time":  "12-30 15:00"
                        }
                    ]
 }

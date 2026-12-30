@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "DL이앤씨, 송도 아파트 부실시공 의혹…서울시 영업정지 사전 통지",
-                           "link":  "https://www.mdtoday.co.kr/news/articleView.html?idxno=628451",
-                           "source":  "mdtoday.co.kr",
-                           "time":  "11-30 16:00"
-                       },
-                       {
-                           "title":  "직원 5명 중 1명 퇴사, 신입 공채도 중단…DL이앤씨 무슨일",
-                           "link":  "https://realty.chosun.com/site/data/html_dir/2026/11/30/2026113002160.html",
-                           "source":  "realty.chosun.com",
-                           "time":  "11-30 15:32"
-                       },
-                       {
-                           "title":  "DL이앤씨, 연말 총체적 난국…근로자 사망에 회장 갑질 논란·부실시공...",
-                           "link":  "http://www.dailypop.kr/news/articleView.html?idxno=105190",
-                           "source":  "dailypop.kr",
-                           "time":  "11-30 15:16"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "이해욱 회장의 심야 호출, DL이앤씨 입장은? [뉴스Q]",
@@ -577,6 +557,32 @@
                            "link":  "https://www.smarttoday.co.kr/ko-kr/articles/114952",
                            "source":  "smarttoday.co.kr",
                            "time":  "12-29 15:32"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "DL이앤씨, 샤힌프로젝트 체불임금 50억 전액 지급",
+                           "link":  "https://www.newsis.com/view/NISX20261230_0003929798",
+                           "source":  "뉴시스",
+                           "time":  "12-30 15:56"
+                       },
+                       {
+                           "title":  "DL이앤씨 울릉공항, 공사비 올리고 기한은 14개월 차… 언제 개항?",
+                           "link":  "http://www.issuenbiz.com/news/articleView.html?idxno=83191",
+                           "source":  "issuenbiz.com",
+                           "time":  "12-30 15:44"
+                       },
+                       {
+                           "title":  "DL이앤씨, 파주 통일동산 부지 확보…1조 채권 회수전",
+                           "link":  "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011814",
+                           "source":  "asiatoday.co.kr",
+                           "time":  "12-30 14:36"
+                       },
+                       {
+                           "title":  "DL이앤씨, 2426억 파주 부지 인수 추진… \u00272210억 신탁 수익한도\u0027 주목",
+                           "link":  "https://www.s-journal.co.kr/news/articleView.html?idxno=46929",
+                           "source":  "s-journal.co.kr",
+                           "time":  "12-30 14:18"
                        }
                    ]
 }

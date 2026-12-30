@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "[D리그] \u0027전현우-양준우 39점 합작\u0027 한국가스공사, KCC 꺾으며 시즌 첫 ...",
-                           "link":  "https://basketkorea.com/news/newsview.php?ncode=1065595986461232",
-                           "source":  "basketkorea.com",
-                           "time":  "11-30 15:54"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "한국가스공사, 근로자 참여형 자율안전관리 역량 강화...위험성 평가 경...",
@@ -339,6 +331,32 @@
                            "link":  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100536",
                            "source":  "shinailbo.co.kr",
                            "time":  "12-29 15:46"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "홍의락 한국가스공사 사장, ‘AI 네이티브’ 전환·현장 소통 보폭",
+                           "link":  "https://www.kukinews.com/article/view/kuk202612300180?mtm_campaign=naver",
+                           "source":  "kukinews.com",
+                           "time":  "12-30 15:50"
+                       },
+                       {
+                           "title":  "[프로농구] \"대구 농구 열기 뜨겁네\" 한국가스공사 새해 경기 모두 매진...",
+                           "link":  "https://www.hidomin.com/news/articleView.html?idxno=736094",
+                           "source":  "hidomin.com",
+                           "time":  "12-30 15:28"
+                       },
+                       {
+                           "title":  "한국가스공사, 선제적 수급관리 및 재난관리 고도화...가스 인프라 안정...",
+                           "link":  "https://www.hidomin.com/news/articleView.html?idxno=736028",
+                           "source":  "hidomin.com",
+                           "time":  "12-30 14:14"
+                       },
+                       {
+                           "title":  "이번 겨울 가장 뜨거운 한국가스공사···2026 마지막 승부, 울산에서 ...",
+                           "link":  "https://dgmbc.com/NewsArticle/881729",
+                           "source":  "dgmbc.com",
+                           "time":  "12-30 11:42"
                        }
                    ]
 }

@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "﻿효성, 창립 60주년 맞아 ‘역대 최대 규모’ 임원 승진 인사 단행",
-                           "link":  "https://biz.chosun.com/industry/company/2026/11/30/3EUK47IT75HPPJJZ5K2VFOZJXY/?utm_source=naver\u0026utm_medium=original\u0026utm_campaign=biz",
-                           "source":  "조선비즈",
-                           "time":  "11-30 16:03"
-                       },
-                       {
-                           "title":  "효성그룹, 역대 최대 승진 인사…㈜효성 대표에 김광오 내정",
-                           "link":  "http://www.4th.kr/news/articleView.html?idxno=2123023",
-                           "source":  "4th.kr",
-                           "time":  "11-30 16:00"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "효성 60년, 조현준의 인사 키워드... \u0027성과엔 보상, 미래엔 기회\u0027",
@@ -335,6 +321,20 @@
                            "link":  "https://www.newsis.com/view/NISX20261229_0003927912",
                            "source":  "뉴시스",
                            "time":  "12-29 15:40"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "HS효성그룹, 연말 이웃사랑 성금 2억원 기탁",
+                           "link":  "http://www.breaknews.com/1265518",
+                           "source":  "breaknews.com",
+                           "time":  "12-30 15:56"
+                       },
+                       {
+                           "title":  "HS효성, 740억 베팅해 첨단소재 키운다…미래 수익원 확충",
+                           "link":  "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011979",
+                           "source":  "asiatoday.co.kr",
+                           "time":  "12-30 15:24"
                        }
                    ]
 }

@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "현대제철, 고부가 제품 연구개발 박차…수요 다변화 집중",
-                           "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1430420",
-                           "source":  "daily.hankooki.com",
-                           "time":  "11-30 15:08"
-                       },
-                       {
-                           "title":  "현대제철·포스코 美 제철소 건설 탄력..항만시설 자금조달 재개",
-                           "link":  "https://kpenews.com/View.aspx?No=4335107",
-                           "source":  "kpenews.com",
-                           "time":  "11-30 10:10"
-                       },
-                       {
-                           "title":  "현대제철, 3분기 현대건설과 775억원 거래",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=413556",
-                           "source":  "vegannews.co.kr",
-                           "time":  "11-30 02:28"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "현대제철 당진제철소, \u0027나눔 사진전\u0027 모금액 등 이웃돕기 성금 1807만원...",
@@ -531,6 +511,14 @@
                            "link":  "http://www.inews24.com/view/9992603",
                            "source":  "inews24.com",
                            "time":  "12-29 07:01"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "현대제철, 1월 철스크랩 사급단가 동결",
+                           "link":  "http://www.ferrotimes.com/news/articleView.html?idxno=52348",
+                           "source":  "ferrotimes.com",
+                           "time":  "12-30 10:26"
                        }
                    ]
 }

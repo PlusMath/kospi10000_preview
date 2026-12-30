@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "SK가스·E1, 12월 국내 LPG 공급가 동결…\"겨울철 부담 완화\"",
-                           "link":  "https://www.m-i.kr/news/articleView.html?idxno=2025121",
-                           "source":  "m-i.kr",
-                           "time":  "11-30 15:16"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "SK가스, 한국ESG기준원 \u0027ESG 최우수기업\u0027 선정",
@@ -81,6 +73,26 @@
                            "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=308871",
                            "source":  "financialpost.co.kr",
                            "time":  "12-29 06:40"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "SK가스·E1, 새해 첫 달 LPG 가격 \u0027숨고르기\u0027…두 달째 동결",
+                           "link":  "https://www.newsis.com/view/NISX20261230_0003929608",
+                           "source":  "뉴시스",
+                           "time":  "12-30 14:54"
+                       },
+                       {
+                           "title":  "SK이노 E\u0026S 신사업 겸직하는 SK가스 ‘LNG 전략통’",
+                           "link":  "https://biz.heraldcorp.com/article/10983942?ref=naver",
+                           "source":  "헤럴드경제",
+                           "time":  "12-30 11:14"
+                       },
+                       {
+                           "title":  "SK가스, 2027년 1월 LPG가격 \u0027동결\u0027…2개월 연속",
+                           "link":  "https://www.energy-news.co.kr/news/articleView.html?idxno=231029",
+                           "source":  "energy-news.co.kr",
+                           "time":  "12-30 14:28"
                        }
                    ]
 }

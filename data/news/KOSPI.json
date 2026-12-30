@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "코스피 6%대 급등…5,200선 안착",
-                           "link":  "https://www.news1.kr/photos/8240119",
-                           "source":  "뉴스1",
-                           "time":  "11-30 16:03"
-                       },
-                       {
-                           "title":  "상승장 돌아온 증시…코스피 5,221.17",
-                           "link":  "https://www.news1.kr/photos/8240125",
-                           "source":  "뉴스1",
-                           "time":  "11-30 16:03"
-                       },
-                       {
-                           "title":  "코스피 305포인트 상승…증시 반등 성공",
-                           "link":  "https://www.news1.kr/photos/8240113",
-                           "source":  "뉴스1",
-                           "time":  "11-30 16:03"
-                       },
-                       {
-                           "title":  "코스피 급등에 증시 전광판도 활기",
-                           "link":  "https://www.news1.kr/photos/8240127",
-                           "source":  "뉴스1",
-                           "time":  "11-30 16:02"
-                       },
-                       {
-                           "title":  "\u00275천피\u0027 탈환한 코스피",
-                           "link":  "https://www.yna.co.kr/view/PYH20261130178700013?input=1196m",
-                           "source":  "연합뉴스",
-                           "time":  "11-30 15:59"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "외국인 \u0027사자\u0027 지속…코스피, 1.2% 올라 4거래일째 상승(종합)",
@@ -845,6 +813,38 @@
                            "link":  "https://www.newspim.com/news/view/20261229000927",
                            "source":  "newspim.com",
                            "time":  "12-29 15:59"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "5177.8로 거래 마감한 코스피",
+                           "link":  "https://www.news1.kr/photos/8288395",
+                           "source":  "뉴스1",
+                           "time":  "12-30 16:01"
+                       },
+                       {
+                           "title":  "\u0027구천피\u0027 역사 쓴 코스피, 올해 마지막 5100선 마감",
+                           "link":  "https://view.asiae.co.kr/article/2026123016014043395",
+                           "source":  "아시아경제",
+                           "time":  "12-30 16:01"
+                       },
+                       {
+                           "title":  "“1만피는 헛된 꿈이었나” 코스피 5100선 마감…올해 상승분 80% 반납",
+                           "link":  "https://www.mk.co.kr/article/12246090",
+                           "source":  "매일경제",
+                           "time":  "12-30 16:03"
+                       },
+                       {
+                           "title":  "9000도 찍었는데...코스피, 23% 오른 5177 마감",
+                           "link":  "https://www.smarttoday.co.kr/ko-kr/articles/114989",
+                           "source":  "smarttoday.co.kr",
+                           "time":  "12-30 16:02"
+                       },
+                       {
+                           "title":  "올해 \u00279천\u0027 찍었던 코스피, 마무리는 \u00275천\u0027",
+                           "link":  "https://www.nocutnews.co.kr/news/6629192?utm_source=naver\u0026utm_medium=article\u0026utm_campaign=20261230160029",
+                           "source":  "nocutnews.co.kr",
+                           "time":  "12-30 16:01"
                        }
                    ]
 }

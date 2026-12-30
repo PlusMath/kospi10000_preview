@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "[더벨][삼성에피스홀딩스 신약 전략] 중국 첫 혁신 파트너 \u0027이노타\u0027, TPD...",
-                           "link":  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611270953030720109560",
-                           "source":  "thebell.co.kr",
-                           "time":  "11-30 07:02"
-                       }
-                   ],
     "2026-12-08":  [
                        {
                            "title":  "[종목 브리핑] 삼성에피스홀딩스 지분 74.30%…특별계정 1330주 순증",
@@ -49,6 +41,14 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248074",
                            "source":  "job-post.co.kr",
                            "time":  "12-28 13:58"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "삼성에피스홀딩스 49만4,500원…50만원 근접",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248636",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-30 13:56"
                        }
                    ]
 }

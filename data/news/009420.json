@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "한올바이오파마, \u0027선택과 집중\u0027…후속 항체로 R\u0026D 승부수",
-                           "link":  "https://www.medipana.com/news/articleView.html?idxno=422885",
-                           "source":  "medipana.com",
-                           "time":  "11-30 12:00"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "제약ㆍ바이오주 선전, 한올바이오파마 11월 주가 상승률 4위",
@@ -109,6 +101,14 @@
                            "link":  "https://www.yakup.com/news/index.html?mode=view\u0026cat=12\u0026nid=337102",
                            "source":  "yakup.com",
                            "time":  "12-28 06:02"
+                       }
+                   ],
+    "2026-12-29":  [
+                       {
+                           "title":  "[약업분석] 한올바이오파마, 누적 영업이익 7배로…순손익 적자전환",
+                           "link":  "https://www.yakup.com/news/index.html?mode=view\u0026cat=12\u0026nid=337213",
+                           "source":  "yakup.com",
+                           "time":  "12-29 18:56"
                        }
                    ]
 }

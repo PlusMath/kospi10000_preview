@@ -1,30 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "한미반도체, HBM 하이브리드 본더 전용공장 투자 446억원으로 확대",
-                           "link":  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447242",
-                           "source":  "einfomax.co.kr",
-                           "time":  "11-30 13:38"
-                       },
-                       {
-                           "title":  "[단독] 한미반도체, 옵틱스 TC 본더 내년 출시…광패키징 시장 정조준",
-                           "link":  "https://www.bloter.net/news/articleView.html?idxno=679969",
-                           "source":  "bloter.net",
-                           "time":  "11-30 10:44"
-                       },
-                       {
-                           "title":  "한미반도체·에코프로, 공매도 잔고 비중 1위",
-                           "link":  "http://www.kjdaily.com/article.php?aid=1795997293693874276",
-                           "source":  "kjdaily.com",
-                           "time":  "11-30 09:10"
-                       },
-                       {
-                           "title":  "AI 에이전트 시대 본격화…한미반도체·이수페타시스에 쏠리는 시선",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509361",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-30 06:42"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "\u0027결로·설비 정지 원천 차단\u0027…한미반도체, 초정밀 절단 장비 中 특허 뚫...",
@@ -427,10 +401,36 @@
                    ],
     "2026-12-29":  [
                        {
+                           "title":  "[단독] 한미반도체, \u0027차세대 하이브리드 본더\u0027 개발 완료",
+                           "link":  "https://www.fetv.co.kr/news/articleView.html?idxno=316100",
+                           "source":  "fetv.co.kr",
+                           "time":  "12-29 16:18"
+                       },
+                       {
+                           "title":  "중국 AI 반도체 규제 강화…한미반도체·이수페타시스 향방 주목",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518874",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-29 16:16"
+                       },
+                       {
                            "title":  "반도체 장비주 반발 매수…한미반도체·원익IPS도 움직일까",
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518613",
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-29 08:50"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "HBM 호황은 계속된다…한미반도체·리노공업에 쏠리는 시선",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519277",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-30 15:34"
+                       },
+                       {
+                           "title":  "[반도체 정산③] 마이크론 HBM 완판·한미반도체 반등…TC본더로 묶인 \u0027...",
+                           "link":  "https://www.econovill.com/news/articleView.html?idxno=762787",
+                           "source":  "econovill.com",
+                           "time":  "12-30 13:06"
                        }
                    ]
 }

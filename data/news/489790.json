@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "[지분View]황성재 한화비전 센터장, 보통주 700주 취득",
-                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=888476",
-                           "source":  "hansbiz.co.kr",
-                           "time":  "11-30 10:14"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "AI가 CCTV 시장 바꾼다…한화비전·포커스에이아이 \u0027휘파람\u0027",
@@ -161,6 +153,14 @@
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518057",
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-28 00:00"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "한화비전, 부산 소화영아재활원에 AI 카메라 등 보안 인프라 구축",
+                           "link":  "https://www.aptn.co.kr/news/articleView.html?idxno=113623",
+                           "source":  "aptn.co.kr",
+                           "time":  "12-30 11:12"
                        }
                    ]
 }

@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "삼성물산, 1조2000억 반포미도1차 재건축 단독 입찰",
-                           "link":  "http://www.newslock.co.kr/news/articleView.html?idxno=141331",
-                           "source":  "newslock.co.kr",
-                           "time":  "11-30 14:52"
-                       },
-                       {
-                           "title":  "실적 날개 단 삼성물산, 6년 만에 CEO 교체…하이테크 성장판 키운다",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509597",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-30 15:48"
-                       },
-                       {
-                           "title":  "삼성물산 빈폴, 북촌에 브랜드 헤리티지 담은 한옥 팝업 개장",
-                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=304001",
-                           "source":  "financialpost.co.kr",
-                           "time":  "11-30 14:12"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "\u0027샐러리맨 신화\u0027 삼성물산 최영재 사장…반도체 팹 시대 이끈다",
@@ -367,6 +347,20 @@
                            "link":  "https://www.arunews.com/news/articleView.html?idxno=71368",
                            "source":  "arunews.com",
                            "time":  "12-29 13:02"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "삼성물산, 공사비 2조원대 광주 신가동 재개발 수주",
+                           "link":  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005995161",
+                           "source":  "mbnmoney.mbn.co.kr",
+                           "time":  "12-30 15:46"
+                       },
+                       {
+                           "title":  "[건설 레이더] IPARK몰·삼성물산·IPARK현대산업개발, 고객 공략… 맥스...",
+                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204908",
+                           "source":  "thevaluenews.co.kr",
+                           "time":  "12-30 15:40"
                        }
                    ]
 }

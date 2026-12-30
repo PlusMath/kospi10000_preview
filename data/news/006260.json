@@ -154,5 +154,25 @@
                            "source":  "koreatimes.co.kr",
                            "time":  "12-29 15:44"
                        }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "[산업계 11월 동향] LS, 전력 인프라·자원 순환·생산동 증축 통해 글로...",
+                           "link":  "https://www.wsobi.com/news/articleView.html?idxno=401008",
+                           "source":  "wsobi.com",
+                           "time":  "12-30 14:46"
+                       },
+                       {
+                           "title":  "[LS그룹 자금줄 추적②] LS마린솔루션 유상증자로 4천억 넘게 모았지만...",
+                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=455606",
+                           "source":  "businesspost.co.kr",
+                           "time":  "12-30 14:26"
+                       },
+                       {
+                           "title":  "[2026 CEO 성적표③] 전력·AI 인프라에 웃은 두산·LS·GS…포스코·효성...",
+                           "link":  "https://www.wolyo.co.kr/news/articleView.html?idxno=322958",
+                           "source":  "wolyo.co.kr",
+                           "time":  "12-30 13:48"
+                       }
                    ]
 }

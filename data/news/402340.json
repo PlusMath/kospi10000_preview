@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "코스피 6.21% 폭등 마감...SK스퀘어 12%·삼성전기 11% 주가 강세",
-                           "link":  "https://www.gukjenews.com/news/articleView.html?idxno=3767559",
-                           "source":  "gukjenews.com",
-                           "time":  "11-30 15:42"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "SK스퀘어 주가 4%대 상승…미국·국내 증시 동반 강세",
@@ -231,6 +223,26 @@
                            "link":  "http://www.breaknews.com/1264936",
                            "source":  "breaknews.com",
                            "time":  "12-29 13:26"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "SK스퀘어 \"11번가 재매각 확정된 바 없어\"",
+                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=899939",
+                           "source":  "hansbiz.co.kr",
+                           "time":  "12-30 15:44"
+                       },
+                       {
+                           "title":  "SK스퀘어 67만4,000원…티맵모빌리티 추가 지분 취득 예정일",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248622",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-30 13:42"
+                       },
+                       {
+                           "title":  "SK스퀘어, 티맵 지분 4028억원에 추가 취득···골드만삭스에 경영권 넘...",
+                           "link":  "https://www.polinews.co.kr/news/articleView.html?idxno=751922",
+                           "source":  "polinews.co.kr",
+                           "time":  "12-30 13:15"
                        }
                    ]
 }

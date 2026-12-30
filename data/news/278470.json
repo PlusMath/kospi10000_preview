@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "뷰티 디바이스 다음은 의료기기…에이피알, HIFU ‘맥스트리’ 출시",
-                           "link":  "https://www.mk.co.kr/article/12221742",
-                           "source":  "매일경제",
-                           "time":  "11-30 15:48"
-                       },
-                       {
-                           "title":  "\u0027홈뷰티\u0027 2조 잭팟 터뜨린 에이피알, 이번엔 미용 의료기기…피부과 노...",
-                           "link":  "https://www.hankyung.com/article/202611307829g",
-                           "source":  "한국경제",
-                           "time":  "11-30 11:14"
-                       },
-                       {
-                           "title":  "에이피알, 닥터멜락신 3900억원에 인수..외형 성장만큼 수익성 관건",
-                           "link":  "https://kpenews.com/View.aspx?No=4335176",
-                           "source":  "kpenews.com",
-                           "time":  "11-30 15:18"
-                       },
-                       {
-                           "title":  "에이피알, 홈뷰티 넘어 전문가 시장 진출...\"종합 뷰티기업 도약\"",
-                           "link":  "https://www.fnnews.com/news/202611301405080047",
-                           "source":  "파이낸셜뉴스",
-                           "time":  "11-30 14:11"
-                       },
-                       {
-                           "title":  "매입 규모도 확대에도 지급 원칙은 그대로··· 에이피알, 협력사 상생...",
-                           "link":  "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308199",
-                           "source":  "greenpostkorea.co.kr",
-                           "time":  "11-30 15:34"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "메디큐브 쏠림 깨는 에이피알…브랜드·의료기기 사업 다각화",
@@ -429,6 +397,38 @@
                            "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1437086",
                            "source":  "daily.hankooki.com",
                            "time":  "12-29 06:00"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "한투證 “에이피알, 美·유럽 매출 고성장…내년 인수 효과도 기대”",
+                           "link":  "https://biz.chosun.com/stock/stock_general/2026/12/30/FGDOKAWQVZAY7K7KVHJA3VLQ5E/?utm_source=naver\u0026utm_medium=original\u0026utm_campaign=biz",
+                           "source":  "조선비즈",
+                           "time":  "12-30 08:33"
+                       },
+                       {
+                           "title":  "한투證 \"에이피알, 가격 매력 부각…목표가 45만 원 유지\"",
+                           "link":  "https://www.news1.kr/finance/market-exr/6402494",
+                           "source":  "뉴스1",
+                           "time":  "12-30 09:04"
+                       },
+                       {
+                           "title":  "에이피알, 4개 브랜드 개인정보 유출 가능성···긴급 조사",
+                           "link":  "http://www.finomy.com/news/articleView.html?idxno=271384",
+                           "source":  "finomy.com",
+                           "time":  "12-30 11:38"
+                       },
+                       {
+                           "title":  "에이피알 30만5,000원…장중 30만8,000원 기록",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248666",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-30 14:58"
+                       },
+                       {
+                           "title":  "무차입 기조 깬 에이피알…의료기기·더마에 성장 승부수",
+                           "link":  "http://www.ftoday.co.kr/news/articleView.html?idxno=373022",
+                           "source":  "ftoday.co.kr",
+                           "time":  "12-30 10:10"
                        }
                    ]
 }

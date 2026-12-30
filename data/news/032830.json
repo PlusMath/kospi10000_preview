@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "삼성생명-신한은행 양강? 시즌은 길다…BNK-KB스타즈 ‘같이’ 올라온다...",
-                           "link":  "https://www.sportsseoul.com/news/read/1653248?ref=naver",
-                           "source":  "sportsseoul.com",
-                           "time":  "11-30 15:41"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "삼성생명·화재 인사통 맞교환…CEO 등용문 이어질까",
@@ -247,6 +239,32 @@
                            "link":  "http://www.iminju.net/news/articleView.html?idxno=174792",
                            "source":  "iminju.net",
                            "time":  "12-29 14:14"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "여자농구 삼성생명, 내년 1월 3일 김단비 은퇴식 진행",
+                           "link":  "https://www.news1.kr/sports/basketball/6403157",
+                           "source":  "뉴스1",
+                           "time":  "12-30 14:28"
+                       },
+                       {
+                           "title":  "삼성생명, \u0027제43회 전국 초등학교 왕중왕전 탁구대회\u0027 개최",
+                           "link":  "https://www.m-i.kr/news/articleView.html?idxno=2036904",
+                           "source":  "m-i.kr",
+                           "time":  "12-30 14:52"
+                       },
+                       {
+                           "title":  "[보험브리핑]한화손보·삼성생명·한화생명·현대해상",
+                           "link":  "https://www.metroseoul.co.kr/article/20261230500699",
+                           "source":  "metroseoul.co.kr",
+                           "time":  "12-30 15:46"
+                       },
+                       {
+                           "title":  "삼성생명 26만9,000원…오후 2% 하락",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248684",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-30 15:02"
                        }
                    ]
 }

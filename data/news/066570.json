@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "LG전자, 설치·공간 효율 높인 \u0027멀티 V 콜드체인 시스템\u0027 출시",
-                           "link":  "https://weekly.hankooki.com/news/articleView.html?idxno=7196403",
-                           "source":  "weekly.hankooki.com",
-                           "time":  "11-30 15:50"
-                       },
-                       {
-                           "title":  "실외기 4대를 하나로... LG전자, 대형 저온창고 솔루션 출시",
-                           "link":  "https://www.insight.co.kr/news/584160",
-                           "source":  "insight.co.kr",
-                           "time":  "11-30 15:28"
-                       },
-                       {
-                           "title":  "신선식품 보관에 최적화…LG전자, 콜드체인 기술 경쟁력 강화",
-                           "link":  "https://www.energy-news.co.kr/news/articleView.html?idxno=230196",
-                           "source":  "energy-news.co.kr",
-                           "time":  "11-30 15:50"
-                       },
-                       {
-                           "title":  "LG전자, 저온 유통시설 겨냥한 냉장·냉동 통합 설비 공개",
-                           "link":  "https://www.datasom.co.kr/news/articleView.html?idxno=211053",
-                           "source":  "datasom.co.kr",
-                           "time":  "11-30 15:42"
-                       },
-                       {
-                           "title":  "[Wellness Appliances] 바디프랜드ㆍLG전자",
-                           "link":  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301514075600258",
-                           "source":  "dnews.co.kr",
-                           "time":  "11-30 15:42"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "LG전자, 두 발로 선 휴머노이드 \u0027클로이드\u0027 공개",
@@ -695,6 +663,38 @@
                            "link":  "https://www.greened.kr/news/articleView.html?idxno=358915",
                            "source":  "greened.kr",
                            "time":  "12-29 15:50"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "LG전자, 금성전파사서 대학생 AI 아트전…국민대와 협업 전시",
+                           "link":  "https://www.econovill.com/news/articleView.html?idxno=762846",
+                           "source":  "econovill.com",
+                           "time":  "12-30 15:46"
+                       },
+                       {
+                           "title":  "LG전자, 국민대 AI디자인학과와 아트 전시 ‘우리를 위한 시간’ 개최",
+                           "link":  "https://www.donga.com/news/Economy/article/all/20261230/135291717/1",
+                           "source":  "동아일보",
+                           "time":  "12-30 15:52"
+                       },
+                       {
+                           "title":  "LG전자 베스트샵 남수원점, 새해 맞이 입주·혼수·가전구독 특별 행사...",
+                           "link":  "https://www.datanet.co.kr/news/articleView.html?idxno=301807",
+                           "source":  "datanet.co.kr",
+                           "time":  "12-30 15:18"
+                       },
+                       {
+                           "title":  "LG전자 베스트샵 현대 신촌점, 새해 ‘팝업스토어 GRAND OPEN’ 행사 진행",
+                           "link":  "https://www.etoday.co.kr/news/view/2666988",
+                           "source":  "etoday.co.kr",
+                           "time":  "12-30 15:16"
+                       },
+                       {
+                           "title":  "LG전자, 그램에 \u0027AI 에이전트\u0027 심는다…AI PC 경쟁력 강화",
+                           "link":  "https://www.ebn.co.kr/news/articleView.html?idxno=1735426",
+                           "source":  "ebn.co.kr",
+                           "time":  "12-30 15:00"
                        }
                    ]
 }

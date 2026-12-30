@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "한국전력 2만6600원…3분기 연결 영업이익 1조6441억원",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=241871",
-                           "source":  "job-post.co.kr",
-                           "time":  "11-30 14:34"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "고용노동부 강원지청, 강원권역 노동관서·한국전력 HVDC 건설본부 기관...",
@@ -171,6 +163,20 @@
                            "link":  "https://www.kgnews.co.kr/news/article.html?no=925480",
                            "source":  "kgnews.co.kr",
                            "time":  "12-29 15:24"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "한국전력, 글로벌 표준 준법경영시스템 \u0027ISO 37301\u0027인증 획득",
+                           "link":  "https://www.mt.co.kr/policy/2026/12/30/2026123014590089997",
+                           "source":  "머니투데이",
+                           "time":  "12-30 15:11"
+                       },
+                       {
+                           "title":  "LH·한국전력, 수도권 신규택지 설계공모·에너지절약 우수학교 경진대...",
+                           "link":  "https://www.lcnews.co.kr/news/articleView.html?idxno=213807",
+                           "source":  "lcnews.co.kr",
+                           "time":  "12-30 15:30"
                        }
                    ]
 }

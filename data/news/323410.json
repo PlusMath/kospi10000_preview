@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "ㅋㄹㄴㅎㄷ…11월 30일 \u0027카카오뱅크 AI 이모지 퀴즈\u0027 정답은? (오후 12시...",
-                           "link":  "https://www.wikitree.co.kr/articles/1179069",
-                           "source":  "wikitree.co.kr",
-                           "time":  "11-30 15:10"
-                       },
-                       {
-                           "title":  "[애플페이 지각변동] 롯데카드 외면한 카카오뱅크, 셈법은?",
-                           "link":  "https://news.dealsitetv.com/articles/179099",
-                           "source":  "dealsitetv.com",
-                           "time":  "11-30 14:44"
-                       },
-                       {
-                           "title":  "[금융 소식] 카카오뱅크 중저신용 대출 17조, KB국민·우리은행 기부, I...",
-                           "link":  "http://www.dailypop.kr/news/articleView.html?idxno=105158",
-                           "source":  "dailypop.kr",
-                           "time":  "11-30 12:20"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "[2026 은행장 대격변 ⑥] 카카오뱅크 임추위에 대주주 자리 없앴는데 윤...",
@@ -521,6 +501,26 @@
                            "link":  "https://magazine.hankyung.com/business/article/202612225624b",
                            "source":  "magazine.hankyung.com",
                            "time":  "12-29 06:01"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "카카오뱅크 대화형 AI 이용자 700만명 돌파…출시 1년7개월 만",
+                           "link":  "https://www.newsian.co.kr/news/articleView.html?idxno=104164",
+                           "source":  "newsian.co.kr",
+                           "time":  "12-30 15:26"
+                       },
+                       {
+                           "title":  "[오늘의 은행] 신한은행·카카오뱅크·IBK저축은행",
+                           "link":  "http://www.financialreview.co.kr/news/articleView.html?idxno=47642",
+                           "source":  "financialreview.co.kr",
+                           "time":  "12-30 14:46"
+                       },
+                       {
+                           "title":  "[더밸류 브리핑] 오늘의 금융계 소식...우리금융그룹·카카오뱅크",
+                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204883",
+                           "source":  "thevaluenews.co.kr",
+                           "time":  "12-30 13:34"
                        }
                    ]
 }

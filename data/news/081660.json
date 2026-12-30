@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "미스토홀딩스, 강남 신사옥으로 본사 이전…해외성장 기반 강화",
-                           "link":  "https://www.yna.co.kr/view/AKR20261130124400030?input=1195m",
-                           "source":  "연합뉴스",
-                           "time":  "11-30 16:08"
-                       },
-                       {
-                           "title":  "골프 계열사와 한지붕…미스토홀딩스, 강남 시대 개막",
-                           "link":  "https://www.g-enews.com/view.php?ud=202611301408373691740eacf404_1",
-                           "source":  "g-enews.com",
-                           "time":  "11-30 14:12"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "미스토홀딩스, 강남 신사옥 이전 완료…글로벌 사업 역량 강화",
@@ -87,6 +73,14 @@
                            "link":  "https://www.theguru.co.kr/news/article.html?no=111398",
                            "source":  "theguru.co.kr",
                            "time":  "12-27 06:02"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "오늘의 부고-윤윤수 미스토홀딩스 명예회장 별세 외",
+                           "link":  "https://www.khan.co.kr/article/202612301511001",
+                           "source":  "경향신문",
+                           "time":  "12-30 15:11"
                        }
                    ]
 }

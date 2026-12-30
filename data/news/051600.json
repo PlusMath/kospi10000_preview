@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "[어워드 Pick] 한전KPS·한국전력, 품질경영 혁신과 대국민 소통 콘텐츠...",
-                           "link":  "https://www.lcnews.co.kr/news/articleView.html?idxno=212291",
-                           "source":  "lcnews.co.kr",
-                           "time":  "11-30 20:04"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "한전KPS 국가품질대회 3관왕…1등급 8년 연속 선정",
@@ -361,22 +353,36 @@
                    ],
     "2026-12-29":  [
                        {
-                           "title":  "2년 만에 취임한 허상국 한전KPS 사장…노조 \"사장 교체가 경영 정상화...",
-                           "link":  "https://www.greened.kr/news/articleView.html?idxno=358876",
-                           "source":  "greened.kr",
-                           "time":  "12-29 10:11"
-                       },
-                       {
                            "title":  "법원 판결로 취임한 한전KPS 신임 사장…“하청노동자 판결도 존중하라...",
                            "link":  "https://newscham.net/130362/",
                            "source":  "newscham.net",
                            "time":  "12-29 11:00"
                        },
                        {
-                           "title":  "고 김충현 대책위 \"한전KPS 신임 사장, 직접고용 판결 승복해야\"",
-                           "link":  "https://www.labortoday.co.kr/news/articleView.html?idxno=238459",
-                           "source":  "labortoday.co.kr",
-                           "time":  "12-29 06:34"
+                           "title":  "2년 만에 취임한 허상국 한전KPS 사장…노조 \"사장 교체가 경영 정상화...",
+                           "link":  "https://www.greened.kr/news/articleView.html?idxno=358876",
+                           "source":  "greened.kr",
+                           "time":  "12-29 10:11"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "한전KPS 사장, 취임 당일 고위직 인사 번복 논란",
+                           "link":  "https://www.yna.co.kr/view/AKR20261230068900054?input=1195m",
+                           "source":  "연합뉴스",
+                           "time":  "12-30 10:46"
+                       },
+                       {
+                           "title":  "한전KPS(주) 남제주사업소, 연말 맞아 따뜻한 나눔 실천",
+                           "link":  "https://www.mediajeju.com/news/articleView.html?idxno=368188",
+                           "source":  "mediajeju.com",
+                           "time":  "12-30 13:26"
+                       },
+                       {
+                           "title":  "한전KPS 안동지점, 송전설비 정비보조 5명 채용",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248514",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-30 10:44"
                        }
                    ]
 }

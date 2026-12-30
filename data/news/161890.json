@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "\"별도 매출 35% 폭증한 한국콜마, 내년 영업이익 3390억 정조준…\u0027매출 ...",
-                           "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=306140",
-                           "source":  "newsquest.co.kr",
-                           "time":  "11-30 14:54"
-                       },
-                       {
-                           "title":  "한화투자증권 \"한국콜마, 견조한 수주에 생산능력 확대…목표가 16만원...",
-                           "link":  "https://www.thepowernews.co.kr/view.php?ud=20261130130216785de3f0aa1be_7",
-                           "source":  "thepowernews.co.kr",
-                           "time":  "11-30 13:04"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "한국콜마, 생산라인 긴급 증설…기초·선케어 생산 약 20% 확대",
@@ -253,22 +239,30 @@
                    ],
     "2026-12-29":  [
                        {
-                           "title":  "[경제 단신] 한국콜마, ODM 첫 유튜브 실버버튼 외",
-                           "link":  "https://www.segye.com/newsView/20261228513556?OutUrl=naver",
-                           "source":  "세계일보",
-                           "time":  "12-29 05:02"
-                       },
-                       {
                            "title":  "[컬처핏A+(87)] 한국콜마, 특허 기술로 고객의 요구 실현…ODM 경쟁력 잇...",
                            "link":  "https://www.news2day.co.kr/article/20261229500172",
                            "source":  "news2day.co.kr",
                            "time":  "12-29 15:26"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "[K-리더 MAP] 윤상현 부회장, 나눔도 경영이다… 한국콜마, 상생의 가치...",
+                           "link":  "https://www.newsmap.co.kr/news/articleView.html?idxno=7506",
+                           "source":  "newsmap.co.kr",
+                           "time":  "12-30 10:02"
                        },
                        {
-                           "title":  "한국콜마, 다각도로 성장 중… 신용평가도 맑음, 뷰티·콘텐츠도 신장",
-                           "link":  "https://www.s-journal.co.kr/news/articleView.html?idxno=46792",
-                           "source":  "s-journal.co.kr",
-                           "time":  "12-29 12:38"
+                           "title":  "[뷰티브리핑] 한국콜마, 유튜브 구독자 10만명 달성 외",
+                           "link":  "https://www.seoulfn.com/news/articleView.html?idxno=647195",
+                           "source":  "seoulfn.com",
+                           "time":  "12-30 08:51"
+                       },
+                       {
+                           "title":  "한국콜마 국내 가동률 82%, 미국 8%…윤상현 부회장의 글로벌 숙제",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309406",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-30 07:42"
                        }
                    ]
 }

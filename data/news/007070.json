@@ -1,18 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "\u0027사장 승진\u0027 허서홍 GS리테일 대표, 해외 확장 시계 다시 \u0027째깍\u0027",
-                           "link":  "https://www.insightkorea.co.kr/news/articleView.html?idxno=260013",
-                           "source":  "insightkorea.co.kr",
-                           "time":  "11-30 15:52"
-                       },
-                       {
-                           "title":  "한우ㆍ육회ㆍ수산물까지…GS리테일, 신선식품을 새 무기로",
-                           "link":  "https://www.sisaon.co.kr/news/articleView.html?idxno=206533",
-                           "source":  "sisaon.co.kr",
-                           "time":  "11-30 15:02"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "GS리테일, 통합 물류 시너지 통했다...편의점서 한우 육회·육사시미까...",
@@ -283,6 +269,38 @@
                            "link":  "https://www.the-pr.co.kr/news/articleView.html?idxno=63919",
                            "source":  "the-pr.co.kr",
                            "time":  "12-29 11:54"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "GS리테일, 축산물 수급 안정 공로로 국무총리 표창",
+                           "link":  "https://www.wolyo.co.kr/news/articleView.html?idxno=322981",
+                           "source":  "wolyo.co.kr",
+                           "time":  "12-30 15:16"
+                       },
+                       {
+                           "title":  "[유통家 단신] 배민·아모레퍼시픽·CJ제일제당·GS리테일 등",
+                           "link":  "https://www.ezyeconomy.com/news/articleView.html?idxno=243391",
+                           "source":  "ezyeconomy.com",
+                           "time":  "12-30 15:04"
+                       },
+                       {
+                           "title":  "[유통 레이더] 오리온·이마트24·GS리테일, 소비 트렌드 대응… 저당 시...",
+                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204889",
+                           "source":  "thevaluenews.co.kr",
+                           "time":  "12-30 13:04"
+                       },
+                       {
+                           "title":  "[단독] GS리테일, 베트남 합작법인서 받은 수익 500만원…같은 해 출자는...",
+                           "link":  "https://www.the-today.com/news/articleView.html?idxno=95935",
+                           "source":  "the-today.com",
+                           "time":  "12-30 11:32"
+                       },
+                       {
+                           "title":  "[민주 유통가] 블랙야크·GS리테일·쿠팡로지스틱스서비스",
+                           "link":  "http://www.iminju.net/news/articleView.html?idxno=174852",
+                           "source":  "iminju.net",
+                           "time":  "12-30 11:20"
                        }
                    ]
 }

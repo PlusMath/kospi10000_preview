@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "한미사이언스 \u0027케어미\u0027, 파크골프대회서 액티브 시니어 만났다",
-                           "link":  "http://www.bizwnews.com/news/articleView.html?idxno=153626",
-                           "source":  "bizwnews.com",
-                           "time":  "11-30 10:38"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "[민주 약국] 동국제약·한미사이언스·한국유나이티드제약",
@@ -157,6 +149,20 @@
                            "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204861",
                            "source":  "thevaluenews.co.kr",
                            "time":  "12-29 16:00"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "한미사이언스 \u0027케어미\u0027, 파크골프 대회서 시니어 고객 공략",
+                           "link":  "https://www.news1.kr/bio/general/6403120",
+                           "source":  "뉴스1",
+                           "time":  "12-30 14:04"
+                       },
+                       {
+                           "title":  "한미사이언스 \u0027ADESII·텐텐맛 멀티비타민\u0027, K-브랜드 정부인증 획득",
+                           "link":  "http://www.bokuennews.com/news/article.html?no=289403",
+                           "source":  "bokuennews.com",
+                           "time":  "12-30 08:42"
                        }
                    ]
 }

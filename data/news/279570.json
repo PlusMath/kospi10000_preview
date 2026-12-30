@@ -1,30 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "케이뱅크, 걷기만 해도 포인트…추첨 통해 현금 30만원 지급",
-                           "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=306122",
-                           "source":  "newsquest.co.kr",
-                           "time":  "11-30 13:22"
-                       },
-                       {
-                           "title":  "토스뱅크, 3분기 누적 순익 992억원…케이뱅크 턱밑 추격",
-                           "link":  "https://news.mtn.co.kr/article/2026113015584412513",
-                           "source":  "mtn.co.kr",
-                           "time":  "11-30 16:02"
-                       },
-                       {
-                           "title":  "케이뱅크, 연말까지 만보기 챌린지 이벤트…참가자에 현금 경품 추첨",
-                           "link":  "https://www.kpinews.kr/newsView/1065587509314971",
-                           "source":  "kpinews.kr",
-                           "time":  "11-30 15:14"
-                       },
-                       {
-                           "title":  "케이뱅크-토스뱅크, 인뱅 2위 자리 놓고 \u0027진검 승부\u0027...순이익 격차 단 ...",
-                           "link":  "http://www.consumernews.co.kr/news/articleView.html?idxno=769379",
-                           "source":  "consumernews.co.kr",
-                           "time":  "11-30 15:06"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "케이뱅크, 국내거주 외국인 금융서비스 출시",
@@ -413,6 +387,20 @@
                            "link":  "http://www.ftoday.co.kr/news/articleView.html?idxno=373111",
                            "source":  "ftoday.co.kr",
                            "time":  "12-29 16:00"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "[12월 30일 고용24 채용정보] 케이뱅크·메리츠증권·유라·푸본현대생명...",
+                           "link":  "https://www.news2day.co.kr/article/20261230500095",
+                           "source":  "news2day.co.kr",
+                           "time":  "12-30 10:34"
+                       },
+                       {
+                           "title":  "12월 30일 하나원큐 퀴즈 정답 ‘동전’…케이뱅크·NH올원뱅크도",
+                           "link":  "https://www.vegannews.co.kr/news/article.html?no=433504",
+                           "source":  "vegannews.co.kr",
+                           "time":  "12-30 08:12"
                        }
                    ]
 }

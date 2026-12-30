@@ -1,12 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "한화시스템 5만7500원…3분기 영업이익 전년보다 60.5% 증가",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=241876",
-                           "source":  "job-post.co.kr",
-                           "time":  "11-30 14:42"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "한화시스템, 국방 초거대 AI 사업 수주…軍 지휘통제체계 지능화 나선다",
@@ -257,6 +249,14 @@
                            "link":  "https://www.joongangenews.com/news/articleView.html?idxno=573928",
                            "source":  "joongangenews.com",
                            "time":  "12-29 16:00"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "한화시스템, 방사청과 K1E2 전차 포수조준경 1,491억 양산 계약",
+                           "link":  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005995163",
+                           "source":  "mbnmoney.mbn.co.kr",
+                           "time":  "12-30 15:46"
                        }
                    ]
 }

@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "DS투자증권 \"현대엘리베이터, 서비스 성장·주주환원 주목…목표가 11만...",
-                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=631864",
-                           "source":  "cbci.co.kr",
-                           "time":  "11-30 11:08"
-                       },
-                       {
-                           "title":  "현대엘리베이터, 실적 성장·배당 기대감 확대",
-                           "link":  "https://www.sisaon.co.kr/news/articleView.html?idxno=206508",
-                           "source":  "sisaon.co.kr",
-                           "time":  "11-30 08:56"
-                       },
-                       {
-                           "title":  "건설 한파에도 끄떡없는 현대엘리베이터, \u0027유지보수 캐시카우\u0027로 체질 ...",
-                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=303957",
-                           "source":  "financialpost.co.kr",
-                           "time":  "11-30 12:00"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "현대엘리베이터, 새 대표이사로 이상훈 경영지원본부장 선임",
@@ -201,6 +181,38 @@
                            "link":  "http://www.weeklytoday.com/news/articleView.html?idxno=807171",
                            "source":  "weeklytoday.com",
                            "time":  "12-29 11:28"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "현대엘리베이터, 집수리 200가구·장학 18년…임직원 나눔이 \u0027일상\u0027 되다",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640108",
+                           "source":  "cbci.co.kr",
+                           "time":  "12-30 15:42"
+                       },
+                       {
+                           "title":  "현대엘리베이터, 4,300시간의 자발적 나눔…지역사회와 따뜻한 동행",
+                           "link":  "https://www.moneystorm.kr/news/articleView.html?idxno=10226",
+                           "source":  "moneystorm.kr",
+                           "time":  "12-30 15:38"
+                       },
+                       {
+                           "title":  "현대엘리베이터, 2026년 사회공헌 활동성과 공유",
+                           "link":  "http://www.sisacast.kr/news/articleView.html?idxno=103833",
+                           "source":  "sisacast.kr",
+                           "time":  "12-30 15:32"
+                       },
+                       {
+                           "title":  "현대엘리베이터, 물건·시간·재능을 나누다…직장인의 일상이 된 봉사...",
+                           "link":  "https://www.e-science.co.kr/news/articleView.html?idxno=143481",
+                           "source":  "e-science.co.kr",
+                           "time":  "12-30 12:22"
+                       },
+                       {
+                           "title":  "[함께가자 우리ESG] 현대엘리베이터, 장애인 일자리·주거 개선 지원",
+                           "link":  "http://www.newslock.co.kr/news/articleView.html?idxno=143721",
+                           "source":  "newslock.co.kr",
+                           "time":  "12-30 11:18"
                        }
                    ]
 }

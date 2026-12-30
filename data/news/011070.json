@@ -1,36 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "\"올해만 3번째 채용\" LG이노텍, 반도체 기판 속도전…투자도 11%↑",
-                           "link":  "https://www.news1.kr/industry/general-industry/6369592",
-                           "source":  "뉴스1",
-                           "time":  "11-30 07:30"
-                       },
-                       {
-                           "title":  "LG이노텍, 장중 고가 31만2000원…기업가치 제고 계획은 내년 1분기 예고",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=241826",
-                           "source":  "job-post.co.kr",
-                           "time":  "11-30 14:10"
-                       },
-                       {
-                           "title":  "LG이노텍 13% 급등에 키움증권도 \u0027질풍노도\u0027… 코리아 밸류업 종목에 무...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509559",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "11-30 13:56"
-                       },
-                       {
-                           "title":  "LG이노텍 장중 30만6000원…10%대 상승",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=413842",
-                           "source":  "vegannews.co.kr",
-                           "time":  "11-30 13:20"
-                       },
-                       {
-                           "title":  "반도체 기판주 주초장 \u0027껑충\u0027…LG이노텍·이수페타시스·삼성전기 등 강...",
-                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=631821",
-                           "source":  "cbci.co.kr",
-                           "time":  "11-30 09:46"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "LG이노텍, 기판 매출 실적 견인 본격화...목표가 41만원 -신영證",
@@ -451,16 +419,24 @@
                    ],
     "2026-12-29":  [
                        {
-                           "title":  "AI가 가른 부품 업계…삼성전기·LG이노텍 \u0027온도차\u0027",
-                           "link":  "https://www.bloter.net/news/articleView.html?idxno=682632",
-                           "source":  "bloter.net",
-                           "time":  "12-29 13:42"
+                           "title":  "LG이노텍 35만8,500원…반도체 기판에 3조원 투자",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248430",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-29 16:24"
                        },
                        {
-                           "title":  "[더벨][보안 경영 리포트] LG이노텍, 보안 책임 분산…전담인력 \u0027보완 과...",
-                           "link":  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612241200432480108475",
+                           "title":  "AI 기판 납품에만 1년…삼성전기·LG이노텍, 10조 투자 승부수",
+                           "link":  "https://www.metroseoul.co.kr/article/20261229500861",
+                           "source":  "metroseoul.co.kr",
+                           "time":  "12-29 16:04"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "[더벨]LG이노텍, 로봇 눈 넘어 손으로…\u0027힘·토크 센서\u0027 독자 개발",
+                           "link":  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612282344137840104583",
                            "source":  "thebell.co.kr",
-                           "time":  "12-29 09:42"
+                           "time":  "12-30 08:48"
                        }
                    ]
 }

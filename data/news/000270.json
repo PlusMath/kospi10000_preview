@@ -1,24 +1,4 @@
 ﻿{
-    "2026-11-30":  [
-                       {
-                           "title":  "현대차·기아 ‘모베드’ 양산 1호, 방사성폐기물 시설 순찰한다",
-                           "link":  "https://www.chosun.com/economy/auto/2026/11/30/NAOVVSOJPJHMTOLLXFKSIV2WYE/?utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=naver-news",
-                           "source":  "조선일보",
-                           "time":  "11-30 15:46"
-                       },
-                       {
-                           "title":  "기아 \"전기차를 벽지·시골마을 이동식 마트로\"",
-                           "link":  "https://www.hankyung.com/article/2026113081691",
-                           "source":  "한국경제",
-                           "time":  "11-30 15:36"
-                       },
-                       {
-                           "title":  "전기차 생산세액공제 도입 가시화…현대차·기아 경쟁력 회복 기대",
-                           "link":  "https://www.etoday.co.kr/news/view/2654799",
-                           "source":  "etoday.co.kr",
-                           "time":  "11-30 15:50"
-                       }
-                   ],
     "2026-12-01":  [
                        {
                            "title":  "기아, 멕시코 진출 11년 만에 누적 판매 100만대 돌파",
@@ -545,6 +525,38 @@
                            "link":  "https://www.womentimes.co.kr/news/articleView.html?idxno=109218",
                            "source":  "womentimes.co.kr",
                            "time":  "12-29 14:28"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "현대차·기아, 올해 판매 목표 달성 불투명..내년 신차로 \u0027반등\u0027 노린다",
+                           "link":  "https://www.mt.co.kr/industry/2026/12/30/2026123015250891067",
+                           "source":  "머니투데이",
+                           "time":  "12-30 15:33"
+                       },
+                       {
+                           "title":  "KB차차차 \"올해 중고차 판매량 1위는 그랜저\"..현대·기아 TOP5 석권",
+                           "link":  "http://www.breaknews.com/1265517",
+                           "source":  "breaknews.com",
+                           "time":  "12-30 15:56"
+                       },
+                       {
+                           "title":  "기아, 로봇 아틀라스·PBV 묶어 2880억달러 배송시장 공략 [CES 2027]",
+                           "link":  "https://www.dailian.co.kr/news/view/1733900/?sc=Naver",
+                           "source":  "dailian.co.kr",
+                           "time":  "12-30 15:55"
+                       },
+                       {
+                           "title":  "기아 10만8,700원…오후 400원 하락",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248707",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-30 15:32"
+                       },
+                       {
+                           "title":  "보스턴다이내믹스는 美서 \u0027실전 투입\u0027하는데…PV5 7만대 판 기아 로봇 배...",
+                           "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=307984",
+                           "source":  "newsquest.co.kr",
+                           "time":  "12-30 15:18"
                        }
                    ]
 }
