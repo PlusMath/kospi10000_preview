@@ -1,7 +1,7 @@
 {
  "model_version": "qri-us-1.0",
- "generated_at": "2026-12-31T07:00:58",
- "as_of_date": "2026-12-30",
+ "generated_at": "2027-01-01T07:00:55",
+ "as_of_date": "2026-12-31",
  "weights": {
   "q": 0.45,
   "r": 0.15,
@@ -38,8 +38,8 @@
  },
  "medians": {
   "roe": 32.26441305857837,
-  "per": 26.30897194551207,
-  "pbr": 7.5715161913470155
+  "per": 25.859743538345782,
+  "pbr": 7.340877418697513
  },
  "help": "통합 매력도는 기업체력 45%, 상대가치 15%, 내재가치 40%를 반영한 상대 비교 점수입니다(KOSPI 종목과 같은 틀). 비교 대상은 이 목록의 미국 AI·데이터센터 종목끼리이며, KOSPI 점수와 섞어 비교할 수 없습니다. 성장률은 컨센서스가 아닌 최근 4분기 실적, PER은 최근 4분기 기준입니다. 기술적 분석은 포함하지 않습니다. 점수는 상승 확률이나 절대 저평가를 뜻하지 않습니다.",
  "stocks": {
@@ -98,7 +98,7 @@
     ]
    },
    "r": {
-    "raw": 4.650007612097914,
+    "raw": 4.20418411153487,
     "normalized": null,
     "contribution": null,
     "coverage": 1.0,
@@ -109,9 +109,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 0.7123381337782453,
-      "value": 77.70119521912352,
-      "reason": "PER 77.7배 · 미국 종목군 중앙값 26.3배 대비 2.95배",
+      "score": 0.39527486486650165,
+      "value": 76.90836653386455,
+      "reason": "PER 76.9배 · 미국 종목군 중앙값 25.9배 대비 2.97배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -119,9 +119,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 13.059600169070935,
-      "value": 17.048408920397826,
-      "reason": "PBR 17.05배 · 중앙값 7.57배 대비 2.25배",
+      "score": 12.118458753521482,
+      "value": 16.874454483892716,
+      "reason": "PBR 16.87배 · 중앙값 7.34배 대비 2.30배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -156,11 +156,11 @@
     "model_type": "고성장·적자",
     "required_return": 0.1,
     "financial_period": "2025-12-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": null
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-30",
     "intrinsic_period": "2025-12-31"
    },
@@ -217,7 +217,7 @@
     ]
    },
    "r": {
-    "raw": 58.20383373797131,
+    "raw": 57.986138197709316,
     "normalized": 55.0,
     "contribution": 8.25,
     "coverage": 1.0,
@@ -228,9 +228,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 55.98131730731236,
-      "value": 23.068938193343897,
-      "reason": "PER 23.1배 · 미국 종목군 중앙값 26.3배 대비 0.88배",
+      "score": 55.96842465213534,
+      "value": 22.68145800316957,
+      "reason": "PER 22.7배 · 미국 종목군 중앙값 25.9배 대비 0.88배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -238,9 +238,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 43.27121821613711,
-      "value": 8.777922690003448,
-      "reason": "PBR 8.78배 · 중앙값 7.57배 대비 1.16배",
+      "score": 42.6342474143224,
+      "value": 8.630483257605148,
+      "reason": "PBR 8.63배 · 중앙값 7.34배 대비 1.18배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -249,24 +249,24 @@
       "weight": 15,
       "status": "valid",
       "score": 81.81818181818183,
-      "value": 0.6855578369042615,
-      "reason": "배당수익률 0.69% · 미국 종목군(무배당 포함) 백분위",
+      "value": 0.6972696096210791,
+      "reason": "배당수익률 0.70% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
    },
    "i": {
-    "raw": 21.89998643536704,
+    "raw": 22.510941926668345,
     "normalized": 65.0,
     "contribution": 26.0,
     "low": 111.8456417520283,
     "high": 159.52879988623133,
     "midpoint": 133.57619923177347,
-    "price": 291.13,
-    "price_to_value": 2.1795050441197876,
-    "margin_of_safety_mid": -1.1795050441197876,
-    "margin_of_safety_low": -1.6029623992453903,
-    "upside_to_mid": -0.5411802314025573,
+    "price": 286.24,
+    "price_to_value": 2.142896725960389,
+    "margin_of_safety_mid": -1.142896725960389,
+    "margin_of_safety_low": -1.5592414287775243,
+    "upside_to_mid": -0.5333419534943633,
     "range_ratio": 1.4263300508384655,
     "method_coverage": 1.0,
     "methods": [
@@ -279,7 +279,7 @@
     "model_type": "안정",
     "required_return": 0.1,
     "financial_period": "2026-10-25",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -302,7 +302,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-10-25",
     "intrinsic_period": "2026-10-25"
    },
@@ -366,7 +366,7 @@
     ]
    },
    "r": {
-    "raw": 10.532485577227321,
+    "raw": 10.278935688622202,
     "normalized": null,
     "contribution": null,
     "coverage": 1.0,
@@ -378,8 +378,8 @@
       "weight": 25,
       "status": "valid",
       "score": 0.0,
-      "value": 102.83695652173914,
-      "reason": "PER 102.8배 · 미국 종목군 중앙값 26.3배 대비 3.91배",
+      "value": 101.38478260869566,
+      "reason": "PER 101.4배 · 미국 종목군 중앙값 25.9배 대비 3.92배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -387,9 +387,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 31.597456731681962,
-      "value": 11.344562343148022,
-      "reason": "PBR 11.34배 · 중앙값 7.57배 대비 1.50배",
+      "score": 30.836807065866605,
+      "value": 11.184364316613344,
+      "reason": "PBR 11.18배 · 중앙값 7.34배 대비 1.52배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -424,11 +424,11 @@
     "model_type": "고성장·적자",
     "required_return": 0.1,
     "financial_period": "2025-12-27",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": null
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-26",
     "intrinsic_period": "2025-12-27"
    },
@@ -485,7 +485,7 @@
     ]
    },
    "r": {
-    "raw": 47.85739733207186,
+    "raw": 47.29079610094525,
     "normalized": 35.0,
     "contribution": 5.25,
     "coverage": 1.0,
@@ -496,9 +496,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 58.190812626024716,
-      "value": 21.975747776879548,
-      "reason": "PER 22.0배 · 미국 종목군 중앙값 26.3배 대비 0.84배",
+      "score": 57.71271238302821,
+      "value": 21.828617623282135,
+      "reason": "PER 21.8배 · 미국 종목군 중앙값 25.9배 대비 0.84배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -506,9 +506,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 70.83367621368468,
-      "value": 4.7904803237006455,
-      "reason": "PBR 4.79배 · 중앙값 7.57배 대비 0.63배",
+      "score": 69.73149782405048,
+      "value": 4.758407508113773,
+      "reason": "PBR 4.76배 · 중앙값 7.34배 대비 0.65배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -524,17 +524,17 @@
     ]
    },
    "i": {
-    "raw": 19.071822264812667,
+    "raw": 19.31410946524155,
     "normalized": 45.0,
     "contribution": 18.0,
     "low": 100.26379481688956,
     "high": 132.6349104118946,
     "midpoint": 115.3190333080135,
-    "price": 271.84,
-    "price_to_value": 2.3572864964443805,
-    "margin_of_safety_mid": -1.3572864964443805,
-    "margin_of_safety_low": -1.7112478686494739,
-    "upside_to_mid": -0.5757834266185495,
+    "price": 270.02,
+    "price_to_value": 2.3415041927969087,
+    "margin_of_safety_mid": -1.3415041927969087,
+    "margin_of_safety_low": -1.69309575298974,
+    "upside_to_mid": -0.5729241044810995,
     "range_ratio": 1.3228594694039257,
     "method_coverage": 0.7,
     "methods": [
@@ -548,7 +548,7 @@
     "model_type": "안정",
     "required_return": 0.1,
     "financial_period": "2026-09-30",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -565,7 +565,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-30",
     "intrinsic_period": "2026-09-30"
    },
@@ -626,7 +626,7 @@
     ]
    },
    "r": {
-    "raw": 7.913194055149879,
+    "raw": 7.8899030476813,
     "normalized": 0.0,
     "contribution": 0.0,
     "coverage": 1.0,
@@ -637,9 +637,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 10.353343982301855,
-      "value": 62.86792452830189,
-      "reason": "PER 62.9배 · 미국 종목군 중앙값 26.3배 대비 2.39배",
+      "score": 10.599657370849396,
+      "value": 61.46091644204852,
+      "reason": "PER 61.5배 · 미국 종목군 중앙값 25.9배 대비 2.38배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -647,9 +647,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 10.797902187572317,
-      "value": 17.91702655337545,
-      "reason": "PBR 17.92배 · 중앙값 7.57배 대비 2.37배",
+      "score": 10.420137429482157,
+      "value": 17.51603667767394,
+      "reason": "PBR 17.52배 · 중앙값 7.34배 대비 2.39배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -671,11 +671,11 @@
     "low": 40.83667293629182,
     "high": 59.43916422234363,
     "midpoint": 49.267613185077124,
-    "price": 233.24,
-    "price_to_value": 4.734144500238283,
-    "margin_of_safety_mid": -3.7341445002382834,
-    "margin_of_safety_low": -4.711532875459061,
-    "upside_to_mid": -0.7887685937871843,
+    "price": 228.02,
+    "price_to_value": 4.6281925439218545,
+    "margin_of_safety_mid": -3.6281925439218545,
+    "margin_of_safety_low": -4.583706595190255,
+    "upside_to_mid": -0.7839329305101433,
     "range_ratio": 1.4555339587794787,
     "method_coverage": 1.0,
     "methods": [
@@ -688,7 +688,7 @@
     "model_type": "경기민감",
     "required_return": 0.1,
     "financial_period": "2025-12-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -711,7 +711,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-30",
     "intrinsic_period": "2025-12-31"
    },
@@ -772,7 +772,7 @@
     ]
    },
    "r": {
-    "raw": 36.15827923109653,
+    "raw": 35.960637177987486,
     "normalized": 20.0,
     "contribution": 3.0,
     "coverage": 1.0,
@@ -783,9 +783,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 28.401630331257998,
-      "value": 42.286788399570355,
-      "reason": "PER 42.3배 · 미국 종목군 중앙값 26.3배 대비 1.61배",
+      "score": 28.41547565895159,
+      "value": 41.55209452201933,
+      "reason": "PER 41.6배 · 미국 종목군 중앙값 25.9배 대비 1.61배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -793,9 +793,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 13.881890688307996,
-      "value": 16.743151542636284,
-      "reason": "PBR 16.74배 · 중앙값 7.57배 대비 2.21배",
+      "score": 13.271657869363896,
+      "value": 16.452254754423137,
+      "reason": "PBR 16.45배 · 중앙값 7.34배 대비 2.24배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -804,8 +804,8 @@
       "weight": 15,
       "status": "valid",
       "score": 78.78787878787878,
-      "value": 0.6578515511945987,
-      "reason": "배당수익률 0.66% · 미국 종목군(무배당 포함) 백분위",
+      "value": 0.6694832032824132,
+      "reason": "배당수익률 0.67% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
@@ -817,11 +817,11 @@
     "low": 47.532212112130246,
     "high": 171.28711871182895,
     "midpoint": 90.23112355881582,
-    "price": 393.69,
-    "price_to_value": 4.363128646440704,
-    "margin_of_safety_mid": -3.363128646440704,
-    "margin_of_safety_low": -7.282593687650614,
-    "upside_to_mid": -0.7708066662632634,
+    "price": 386.85,
+    "price_to_value": 4.2873233175228895,
+    "margin_of_safety_mid": -3.2873233175228895,
+    "margin_of_safety_low": -7.138691275032741,
+    "upside_to_mid": -0.7667542366322455,
     "range_ratio": 3.6036008235374424,
     "method_coverage": 1.0,
     "methods": [
@@ -834,7 +834,7 @@
     "model_type": "경기민감",
     "required_return": 0.1,
     "financial_period": "2026-11-01",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -857,7 +857,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-11-01",
     "intrinsic_period": "2026-11-01"
    },
@@ -918,7 +918,7 @@
     ]
    },
    "r": {
-    "raw": 67.36639467721606,
+    "raw": 67.05125330989343,
     "normalized": 70.0,
     "contribution": 10.5,
     "coverage": 1.0,
@@ -929,9 +929,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 49.82163587164172,
-      "value": 26.412280701754387,
-      "reason": "PER 26.4배 · 미국 종목군 중앙값 26.3배 대비 1.00배",
+      "score": 49.6788154470505,
+      "value": 26.04288499025341,
+      "reason": "PER 26.0배 · 미국 종목군 중앙값 25.9배 대비 1.01배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -939,9 +939,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 92.09486646482334,
-      "value": 3.0025880049788913,
-      "reason": "PBR 3.00배 · 중앙값 7.57배 대비 0.40배",
+      "score": 91.32796789359445,
+      "value": 2.9605945419770463,
+      "reason": "PBR 2.96배 · 중앙값 7.34배 대비 0.40배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -950,24 +950,24 @@
       "weight": 15,
       "status": "valid",
       "score": 63.63636363636363,
-      "value": 0.5061774656380593,
+      "value": 0.5133571534927309,
       "reason": "배당수익률 0.51% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
    },
    "i": {
-    "raw": 20.25967620457041,
+    "raw": 20.767666374709798,
     "normalized": 55.0,
     "contribution": 22.0,
     "low": 93.53491192945005,
     "high": 150.90875104202195,
     "midpoint": 118.80756178837619,
-    "price": 270.99,
-    "price_to_value": 2.2809154225612005,
-    "margin_of_safety_mid": -1.2809154225612005,
-    "margin_of_safety_low": -1.8972069830396356,
-    "upside_to_mid": -0.5615795350810872,
+    "price": 267.2,
+    "price_to_value": 2.249015096159831,
+    "margin_of_safety_mid": -1.2490150961598312,
+    "margin_of_safety_low": -1.8566873532904928,
+    "upside_to_mid": -0.5553609214506878,
     "range_ratio": 1.6133949124349085,
     "method_coverage": 1.0,
     "methods": [
@@ -980,7 +980,7 @@
     "model_type": "경기민감",
     "required_return": 0.1,
     "financial_period": "2025-12-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -1003,7 +1003,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-06-30",
     "intrinsic_period": "2025-12-31"
    },
@@ -1063,7 +1063,7 @@
     ]
    },
    "r": {
-    "raw": 20.621216653933505,
+    "raw": 20.713957972922255,
     "normalized": 5.0,
     "contribution": 0.75,
     "coverage": 1.0,
@@ -1074,9 +1074,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 25.630566419509464,
-      "value": 44.94148020654045,
-      "reason": "PER 44.9배 · 미국 종목군 중앙값 26.3배 대비 1.71배",
+      "score": 26.031589576666775,
+      "value": 43.78657487091222,
+      "reason": "PER 43.8배 · 미국 종목군 중앙값 25.9배 대비 1.69배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -1084,9 +1084,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 29.825441937413682,
-      "value": 11.794976081325686,
-      "reason": "PBR 11.79배 · 중앙값 7.57배 대비 1.56배",
+      "score": 29.6023869479333,
+      "value": 11.491869001912045,
+      "reason": "PBR 11.49배 · 중앙값 7.34배 대비 1.57배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -1108,11 +1108,11 @@
     "low": 41.163468964289585,
     "high": 79.12435389799244,
     "midpoint": 57.07042041197416,
-    "price": 261.11,
-    "price_to_value": 4.575224750669885,
-    "margin_of_safety_mid": -3.575224750669885,
-    "margin_of_safety_low": -5.34324576061653,
-    "upside_to_mid": -0.7814315023860665,
+    "price": 254.4,
+    "price_to_value": 4.457650708783343,
+    "margin_of_safety_mid": -3.4576507087833432,
+    "margin_of_safety_low": -5.180237147182587,
+    "upside_to_mid": -0.7756665864309191,
     "range_ratio": 1.9221983931100397,
     "method_coverage": 1.0,
     "methods": [
@@ -1125,7 +1125,7 @@
     "model_type": "경기민감",
     "required_return": 0.1,
     "financial_period": "2026-10-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -1148,7 +1148,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-10-31",
     "intrinsic_period": "2026-10-31"
    },
@@ -1213,7 +1213,7 @@
     ]
    },
    "r": {
-    "raw": 33.84595702612543,
+    "raw": 33.76382229276957,
     "normalized": null,
     "contribution": null,
     "coverage": 1.0,
@@ -1224,9 +1224,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 20.210572709514757,
-      "value": 50.625258799171846,
-      "reason": "PER 50.6배 · 미국 종목군 중앙값 26.3배 대비 1.92배",
+      "score": 20.378427796879254,
+      "value": 49.577639751552795,
+      "reason": "PER 49.6배 · 미국 종목군 중앙값 25.9배 대비 1.92배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -1234,9 +1234,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 76.27465519148285,
-      "value": 4.2506850381495465,
-      "reason": "PBR 4.25배 · 중앙값 7.57배 대비 0.56배",
+      "score": 75.81843213220965,
+      "value": 4.162723046111934,
+      "reason": "PBR 4.16배 · 중앙값 7.34배 대비 0.57배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -1271,11 +1271,11 @@
     "model_type": "고성장·적자",
     "required_return": 0.1,
     "financial_period": "2026-06-30",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": null
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-30",
     "intrinsic_period": "2026-06-30"
    },
@@ -1336,7 +1336,7 @@
     ]
    },
    "r": {
-    "raw": 41.18998232635795,
+    "raw": 40.60752895277157,
     "normalized": null,
     "contribution": null,
     "coverage": 1.0,
@@ -1347,9 +1347,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 47.866116541287916,
-      "value": 27.571875000000002,
-      "reason": "PER 27.6배 · 미국 종목군 중앙값 26.3배 대비 1.05배",
+      "score": 47.36688010834504,
+      "value": 27.400000000000006,
+      "reason": "PER 27.4배 · 미국 종목군 중앙값 25.9배 대비 1.06배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -1357,9 +1357,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 63.737301302463955,
-      "value": 5.598809447014862,
-      "reason": "PBR 5.60배 · 중앙값 7.57배 대비 0.74배",
+      "score": 62.613986722883396,
+      "value": 5.563908107381425,
+      "reason": "PBR 5.56배 · 중앙값 7.34배 대비 0.76배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -1394,11 +1394,11 @@
     "model_type": "고성장·적자",
     "required_return": 0.1,
     "financial_period": "2026-05-02",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": null
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-10-31",
     "intrinsic_period": "2026-05-02"
    },
@@ -1459,7 +1459,7 @@
     ]
    },
    "r": {
-    "raw": 16.862048125068842,
+    "raw": 17.040607860528514,
     "normalized": null,
     "contribution": null,
     "coverage": 1.0,
@@ -1480,9 +1480,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 50.58614437520653,
-      "value": 7.474628571428571,
-      "reason": "PBR 7.47배 · 중앙값 7.57배 대비 0.99배",
+      "score": 51.12182358158554,
+      "value": 7.162144099378882,
+      "reason": "PBR 7.16배 · 중앙값 7.34배 대비 0.98배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -1517,11 +1517,11 @@
     "model_type": "고성장·적자",
     "required_return": 0.1,
     "financial_period": "2025-12-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": null
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-30",
     "intrinsic_period": "2025-12-31"
    },
@@ -1597,9 +1597,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 75.1374130899718,
-      "value": 15.14369995785925,
-      "reason": "PER 15.1배 · 미국 종목군 중앙값 26.3배 대비 0.58배",
+      "score": 74.57702725075306,
+      "value": 15.069532237673831,
+      "reason": "PER 15.1배 · 미국 종목군 중앙값 25.9배 대비 0.58배",
       "effective_weight": 0.625
      },
      {
@@ -1618,7 +1618,7 @@
       "weight": 15,
       "status": "valid",
       "score": 72.72727272727273,
-      "value": 0.6314145486221228,
+      "value": 0.6345221817473323,
       "reason": "배당수익률 0.63% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.375
      }
@@ -1644,11 +1644,11 @@
     "model_type": "경기민감",
     "required_return": 0.1,
     "financial_period": "2026-01-30",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": null
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-10-30",
     "intrinsic_period": "2026-01-30"
    },
@@ -1705,7 +1705,7 @@
     ]
    },
    "r": {
-    "raw": 68.7707870132043,
+    "raw": 68.45840435958787,
     "normalized": 80.0,
     "contribution": 12.0,
     "coverage": 1.0,
@@ -1716,9 +1716,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 25.49896708216738,
-      "value": 45.07161803713527,
-      "reason": "PER 45.1배 · 미국 종목군 중앙값 26.3배 대비 1.71배",
+      "score": 25.359824942517783,
+      "value": 44.43766578249337,
+      "reason": "PER 44.4배 · 미국 종목군 중앙값 25.9배 대비 1.72배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -1726,9 +1726,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 99.4386521869037,
-      "value": 2.5551607060248354,
-      "reason": "PBR 2.56배 · 중앙값 7.57배 대비 0.34배",
+      "score": 98.6754319006164,
+      "value": 2.519221239879595,
+      "reason": "PBR 2.52배 · 중앙값 7.34배 대비 0.34배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -1737,24 +1737,24 @@
       "weight": 15,
       "status": "valid",
       "score": 100.0,
-      "value": 2.8947234726102042,
-      "reason": "배당수익률 2.89% · 미국 종목군(무배당 포함) 백분위",
+      "value": 2.9360198917562577,
+      "reason": "배당수익률 2.94% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
    },
    "i": {
-    "raw": 13.003299697209016,
+    "raw": 13.514204839198122,
     "normalized": 30.0,
     "contribution": 12.0,
     "low": 59.95925435525853,
     "high": 61.8961238548667,
     "midpoint": 60.9199920700794,
-    "price": 169.92,
-    "price_to_value": 2.7892321424555058,
-    "margin_of_safety_mid": -1.7892321424555058,
-    "margin_of_safety_low": -1.8339245013492684,
-    "upside_to_mid": -0.6414783894180827,
+    "price": 167.53,
+    "price_to_value": 2.7500003579659302,
+    "margin_of_safety_mid": -1.7500003579659302,
+    "margin_of_safety_low": -1.7940640990527483,
+    "upside_to_mid": -0.636363683697968,
     "range_ratio": 1.0323030951674652,
     "method_coverage": 1.0,
     "methods": [
@@ -1767,7 +1767,7 @@
     "model_type": "안정",
     "required_return": 0.1,
     "financial_period": "2025-12-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -1790,7 +1790,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-03-31",
     "intrinsic_period": "2025-12-31"
    },
@@ -1851,7 +1851,7 @@
     ]
    },
    "r": {
-    "raw": 45.565805844203766,
+    "raw": 45.274320820485904,
     "normalized": 30.0,
     "contribution": 4.5,
     "coverage": 1.0,
@@ -1862,9 +1862,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 9.600889917633248,
-      "value": 63.915966386554615,
-      "reason": "PER 63.9배 · 미국 종목군 중앙값 26.3배 대비 2.43배",
+      "score": 9.489611284515082,
+      "value": 62.978391356542616,
+      "reason": "PER 63.0배 · 미국 종목군 중앙값 25.9배 대비 2.44배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -1872,9 +1872,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 51.96903240829703,
-      "value": 7.250926638172937,
-      "reason": "PBR 7.25배 · 중앙값 7.57배 대비 0.96배",
+      "score": 51.23367562854115,
+      "value": 7.14456373474307,
+      "reason": "PBR 7.14배 · 중앙값 7.34배 대비 0.97배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -1883,8 +1883,8 @@
       "weight": 15,
       "status": "valid",
       "score": 96.96969696969697,
-      "value": 1.7607985434962619,
-      "reason": "배당수익률 1.76% · 미국 종목군(무배당 포함) 백분위",
+      "value": 1.7870119908661286,
+      "reason": "배당수익률 1.79% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
@@ -1896,11 +1896,11 @@
     "low": 191.0559044388842,
     "high": 199.3688820269858,
     "midpoint": 195.1681379545211,
-    "price": 1064.84,
-    "price_to_value": 5.456013523314618,
-    "margin_of_safety_mid": -4.456013523314618,
-    "margin_of_safety_low": -4.573447222829094,
-    "upside_to_mid": -0.8167159968121773,
+    "price": 1049.22,
+    "price_to_value": 5.375979967818793,
+    "margin_of_safety_mid": -4.375979967818793,
+    "margin_of_safety_low": -4.491691047609728,
+    "upside_to_mid": -0.8139874021134547,
     "range_ratio": 1.0435107075728236,
     "method_coverage": 1.0,
     "methods": [
@@ -1913,7 +1913,7 @@
     "model_type": "안정",
     "required_return": 0.1,
     "financial_period": "2025-12-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -1936,7 +1936,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-30",
     "intrinsic_period": "2025-12-31"
    },
@@ -1997,7 +1997,7 @@
     ]
    },
    "r": {
-    "raw": 59.06118738512272,
+    "raw": 58.957746595010654,
     "normalized": 60.0,
     "contribution": 9.0,
     "coverage": 1.0,
@@ -2008,9 +2008,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 39.530149242071815,
-      "value": 33.114,
-      "reason": "PER 33.1배 · 미국 종목군 중앙값 26.3배 대비 1.26배",
+      "score": 39.669596253761355,
+      "value": 32.449,
+      "reason": "PER 32.4배 · 미국 종목군 중앙값 25.9배 대비 1.25배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -2018,9 +2018,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 59.58905742096023,
-      "value": 6.1330992562929065,
-      "reason": "PBR 6.13배 · 중앙값 7.57배 대비 0.81배",
+      "score": 59.10442628601208,
+      "value": 6.009933495423341,
+      "reason": "PBR 6.01배 · 중앙값 7.34배 대비 0.82배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -2029,24 +2029,24 @@
       "weight": 15,
       "status": "valid",
       "score": 90.9090909090909,
-      "value": 1.2639150164064097,
-      "reason": "배당수익률 1.26% · 미국 종목군(무배당 포함) 백분위",
+      "value": 1.2898173088009446,
+      "reason": "배당수익률 1.29% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
    },
    "i": {
-    "raw": 15.689425591324301,
+    "raw": 16.421107412303527,
     "normalized": 40.0,
     "contribution": 16.0,
     "low": 113.4777427837141,
     "high": 144.15563885806787,
     "midpoint": 127.90018181049552,
-    "price": 331.14,
-    "price_to_value": 2.589050268049162,
-    "margin_of_safety_mid": -1.5890502680491618,
-    "margin_of_safety_low": -1.9181052766545155,
-    "upside_to_mid": -0.61375798209067,
+    "price": 324.49,
+    "price_to_value": 2.5370565968450585,
+    "margin_of_safety_mid": -1.5370565968450585,
+    "margin_of_safety_low": -1.8595034765405076,
+    "upside_to_mid": -0.605842454896929,
     "range_ratio": 1.2703428471680576,
     "method_coverage": 1.0,
     "methods": [
@@ -2059,7 +2059,7 @@
     "model_type": "안정",
     "required_return": 0.1,
     "financial_period": "2025-12-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -2082,7 +2082,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-30",
     "intrinsic_period": "2025-12-31"
    },
@@ -2147,7 +2147,7 @@
     ]
    },
    "r": {
-    "raw": 39.1532631823368,
+    "raw": 38.7988013077126,
     "normalized": null,
     "contribution": null,
     "coverage": 1.0,
@@ -2158,9 +2158,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 59.744591305658446,
-      "value": 21.23815789473684,
-      "reason": "PER 21.2배 · 미국 종목군 중앙값 26.3배 대비 0.81배",
+      "score": 59.54934353799848,
+      "value": 20.965263157894736,
+      "reason": "PER 21.0배 · 미국 종목군 중앙값 25.9배 대비 0.81배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -2168,9 +2168,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 8.688141324028265,
-      "value": 18.767143394421016,
-      "reason": "PBR 18.77배 · 중앙값 7.57배 대비 2.48배",
+      "score": 7.868815409730612,
+      "value": 18.525999379799682,
+      "reason": "PBR 18.53배 · 중앙값 7.34배 대비 2.52배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -2179,7 +2179,7 @@
       "weight": 15,
       "status": "valid",
       "score": 45.45454545454545,
-      "value": 0.12874072194948788,
+      "value": 0.13041647794514008,
       "reason": "배당수익률 0.13% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
@@ -2210,7 +2210,7 @@
     "model_type": "경기민감",
     "required_return": 0.1,
     "financial_period": "2025-12-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -2227,7 +2227,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-30",
     "intrinsic_period": "2025-12-31"
    },
@@ -2284,7 +2284,7 @@
     ]
    },
    "r": {
-    "raw": 67.99841483708518,
+    "raw": 67.29946865927585,
     "normalized": 75.0,
     "contribution": 11.25,
     "coverage": 1.0,
@@ -2295,9 +2295,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 76.42654000723373,
-      "value": 14.720772442588727,
-      "reason": "PER 14.7배 · 미국 종목군 중앙값 26.3배 대비 0.56배",
+      "score": 75.77197983532693,
+      "value": 14.67901878914405,
+      "reason": "PER 14.7배 · 미국 종목군 중앙값 25.9배 대비 0.57배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -2305,9 +2305,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 67.55297859312246,
-      "value": 5.148549256216156,
-      "reason": "PBR 5.15배 · 중앙값 7.57배 대비 0.68배",
+      "score": 66.27434027457798,
+      "value": 5.133946031947505,
+      "reason": "PBR 5.13배 · 중앙값 7.34배 대비 0.70배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -2316,24 +2316,24 @@
       "weight": 15,
       "status": "valid",
       "score": 54.54545454545454,
-      "value": 0.2880694912249601,
+      "value": 0.28888888888888886,
       "reason": "배당수익률 0.29% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
    },
    "i": {
-    "raw": 25.70256723890237,
+    "raw": 25.8050132542299,
     "normalized": 75.0,
     "contribution": 30.0,
     "low": 124.59124770706102,
     "high": 165.96793358988245,
     "midpoint": 143.79899834604583,
-    "price": 282.05,
-    "price_to_value": 1.961418391255128,
-    "margin_of_safety_mid": -0.961418391255128,
-    "margin_of_safety_low": -1.263802676277519,
-    "upside_to_mid": -0.49016487024979316,
+    "price": 281.25,
+    "price_to_value": 1.9558550701666537,
+    "margin_of_safety_mid": -0.9558550701666537,
+    "margin_of_safety_low": -1.2573816795002735,
+    "upside_to_mid": -0.48871467254739254,
     "range_ratio": 1.3320994583833554,
     "method_coverage": 1.0,
     "methods": [
@@ -2346,7 +2346,7 @@
     "model_type": "안정",
     "required_return": 0.1,
     "financial_period": "2025-12-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -2369,7 +2369,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-30",
     "intrinsic_period": "2025-12-31"
    },
@@ -2429,7 +2429,7 @@
     ]
    },
    "r": {
-    "raw": 85.44408630337094,
+    "raw": 85.40736534368287,
     "normalized": 100.0,
     "contribution": 15.0,
     "coverage": 1.0,
@@ -2440,9 +2440,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 72.33853440081754,
-      "value": 16.104234527687296,
-      "reason": "PER 16.1배 · 미국 종목군 중앙값 26.3배 대비 0.61배",
+      "score": 72.25040409756618,
+      "value": 15.859934853420196,
+      "reason": "PER 15.9배 · 미국 종목군 중앙값 25.9배 대비 0.61배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -2451,8 +2451,8 @@
       "weight": 20,
       "status": "valid",
       "score": 100.0,
-      "value": 2.356773080963855,
-      "reason": "PBR 2.36배 · 중앙값 7.57배 대비 0.31배",
+      "value": 2.321021062138554,
+      "reason": "PBR 2.32배 · 중앙값 7.34배 대비 0.32배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -2461,24 +2461,24 @@
       "weight": 15,
       "status": "valid",
       "score": 87.87878787878788,
-      "value": 1.1656332690429307,
-      "reason": "배당수익률 1.17% · 미국 종목군(무배당 포함) 백분위",
+      "value": 1.183588186927141,
+      "reason": "배당수익률 1.18% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
    },
    "i": {
-    "raw": 23.61416424038779,
+    "raw": 24.165495306268966,
     "normalized": 70.0,
     "contribution": 28.0,
     "low": 15.789291498433572,
     "high": 35.839342991516396,
     "midpoint": 23.78818684989242,
-    "price": 49.44,
-    "price_to_value": 2.0783425114311975,
-    "margin_of_safety_mid": -1.0783425114311975,
-    "margin_of_safety_low": -2.1312361295568487,
-    "upside_to_mid": -0.5188473533597812,
+    "price": 48.69,
+    "price_to_value": 2.0468142573136126,
+    "margin_of_safety_mid": -1.0468142573136126,
+    "margin_of_safety_low": -2.083735581474979,
+    "upside_to_mid": -0.5114358831404309,
     "range_ratio": 2.269851246654858,
     "method_coverage": 1.0,
     "methods": [
@@ -2491,7 +2491,7 @@
     "model_type": "경기민감",
     "required_return": 0.1,
     "financial_period": "2026-10-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -2514,7 +2514,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-10-31",
     "intrinsic_period": "2026-10-31"
    },
@@ -2574,7 +2574,7 @@
     ]
    },
    "r": {
-    "raw": 33.16793090222891,
+    "raw": 33.267368290323695,
     "normalized": 15.0,
     "contribution": 2.25,
     "coverage": 1.0,
@@ -2585,9 +2585,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 37.78485234716756,
-      "value": 34.40852130325814,
-      "reason": "PER 34.4배 · 미국 종목군 중앙값 26.3배 대비 1.31배",
+      "score": 38.02350207859506,
+      "value": 33.64411027568922,
+      "reason": "PER 33.6배 · 미국 종목군 중앙값 25.9배 대비 1.30배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -2596,8 +2596,8 @@
       "weight": 20,
       "status": "valid",
       "score": 0.0,
-      "value": 27.421823090472508,
-      "reason": "PBR 27.42배 · 중앙값 7.57배 대비 3.62배",
+      "value": 26.812626787566685,
+      "reason": "PBR 26.81배 · 중앙값 7.34배 대비 3.65배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -2606,24 +2606,24 @@
       "weight": 15,
       "status": "valid",
       "score": 69.6969696969697,
-      "value": 0.5913517692732904,
-      "reason": "배당수익률 0.59% · 미국 종목군(무배당 포함) 백분위",
+      "value": 0.6047875774994786,
+      "reason": "배당수익률 0.60% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
    },
    "i": {
-    "raw": 7.821254735089582,
+    "raw": 8.631552851445925,
     "normalized": 25.0,
     "contribution": 10.0,
     "low": 32.71411619702557,
     "high": 55.56191654210709,
     "midpoint": 42.63401217206666,
-    "price": 137.29,
-    "price_to_value": 3.2201989211315865,
-    "margin_of_safety_mid": -2.2201989211315865,
-    "margin_of_safety_low": -3.196659300625785,
-    "upside_to_mid": -0.6894601779294438,
+    "price": 134.24,
+    "price_to_value": 3.1486597943965635,
+    "margin_of_safety_mid": -2.1486597943965635,
+    "margin_of_safety_low": -3.103427376473199,
+    "upside_to_mid": -0.6824045577170244,
     "range_ratio": 1.6984079963364223,
     "method_coverage": 1.0,
     "methods": [
@@ -2636,7 +2636,7 @@
     "model_type": "안정",
     "required_return": 0.1,
     "financial_period": "2026-06-30",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -2659,7 +2659,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-30",
     "intrinsic_period": "2026-06-30"
    },
@@ -2724,7 +2724,7 @@
     ]
    },
    "r": {
-    "raw": 9.29816907559022,
+    "raw": 9.199409960073307,
     "normalized": null,
     "contribution": null,
     "coverage": 1.0,
@@ -2745,9 +2745,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 27.89450722677066,
-      "value": 12.306168700520491,
-      "reason": "PBR 12.31배 · 중앙값 7.57배 대비 1.63배",
+      "score": 27.598229880219925,
+      "value": 12.009230634649873,
+      "reason": "PBR 12.01배 · 중앙값 7.34배 대비 1.64배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -2782,11 +2782,11 @@
     "model_type": "고성장·적자",
     "required_return": 0.1,
     "financial_period": "2026-06-27",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": null
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-26",
     "intrinsic_period": "2026-06-27"
    },
@@ -2843,7 +2843,7 @@
     ]
    },
    "r": {
-    "raw": 43.088374260743485,
+    "raw": 42.98864927627676,
     "normalized": 25.0,
     "contribution": 3.75,
     "coverage": 1.0,
@@ -2854,9 +2854,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 50.179065899346874,
-      "value": 26.20566318926975,
-      "reason": "PER 26.2배 · 미국 종목군 중앙값 26.3배 대비 1.00배",
+      "score": 50.32346731856355,
+      "value": 25.676602086438155,
+      "reason": "PER 25.7배 · 미국 종목군 중앙값 25.9배 대비 0.99배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -2864,9 +2864,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 16.541290408046866,
-      "value": 15.792834543890294,
-      "reason": "PBR 15.79배 · 중앙값 7.57배 대비 2.09배",
+      "score": 16.061613680625847,
+      "value": 15.473996039392963,
+      "reason": "PBR 15.47배 · 중앙값 7.34배 대비 2.11배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -2875,24 +2875,24 @@
       "weight": 15,
       "status": "valid",
       "score": 66.66666666666666,
-      "value": 0.578470538840613,
-      "reason": "배당수익률 0.58% · 미국 종목군(무배당 포함) 백분위",
+      "value": 0.5903898052686365,
+      "reason": "배당수익률 0.59% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
    },
    "i": {
-    "raw": 13.208975419005675,
+    "raw": 13.944583515056806,
     "normalized": 35.0,
     "contribution": 14.0,
     "low": 46.87519509970286,
     "high": 85.75828832646624,
     "midpoint": 63.40296914750661,
-    "price": 175.84,
-    "price_to_value": 2.7733716948004337,
-    "margin_of_safety_mid": -1.7733716948004337,
-    "margin_of_safety_low": -2.7512377202055562,
-    "upside_to_mid": -0.6394280644477559,
+    "price": 172.29,
+    "price_to_value": 2.7173806261212845,
+    "margin_of_safety_mid": -1.7173806261212845,
+    "margin_of_safety_low": -2.6755047020826614,
+    "upside_to_mid": -0.6319985539061663,
     "range_ratio": 1.8295025363427206,
     "method_coverage": 1.0,
     "methods": [
@@ -2905,7 +2905,7 @@
     "model_type": "안정",
     "required_return": 0.1,
     "financial_period": "2026-06-28",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -2928,7 +2928,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-27",
     "intrinsic_period": "2026-06-28"
    },
@@ -2989,7 +2989,7 @@
     ]
    },
    "r": {
-    "raw": 55.53815032542968,
+    "raw": 54.84210781881495,
     "normalized": 50.0,
     "contribution": 7.5,
     "coverage": 1.0,
@@ -3000,9 +3000,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 54.08299759236266,
-      "value": 24.051500682128243,
-      "reason": "PER 24.1배 · 미국 종목군 중앙값 26.3배 대비 0.91배",
+      "score": 53.43230898204866,
+      "value": 23.981241473397,
+      "reason": "PER 24.0배 · 미국 종목군 중앙값 25.9배 대비 0.93배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -3010,9 +3010,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 55.828885804017546,
-      "value": 6.661333071450075,
-      "reason": "PBR 6.66배 · 중앙값 7.57배 대비 0.88배",
+      "score": 54.55411904706585,
+      "value": 6.641873994992401,
+      "reason": "PBR 6.64배 · 중앙값 7.34배 대비 0.90배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -3021,24 +3021,24 @@
       "weight": 15,
       "status": "valid",
       "score": 57.57575757575758,
-      "value": 0.29342162333396765,
+      "value": 0.29428127737243565,
       "reason": "배당수익률 0.29% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
    },
    "i": {
-    "raw": 21.65289647061037,
+    "raw": 21.758410625909804,
     "normalized": 60.0,
     "contribution": 24.0,
     "low": 266.77759928355755,
     "high": 387.0763650260609,
     "midpoint": 321.3460804196288,
-    "price": 705.19,
-    "price_to_value": 2.194487634886132,
-    "margin_of_safety_mid": -1.1944876348861322,
-    "margin_of_safety_low": -1.6433628681486656,
-    "upside_to_mid": -0.544312766177018,
+    "price": 703.13,
+    "price_to_value": 2.188077100806146,
+    "margin_of_safety_mid": -1.188077100806146,
+    "margin_of_safety_low": -1.6356410803916264,
+    "upside_to_mid": -0.5429777133394553,
     "range_ratio": 1.450932784707452,
     "method_coverage": 1.0,
     "methods": [
@@ -3051,7 +3051,7 @@
     "model_type": "경기민감",
     "required_return": 0.1,
     "financial_period": "2025-12-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -3074,7 +3074,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-30",
     "intrinsic_period": "2025-12-31"
    },
@@ -3139,7 +3139,7 @@
     ]
    },
    "r": {
-    "raw": 30.149202646588776,
+    "raw": 29.91411730201606,
     "normalized": null,
     "contribution": null,
     "coverage": 1.0,
@@ -3151,8 +3151,8 @@
       "weight": 25,
       "status": "valid",
       "score": 0.0,
-      "value": 100.61146496815289,
-      "reason": "PER 100.6배 · 미국 종목군 중앙값 26.3배 대비 3.82배",
+      "value": 99.07006369426752,
+      "reason": "PER 99.1배 · 미국 종목군 중앙값 25.9배 대비 3.83배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -3160,9 +3160,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 51.811244303402695,
-      "value": 7.276108931456266,
-      "reason": "PBR 7.28배 · 중앙값 7.57배 대비 0.96배",
+      "score": 51.105988269684545,
+      "value": 7.164636510500808,
+      "reason": "PBR 7.16배 · 중앙값 7.34배 대비 0.98배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -3171,7 +3171,7 @@
       "weight": 15,
       "status": "valid",
       "score": 51.515151515151516,
-      "value": 0.1478512847043946,
+      "value": 0.1501516582995125,
       "reason": "배당수익률 0.15% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
@@ -3197,11 +3197,11 @@
     "model_type": "고성장·적자",
     "required_return": 0.1,
     "financial_period": "2026-01-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": null
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-10-31",
     "intrinsic_period": "2026-01-31"
    },
@@ -3258,7 +3258,7 @@
     ]
    },
    "r": {
-    "raw": 60.91356534243723,
+    "raw": 60.478504941421015,
     "normalized": 65.0,
     "contribution": 9.75,
     "coverage": 1.0,
@@ -3269,9 +3269,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 53.92676958793183,
-      "value": 24.134203655352483,
-      "reason": "PER 24.1배 · 미국 종목군 중앙값 26.3배 대비 0.92배",
+      "score": 53.62405711841585,
+      "value": 23.880417754569194,
+      "reason": "PER 23.9배 · 미국 종목군 중앙값 25.9배 대비 0.92배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -3279,9 +3279,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 51.695870406033286,
-      "value": 7.294577438684149,
-      "reason": "PBR 7.29배 · 중앙값 7.57배 대비 0.96배",
+      "score": 50.7690797898796,
+      "value": 7.217870498917385,
+      "reason": "PBR 7.22배 · 중앙값 7.34배 대비 0.98배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -3290,24 +3290,24 @@
       "weight": 15,
       "status": "valid",
       "score": 84.84848484848484,
-      "value": 0.7705050635793954,
-      "reason": "배당수익률 0.77% · 미국 종목군(무배당 포함) 백분위",
+      "value": 0.7786935016389085,
+      "reason": "배당수익률 0.78% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
    },
    "i": {
-    "raw": 27.67992942770683,
+    "raw": 28.06120815016152,
     "normalized": 80.0,
     "contribution": 32.0,
     "low": 201.68263672544504,
     "high": 307.19499289351666,
     "midpoint": 248.90941355364362,
-    "price": 462.17,
-    "price_to_value": 1.8567799160412053,
-    "margin_of_safety_mid": -0.8567799160412053,
-    "margin_of_safety_low": -1.2915705957829284,
-    "upside_to_mid": -0.4614332095254049,
+    "price": 457.31,
+    "price_to_value": 1.8372547404738593,
+    "margin_of_safety_mid": -0.8372547404738593,
+    "margin_of_safety_low": -1.2674733305006622,
+    "upside_to_mid": -0.4557096640055026,
     "range_ratio": 1.523160336859875,
     "method_coverage": 1.0,
     "methods": [
@@ -3320,7 +3320,7 @@
     "model_type": "경기민감",
     "required_return": 0.1,
     "financial_period": "2026-06-30",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -3343,7 +3343,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-30",
     "intrinsic_period": "2026-06-30"
    },
@@ -3404,7 +3404,7 @@
     ]
    },
    "r": {
-    "raw": 76.81494809197115,
+    "raw": 76.74610916367838,
     "normalized": 95.0,
     "contribution": 14.25,
     "coverage": 1.0,
@@ -3416,8 +3416,8 @@
       "weight": 25,
       "status": "valid",
       "score": 100.0,
-      "value": 6.2948070681572315,
-      "reason": "PER 6.3배 · 미국 종목군 중앙값 26.3배 대비 0.24배",
+      "value": 6.130815001803102,
+      "reason": "PER 6.1배 · 미국 종목군 중앙값 25.9배 대비 0.24배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -3425,9 +3425,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 75.89938973045886,
-      "value": 4.285878636268343,
-      "reason": "PBR 4.29배 · 중앙값 7.57배 대비 0.57배",
+      "score": 75.69287294558063,
+      "value": 4.174223094471029,
+      "reason": "PBR 4.17배 · 중앙값 7.34배 대비 0.57배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -3436,24 +3436,24 @@
       "weight": 15,
       "status": "valid",
       "score": 39.39393939393939,
-      "value": 0.07726937750241827,
+      "value": 0.07933624216540223,
       "reason": "배당수익률 0.08% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
    },
    "i": {
-    "raw": 38.757999874790684,
+    "raw": 39.710082103656546,
     "normalized": 90.0,
     "contribution": 36.0,
     "low": 232.83586948352627,
     "high": 1122.5361689945487,
     "midpoint": 511.2403396980253,
-    "price": 698.22,
-    "price_to_value": 1.3657372976718114,
-    "margin_of_safety_mid": -0.3657372976718114,
-    "margin_of_safety_low": -1.9987647588354118,
-    "upside_to_mid": -0.2677947642605121,
+    "price": 680.03,
+    "price_to_value": 1.3301571632662512,
+    "margin_of_safety_mid": -0.3301571632662512,
+    "margin_of_safety_low": -1.9206410571894885,
+    "upside_to_mid": -0.24820913827621527,
     "range_ratio": 4.821147924864605,
     "method_coverage": 1.0,
     "methods": [
@@ -3466,7 +3466,7 @@
     "model_type": "경기민감",
     "required_return": 0.1,
     "financial_period": "2026-09-03",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -3489,7 +3489,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-12-03",
     "intrinsic_period": "2026-09-03"
    },
@@ -3550,7 +3550,7 @@
     ]
    },
    "r": {
-    "raw": 50.29337536706012,
+    "raw": 49.95508206126255,
     "normalized": 40.0,
     "contribution": 6.0,
     "coverage": 1.0,
@@ -3561,9 +3561,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 76.55303676974977,
-      "value": 14.679914070891513,
-      "reason": "PER 14.7배 · 미국 종목군 중앙값 26.3배 대비 0.56배",
+      "score": 76.37934709385866,
+      "value": 14.484425349087001,
+      "reason": "PER 14.5배 · 미국 종목군 중앙값 25.9배 대비 0.56배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -3571,9 +3571,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 27.91610286626588,
-      "value": 12.300330750826875,
-      "reason": "PBR 12.30배 · 중앙값 7.57배 대비 1.62배",
+      "score": 27.118335043737062,
+      "value": 12.136530341325853,
+      "reason": "PBR 12.14배 · 중앙값 7.34배 대비 1.65배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -3582,24 +3582,24 @@
       "weight": 15,
       "status": "valid",
       "score": 36.36363636363637,
-      "value": 0.02969439769761714,
+      "value": 0.03009516747002843,
       "reason": "배당수익률 0.03% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
    },
    "i": {
-    "raw": 32.34654555364554,
+    "raw": 32.83007242091708,
     "normalized": 85.0,
     "contribution": 34.0,
     "low": 62.59258599039691,
     "high": 112.12073832296727,
     "midpoint": 83.77306819489853,
-    "price": 136.67,
-    "price_to_value": 1.6314312337472998,
-    "margin_of_safety_mid": -0.6314312337472998,
-    "margin_of_safety_low": -1.183485437412159,
-    "upside_to_mid": -0.3870412804939011,
+    "price": 134.85,
+    "price_to_value": 1.6097058745212804,
+    "margin_of_safety_mid": -0.6097058745212804,
+    "margin_of_safety_low": -1.154408511268235,
+    "upside_to_mid": -0.37876849688618075,
     "range_ratio": 1.7912782568237247,
     "method_coverage": 1.0,
     "methods": [
@@ -3612,7 +3612,7 @@
     "model_type": "경기민감",
     "required_return": 0.1,
     "financial_period": "2026-01-25",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -3635,7 +3635,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-10-25",
     "intrinsic_period": "2026-01-25"
    },
@@ -3695,7 +3695,7 @@
     ]
    },
    "r": {
-    "raw": 75.09806922225935,
+    "raw": 75.02605619967282,
     "normalized": 90.0,
     "contribution": 13.5,
     "coverage": 1.0,
@@ -3706,9 +3706,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 63.9704372411936,
-      "value": 19.35494880546075,
-      "reason": "PER 19.4배 · 미국 종목군 중앙값 26.3배 대비 0.74배",
+      "score": 64.15178794291718,
+      "value": 18.948805460750854,
+      "reason": "PER 18.9배 · 미국 종목군 중앙값 25.9배 대비 0.73배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -3716,9 +3716,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 74.87661566074064,
-      "value": 4.383284036929894,
-      "reason": "PBR 4.38배 · 중앙값 7.57배 대비 0.58배",
+      "score": 74.43388821582651,
+      "value": 4.291305408752385,
+      "reason": "PBR 4.29배 · 중앙값 7.34배 대비 0.58배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -3727,24 +3727,24 @@
       "weight": 15,
       "status": "valid",
       "score": 93.93939393939394,
-      "value": 1.6252144823875005,
-      "reason": "배당수익률 1.63% · 미국 종목군(무배당 포함) 백분위",
+      "value": 1.6600488706087027,
+      "reason": "배당수익률 1.66% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
    },
    "i": {
-    "raw": 42.27215435383877,
+    "raw": 43.037044063490896,
     "normalized": 95.0,
     "contribution": 38.0,
     "low": 72.24051362902851,
     "high": 116.00945684819173,
     "midpoint": 91.5455228208239,
-    "price": 113.42,
-    "price_to_value": 1.238946444404382,
-    "margin_of_safety_mid": -0.23894644440438206,
-    "margin_of_safety_low": -0.5700331337957747,
-    "upside_to_mid": -0.19286260958540025,
+    "price": 111.04,
+    "price_to_value": 1.2129484498912237,
+    "margin_of_safety_mid": -0.21294844989122375,
+    "margin_of_safety_low": -0.5370876316053854,
+    "upside_to_mid": -0.17556265471160037,
     "range_ratio": 1.6058780734025053,
     "method_coverage": 0.7,
     "methods": [
@@ -3758,7 +3758,7 @@
     "model_type": "안정",
     "required_return": 0.1,
     "financial_period": "2026-05-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -3775,7 +3775,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-11-30",
     "intrinsic_period": "2026-05-31"
    },
@@ -3848,8 +3848,8 @@
       "weight": 25,
       "status": "valid",
       "score": 100.0,
-      "value": 5.488421052631579,
-      "reason": "PER 5.5배 · 미국 종목군 중앙값 26.3배 대비 0.21배",
+      "value": 5.3999999999999995,
+      "reason": "PER 5.4배 · 미국 종목군 중앙값 25.9배 대비 0.21배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -3858,8 +3858,8 @@
       "weight": 20,
       "status": "valid",
       "score": 100.0,
-      "value": 1.0695407958617758,
-      "reason": "PBR 1.07배 · 중앙값 7.57배 대비 0.14배",
+      "value": 1.0523099890239567,
+      "reason": "PBR 1.05배 · 중앙값 7.34배 대비 0.14배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -3875,17 +3875,17 @@
     ]
    },
    "i": {
-    "raw": 70.81193025345542,
+    "raw": 71.98351810551242,
     "normalized": 100.0,
     "contribution": 40.0,
     "low": 24.45481233329208,
     "high": 49.49010086139207,
     "midpoint": 34.788951247789,
-    "price": 26.07,
-    "price_to_value": 0.7493758525318256,
-    "margin_of_safety_mid": 0.2506241474681744,
-    "margin_of_safety_low": -0.06604784549947462,
-    "upside_to_mid": 0.33444385300303026,
+    "price": 25.65,
+    "price_to_value": 0.737303053987009,
+    "margin_of_safety_mid": 0.262696946012991,
+    "margin_of_safety_low": -0.04887331173998932,
+    "upside_to_mid": 0.3562943956253022,
     "range_ratio": 2.023736685724538,
     "method_coverage": 1.0,
     "methods": [
@@ -3898,7 +3898,7 @@
     "model_type": "안정",
     "required_return": 0.1,
     "financial_period": "2026-06-30",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -3921,7 +3921,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-30",
     "intrinsic_period": "2026-06-30"
    },
@@ -3984,7 +3984,7 @@
     ]
    },
    "r": {
-    "raw": 63.54493741441899,
+    "raw": 63.39461277324247,
     "normalized": null,
     "contribution": null,
     "coverage": 1.0,
@@ -3996,8 +3996,8 @@
       "weight": 25,
       "status": "valid",
       "score": 100.0,
-      "value": 5.448610779396544,
-      "reason": "PER 5.4배 · 미국 종목군 중앙값 26.3배 대비 0.21배",
+      "value": 5.335244009234932,
+      "reason": "PER 5.3배 · 미국 종목군 중앙값 25.9배 대비 0.21배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -4005,9 +4005,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 65.63481224325696,
-      "value": 5.370179850336385,
-      "reason": "PBR 5.37배 · 중앙값 7.57배 대비 0.71배",
+      "score": 65.18383831972741,
+      "value": 5.258444956898643,
+      "reason": "PBR 5.26배 · 중앙값 7.34배 대비 0.72배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -4047,7 +4047,7 @@
     "model_type": "경기민감",
     "required_return": 0.1,
     "financial_period": "2026-07-03",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -4058,7 +4058,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-10-02",
     "intrinsic_period": "2026-07-03"
    },
@@ -4144,9 +4144,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 34.4451492688028,
-      "value": 10.65648194243302,
-      "reason": "PBR 10.66배 · 중앙값 7.57배 대비 1.41배",
+      "score": 32.63513901324734,
+      "value": 10.7510493980811,
+      "reason": "PBR 10.75배 · 중앙값 7.34배 대비 1.46배",
       "effective_weight": 1.0
      },
      {
@@ -4185,7 +4185,7 @@
     "method_detail": null
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": null,
     "intrinsic_period": null
    },
@@ -4242,7 +4242,7 @@
     ]
    },
    "r": {
-    "raw": 32.37547107280525,
+    "raw": 32.25791896126001,
     "normalized": 10.0,
     "contribution": 1.5,
     "coverage": 1.0,
@@ -4253,9 +4253,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 41.337494211096235,
-      "value": 31.824763903462753,
-      "reason": "PER 31.8배 · 미국 종목군 중앙값 26.3배 대비 1.21배",
+      "score": 41.05536914338767,
+      "value": 31.47586568730325,
+      "reason": "PER 31.5배 · 미국 종목군 중앙값 25.9배 대비 1.22배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -4264,8 +4264,8 @@
       "weight": 20,
       "status": "valid",
       "score": 0.0,
-      "value": 40.32643425925862,
-      "reason": "PBR 40.33배 · 중앙값 7.57배 대비 5.33배",
+      "value": 39.88433134154938,
+      "reason": "PBR 39.88배 · 중앙값 7.34배 대비 5.43배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -4274,24 +4274,24 @@
       "weight": 15,
       "status": "valid",
       "score": 60.60606060606061,
-      "value": 0.4553054585344522,
+      "value": 0.46035234950382214,
       "reason": "배당수익률 0.46% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
    },
    "i": {
-    "raw": 0.7573864148032925,
+    "raw": 1.1549802671839942,
     "normalized": 20.0,
     "contribution": 8.0,
     "low": 89.49311080530778,
     "high": 267.9823977818364,
     "midpoint": 154.86309572833017,
-    "price": 606.58,
-    "price_to_value": 3.9168789513551885,
-    "margin_of_safety_mid": -2.9168789513551885,
-    "margin_of_safety_low": -5.7779518953097355,
-    "upside_to_mid": -0.7446946887000393,
+    "price": 599.93,
+    "price_to_value": 3.8739377976301856,
+    "margin_of_safety_mid": -2.8739377976301856,
+    "margin_of_safety_low": -5.703644499576592,
+    "upside_to_mid": -0.7418647246706613,
     "range_ratio": 2.9944472302994587,
     "method_coverage": 0.7,
     "methods": [
@@ -4305,7 +4305,7 @@
     "model_type": "경기민감",
     "required_return": 0.1,
     "financial_period": "2026-07-03",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -4322,7 +4322,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-10-02",
     "intrinsic_period": "2026-07-03"
    },
@@ -4387,7 +4387,7 @@
     ]
    },
    "r": {
-    "raw": 4.257663807852258,
+    "raw": 3.6927543164478065,
     "normalized": null,
     "contribution": null,
     "coverage": 1.0,
@@ -4399,8 +4399,8 @@
       "weight": 25,
       "status": "valid",
       "score": 0.0,
-      "value": 425.86813186813185,
-      "reason": "PER 425.9배 · 미국 종목군 중앙값 26.3배 대비 16.19배",
+      "value": 428.56043956043953,
+      "reason": "PER 428.6배 · 미국 종목군 중앙값 25.9배 대비 16.57배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -4408,9 +4408,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 12.772991423556773,
-      "value": 17.15610897638948,
-      "reason": "PBR 17.16배 · 중앙값 7.57배 대비 2.27배",
+      "score": 11.07826294934342,
+      "value": 17.264568663111245,
+      "reason": "PBR 17.26배 · 중앙값 7.34배 대비 2.35배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -4445,11 +4445,11 @@
     "model_type": "고성장·적자",
     "required_return": 0.1,
     "financial_period": "2025-12-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": null
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-30",
     "intrinsic_period": "2025-12-31"
    },
@@ -4510,7 +4510,7 @@
     ]
    },
    "r": {
-    "raw": 35.60888541068575,
+    "raw": 35.6646798166057,
     "normalized": null,
     "contribution": null,
     "coverage": 1.0,
@@ -4521,9 +4521,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 38.65990691530974,
-      "value": 33.75327102803739,
-      "reason": "PER 33.8배 · 미국 종목군 중앙값 26.3배 대비 1.28배",
+      "score": 39.011667521708645,
+      "value": 32.921495327102804,
+      "reason": "PER 32.9배 · 미국 종목군 중앙값 25.9배 대비 1.27배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -4531,9 +4531,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 26.68359076973827,
-      "value": 12.637988154158489,
-      "reason": "PBR 12.64배 · 중앙값 7.57배 대비 1.67배",
+      "score": 26.41127322949948,
+      "value": 12.326552517399127,
+      "reason": "PBR 12.33배 · 중앙값 7.34배 대비 1.68배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -4542,7 +4542,7 @@
       "weight": 15,
       "status": "valid",
       "score": 42.42424242424242,
-      "value": 0.09578019108953537,
+      "value": 0.09820011870180151,
       "reason": "배당수익률 0.10% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
@@ -4568,11 +4568,11 @@
     "model_type": "고성장·적자",
     "required_return": 0.1,
     "financial_period": "2025-12-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": null
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-30",
     "intrinsic_period": "2025-12-31"
    },
@@ -4633,7 +4633,7 @@
     ]
    },
    "r": {
-    "raw": 62.1922329231127,
+    "raw": 62.3190595775424,
     "normalized": null,
     "contribution": null,
     "coverage": 1.0,
@@ -4644,9 +4644,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 64.2697666493656,
-      "value": 19.228070175438596,
-      "reason": "PER 19.2배 · 미국 종목군 중앙값 26.3배 대비 0.73배",
+      "score": 64.71623692044417,
+      "value": 18.715249662618085,
+      "reason": "PER 18.7배 · 미국 종목군 중앙값 25.9배 대비 0.72배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -4654,9 +4654,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 49.42130863944929,
-      "value": 7.668403811265461,
-      "reason": "PBR 7.67배 · 중앙값 7.57배 대비 1.01배",
+      "score": 49.243700763890175,
+      "value": 7.463884338477641,
+      "reason": "PBR 7.46배 · 중앙값 7.34배 대비 1.02배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -4665,8 +4665,8 @@
       "weight": 15,
       "status": "valid",
       "score": 75.75757575757575,
-      "value": 0.6327941938912978,
-      "reason": "배당수익률 0.63% · 미국 종목군(무배당 포함) 백분위",
+      "value": 0.6501335213847137,
+      "reason": "배당수익률 0.65% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
@@ -4691,11 +4691,11 @@
     "model_type": "고성장·적자",
     "required_return": 0.1,
     "financial_period": "2025-12-31",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": null
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-09-30",
     "intrinsic_period": "2025-12-31"
    },
@@ -4752,7 +4752,7 @@
     ]
    },
    "r": {
-    "raw": 52.595841286425106,
+    "raw": 52.46127751461491,
     "normalized": 45.0,
     "contribution": 6.75,
     "coverage": 1.0,
@@ -4763,9 +4763,9 @@
       "label": "PER(최근 4분기)",
       "weight": 25,
       "status": "valid",
-      "score": 79.85018888979857,
-      "value": 13.654024767801857,
-      "reason": "PER 13.7배 · 미국 종목군 중앙값 26.3배 대비 0.52배",
+      "score": 79.94813859255729,
+      "value": 13.39202786377709,
+      "reason": "PER 13.4배 · 미국 종목군 중앙값 25.9배 대비 0.52배",
       "effective_weight": 0.4166666666666667
      },
      {
@@ -4773,9 +4773,9 @@
       "label": "PBR",
       "weight": 20,
       "status": "valid",
-      "score": 21.611151383390748,
-      "value": 14.128020514396663,
-      "reason": "PBR 14.13배 · 중앙값 7.57배 대비 1.87배",
+      "score": 21.08502293951176,
+      "value": 13.856928459290756,
+      "reason": "PBR 13.86배 · 중앙값 7.34배 대비 1.89배",
       "effective_weight": 0.3333333333333333
      },
      {
@@ -4784,24 +4784,24 @@
       "weight": 15,
       "status": "valid",
       "score": 48.484848484848484,
-      "value": 0.1317495764515342,
+      "value": 0.13432707864074642,
       "reason": "배당수익률 0.13% · 미국 종목군(무배당 포함) 백분위",
       "effective_weight": 0.25
      }
     ]
    },
    "i": {
-    "raw": 19.83262565919287,
+    "raw": 20.531421640903996,
     "normalized": 50.0,
     "contribution": 20.0,
     "low": 84.47294702955628,
     "high": 276.62153065199425,
     "midpoint": 152.86280092292137,
-    "price": 352.82,
-    "price_to_value": 2.3080827897292284,
-    "margin_of_safety_mid": -1.3080827897292284,
-    "margin_of_safety_low": -3.1767218074746655,
-    "upside_to_mid": -0.5667399781108742,
+    "price": 346.05,
+    "price_to_value": 2.263794709443341,
+    "margin_of_safety_mid": -1.2637947094433408,
+    "margin_of_safety_low": -3.0965778058970805,
+    "upside_to_mid": -0.5582638320389499,
     "range_ratio": 3.2746759806451053,
     "method_coverage": 0.7,
     "methods": [
@@ -4815,7 +4815,7 @@
     "model_type": "경기민감",
     "required_return": 0.1,
     "financial_period": "2026-07-03",
-    "calc_date": "2026-12-31",
+    "calc_date": "2027-01-01",
     "method_detail": [
      {
       "name": "DCF",
@@ -4832,7 +4832,7 @@
     ]
    },
    "source_dates": {
-    "price": "2026-12-30",
+    "price": "2026-12-31",
     "financial": "2026-10-02",
     "intrinsic_period": "2026-07-03"
    },
