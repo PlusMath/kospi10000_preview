@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "\u0027결로·설비 정지 원천 차단\u0027…한미반도체, 초정밀 절단 장비 中 특허 뚫...",
-                           "link":  "https://www.theguru.co.kr/news/article.html?no=110436",
-                           "source":  "theguru.co.kr",
-                           "time":  "12-01 13:56"
-                       },
-                       {
-                           "title":  "한미반도체 17만6600원…7공장 투자 약 446억원으로 증액",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242135",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-01 13:28"
-                       },
-                       {
-                           "title":  "HBM 관련주 강세… SK하이닉스·한미반도체 등 AI 메모리 공급망 확대 박...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509935",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-01 11:00"
-                       },
-                       {
-                           "title":  "한미반도체 16만7900원 마감…4.16% 상승",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=414236",
-                           "source":  "vegannews.co.kr",
-                           "time":  "12-01 05:20"
-                       },
-                       {
-                           "title":  "LG엔솔 공매도 비중 23%…한미반도체 302억원",
-                           "link":  "http://www.kjdaily.com/article.php?aid=1796051209693993276",
-                           "source":  "kjdaily.com",
-                           "time":  "12-01 00:08"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "곽동신 한미반도체 회장, 자사주 100억 추가 매입",
@@ -421,16 +389,30 @@
                    ],
     "2026-12-30":  [
                        {
-                           "title":  "HBM 호황은 계속된다…한미반도체·리노공업에 쏠리는 시선",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519277",
+                           "title":  "`AI 수혜` 한미반도체, 임직원에 733억 규모 자사주 지급",
+                           "link":  "https://www.edaily.co.kr/News/Read?newsId=05703926645683768\u0026mediaCodeNo=257\u0026utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=news_syndication\u0026utm_content=original_article",
+                           "source":  "이데일리",
+                           "time":  "12-30 21:07"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "AI 반도체 국산화 속도 내는 중국…한미반도체·원익IPS 영향은?",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519721",
                            "source":  "pinpointnews.co.kr",
-                           "time":  "12-30 15:34"
+                           "time":  "12-31 15:24"
                        },
                        {
-                           "title":  "[반도체 정산③] 마이크론 HBM 완판·한미반도체 반등…TC본더로 묶인 \u0027...",
-                           "link":  "https://www.econovill.com/news/articleView.html?idxno=762787",
-                           "source":  "econovill.com",
-                           "time":  "12-30 13:06"
+                           "title":  "대기업만 성과급 잔치?…한미반도체, 1인당 1.3억 주식 성과급",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309744",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-31 10:08"
+                       },
+                       {
+                           "title":  "금리 인하 기대 살아나면 성장주 반등…한미반도체·이수페타시스에 시...",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519456",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-31 07:20"
                        }
                    ]
 }

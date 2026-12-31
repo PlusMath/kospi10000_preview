@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "현대백화점, 서울시와 협력해 업사이클 머플러 2000개 기부",
-                           "link":  "http://www.biztribune.co.kr/news/articleView.html?idxno=363541",
-                           "source":  "biztribune.co.kr",
-                           "time":  "12-01 15:28"
-                       },
-                       {
-                           "title":  "[위클리오늘] 쿠팡, 현대백화점(12.01)",
-                           "link":  "http://www.weeklytoday.com/news/articleView.html?idxno=804143",
-                           "source":  "weeklytoday.com",
-                           "time":  "12-01 14:48"
-                       },
-                       {
-                           "title":  "현대백화점, 자원순환 ESG 실천…폐패딩 6000벌 재활용",
-                           "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1430895",
-                           "source":  "daily.hankooki.com",
-                           "time":  "12-01 14:28"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "아웃백, 현대백화점 킨텍스점에 신규 매장 오픈",
@@ -431,6 +411,32 @@
                            "link":  "https://www.nbntv.co.kr/news/articleView.html?idxno=4029973",
                            "source":  "nbntv.co.kr",
                            "time":  "12-30 14:16"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "런던베이글뮤지엄 충청권 첫 상륙…현대백화점 충청점 입점",
+                           "link":  "https://www.jbnews.com/news/articleView.html?idxno=1519197",
+                           "source":  "jbnews.com",
+                           "time":  "12-31 15:22"
+                       },
+                       {
+                           "title":  "CJ·현대백화점그룹, 경영체제 재편…2027년 청사진",
+                           "link":  "http://www.srtimes.kr/news/articleView.html?idxno=221789",
+                           "source":  "srtimes.kr",
+                           "time":  "12-31 14:02"
+                       },
+                       {
+                           "title":  "현대백화점, 1월 2일부터 신년 첫 할인 행사 \u0027더 세일\u0027 진행",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248788",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-31 10:40"
+                       },
+                       {
+                           "title":  "[新회계제도 시대 개막] 현대백화점, 영업손익 계산서에 커질 지누스 존...",
+                           "link":  "https://dealsite.co.kr/articles/175385",
+                           "source":  "dealsite.co.kr",
+                           "time":  "12-31 07:02"
                        }
                    ]
 }

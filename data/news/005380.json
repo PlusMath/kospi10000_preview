@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "롯데이노베이트 EVSIS, 현대차그룹과 충전 기술 협력…글로벌 시장 공략...",
-                           "link":  "https://www.etnews.com/20261201000394",
-                           "source":  "etnews.com",
-                           "time":  "12-01 15:59"
-                       },
-                       {
-                           "title":  "아직 만들지도 않은 신차를 운전한다?... 현대차 연구원들이 일하는 방...",
-                           "link":  "https://www.insight.co.kr/news/584355",
-                           "source":  "insight.co.kr",
-                           "time":  "12-01 15:58"
-                       },
-                       {
-                           "title":  "노벨리스, 현대차 \u0027스터디카 2.0\u0027에 재생 원료 75% 알루미늄 공급",
-                           "link":  "https://www.datanet.co.kr/news/articleView.html?idxno=300740",
-                           "source":  "datanet.co.kr",
-                           "time":  "12-01 15:52"
-                       },
-                       {
-                           "title":  "\"전기차 팔면 손해?\"…국내생산세액공제, 현대차·기아 해결책 될까",
-                           "link":  "https://news.tf.co.kr/read/economy/2395621.htm",
-                           "source":  "tf.co.kr",
-                           "time":  "12-01 15:49"
-                       },
-                       {
-                           "title":  "\u0027삼성·SK·현대차·LG 4대그룹\u0027 인사 코드...\"기술인재 앞으로, 미래사...",
-                           "link":  "http://www.opinionnews.co.kr/news/articleView.html?idxno=147747",
-                           "source":  "opinionnews.co.kr",
-                           "time":  "12-01 15:48"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "현대차그룹, \u0027한·미 비즈니스 얼라이언스 어워드\u0027 수상…경제협력 기여...",
@@ -851,6 +819,38 @@
                            "link":  "http://www.finomy.com/news/articleView.html?idxno=271297",
                            "source":  "finomy.com",
                            "time":  "12-30 15:26"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "가상의 차로 품질 검증…현대차 포티투닷 \u0027메타 SDV\u0027 적용 확대",
+                           "link":  "https://www.edaily.co.kr/News/Read?newsId=02994646645684096\u0026mediaCodeNo=257\u0026utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=news_syndication\u0026utm_content=original_article",
+                           "source":  "이데일리",
+                           "time":  "12-31 14:44"
+                       },
+                       {
+                           "title":  "[단독] 현대차 \u0027中 부품 국산 둔갑\u0027 의혹…협력사 경영진도 피고발",
+                           "link":  "https://www.fnnews.com/news/202612311237294186",
+                           "source":  "파이낸셜뉴스",
+                           "time":  "12-31 14:15"
+                       },
+                       {
+                           "title":  "내연기관 시대 끝?···현대차·기아 전동화 전략에 남은 \u0027엔진의 가치...",
+                           "link":  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262900",
+                           "source":  "womaneconomy.co.kr",
+                           "time":  "12-31 15:30"
+                       },
+                       {
+                           "title":  "美 테네시주, 현대차·기아 제소…엔진 화재 고지 미흡 주장",
+                           "link":  "https://www.mydaily.co.kr/page/view/2026123111594206024",
+                           "source":  "mydaily.co.kr",
+                           "time":  "12-31 15:24"
+                       },
+                       {
+                           "title":  "기아, 51년 만에 안방 1위…브리사 이후 처음으로 현대차 넘었다",
+                           "link":  "https://www.todayeconomic.com/news/article.html?no=33539",
+                           "source":  "todayeconomic.com",
+                           "time":  "12-31 15:16"
                        }
                    ]
 }

@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "[유통 레이더] CJ프레시웨이·롯데렌탈·현대L\u0026C, 수요 공략… 급식 협업...",
-                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=203862",
-                           "source":  "thevaluenews.co.kr",
-                           "time":  "12-01 16:20"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "[더벨][이슈 \u0026 보드] 롯데렌탈, 특별위 결의 따라 이사회서 상폐 찬성",
@@ -195,6 +187,14 @@
                            "link":  "https://www.fnnews.com/news/202612301505087494",
                            "source":  "파이낸셜뉴스",
                            "time":  "12-30 15:18"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "[2026 재계 결산⑥] 롯데렌탈 1조3105억에 판 롯데…쇼핑 살아나고 케미...",
+                           "link":  "https://thetracker.co.kr/View.aspx?No=4381245",
+                           "source":  "thetracker.co.kr",
+                           "time":  "12-31 14:37"
                        }
                    ]
 }

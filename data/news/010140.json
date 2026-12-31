@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "삼성중공업, 선박 2척 5,354억에 수주",
-                           "link":  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005974421",
-                           "source":  "mbnmoney.mbn.co.kr",
-                           "time":  "12-01 15:58"
-                       },
-                       {
-                           "title":  "한화오션·삼성중공업, \u0027신용등급 A\u0027 안착…재무 전략은 \u0027각각\u0027",
-                           "link":  "https://www.topdaily.kr/articles/113232",
-                           "source":  "topdaily.kr",
-                           "time":  "12-01 15:46"
-                       },
-                       {
-                           "title":  "[산업 브리핑] LS일렉트릭·가온전선·삼성중공업·대한조선",
-                           "link":  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92096",
-                           "source":  "niceeconomy.co.kr",
-                           "time":  "12-01 14:32"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "한기평도 삼성중공업 신용등급 상향…\"실적 호조 지속\"",
@@ -459,6 +439,26 @@
                            "link":  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726509",
                            "source":  "newsfreezone.co.kr",
                            "time":  "12-30 08:54"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "삼성중공업, 1만6,000원 문턱서 연말 마감",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248939",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-31 14:58"
+                       },
+                       {
+                           "title":  "[뉴스 앤 데이터] \u003c2\u003e조선 빅4 독립이사 15명 중 10명 박사…삼성중공업...",
+                           "link":  "https://www.seoultimes.news/news/article.html?no=2000103775",
+                           "source":  "seoultimes.news",
+                           "time":  "12-31 08:00"
+                       },
+                       {
+                           "title":  "한화오션 맹추격에도…삼성중공업, 수주 2위 탈환 눈앞",
+                           "link":  "http://www.joseilbo.com/news/news_read.php?uid=582901\u0026class=17\u0026grp=",
+                           "source":  "joseilbo.com",
+                           "time":  "12-31 07:04"
                        }
                    ]
 }

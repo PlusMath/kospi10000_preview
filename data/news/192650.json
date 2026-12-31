@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "핸드셋 업종 상승에도 희비…아모센스 급등, 하이비젼시스템·드림텍 하...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510183",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-01 20:24"
-                       }
-                   ],
     "2026-12-09":  [
                        {
                            "title":  "메모리 사이클 다음 수혜는 ‘모듈’…한양證 “드림텍·한양디지텍 주...",
@@ -19,6 +11,14 @@
                            "link":  "http://www.newsprime.co.kr/news/article.html?no=758351",
                            "source":  "newsprime.co.kr",
                            "time":  "12-09 08:54"
+                       }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "플라즈맵 2610원…드림텍 전환사채 인수 공시",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248754",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-30 16:08"
                        }
                    ]
 }

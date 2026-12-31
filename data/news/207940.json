@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "삼성바이오로직스 130만원…3분기 매출 1조4903억원",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242189",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-01 13:58"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "삼성바이오로직스, CDP 수자원 관리 2년 연속 A등급",
@@ -263,6 +255,32 @@
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519301",
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-30 15:58"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "삼성바이오로직스, 폴리펩타이드그룹 인수 내년 1월로 연기",
+                           "link":  "https://www.hankyung.com/article/202612313518i",
+                           "source":  "한국경제",
+                           "time":  "12-31 13:57"
+                       },
+                       {
+                           "title":  "삼성바이오로직스, 유럽 제약사 계약 확대 공시…158만8,000원 마감",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248923",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-31 14:26"
+                       },
+                       {
+                           "title":  "삼성바이오로직스, 파업 리스크 털었다…글로벌 수주 확대 \u0027시동\u0027",
+                           "link":  "https://www.newsworks.co.kr/news/articleView.html?idxno=908769",
+                           "source":  "newsworks.co.kr",
+                           "time":  "12-31 14:18"
+                       },
+                       {
+                           "title":  "1500억 수업료 치른 삼성바이오로직스…6공장·신사업 앞세워 \u0027초격차\u0027 ...",
+                           "link":  "https://www.theguru.co.kr/news/article.html?no=111760",
+                           "source":  "theguru.co.kr",
+                           "time":  "12-31 10:18"
                        }
                    ]
 }

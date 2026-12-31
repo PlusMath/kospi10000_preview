@@ -1,30 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "현대로템 핵심 방산사업 수주 실패…무주 투자 ‘불투명’",
-                           "link":  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726803\u0026ref=A",
-                           "source":  "KBS",
-                           "time":  "12-01 08:14"
-                       },
-                       {
-                           "title":  "\"품질 직접 보러 왔다\"…인니 자카르타 LRT 사장 방한, 현대로템·우진산...",
-                           "link":  "https://www.theguru.co.kr/news/article.html?no=110416",
-                           "source":  "theguru.co.kr",
-                           "time":  "12-01 14:32"
-                       },
-                       {
-                           "title":  "[법적공방] 현대로템, \u0027담합의 부메랑\u0027…다원시스發 1303억 소송에 배상...",
-                           "link":  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065576789945032",
-                           "source":  "megaeconomy.co.kr",
-                           "time":  "12-01 11:20"
-                       },
-                       {
-                           "title":  "현대로템, 30일 6.38% 올라 6만6700원 마감",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=414197",
-                           "source":  "vegannews.co.kr",
-                           "time":  "12-01 04:04"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "호르무즈 교전 격화에 방산주 강세…현대로템 11%↑[핫종목]",
@@ -513,6 +487,26 @@
                            "link":  "https://www.asiatime.co.kr/article/20261230500040",
                            "source":  "asiatime.co.kr",
                            "time":  "12-30 09:08"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "\u00274년 최대\u0027 K1 수주 이면의 역설…현대로템, K2 정비 바통터치 \u0027아직 멀...",
+                           "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=308036",
+                           "source":  "newsquest.co.kr",
+                           "time":  "12-31 14:38"
+                       },
+                       {
+                           "title":  "軍, 다족보행로봇 전력화 추진..현대로템·LIG D\u0026A 무인체계 사업 확대 ...",
+                           "link":  "https://kpenews.com/View.aspx?No=4381068",
+                           "source":  "kpenews.com",
+                           "time":  "12-31 08:54"
+                       },
+                       {
+                           "title":  "현대로템, 해병대용 K2 전차 수주…2030년까지 3729억원 규모 공급",
+                           "link":  "https://www.gukjenews.com/news/articleView.html?idxno=3797246",
+                           "source":  "gukjenews.com",
+                           "time":  "12-31 00:42"
                        }
                    ]
 }

@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "삼양식품, 병아리콩 식물성 브랜드 \u0027칙키피\u0027 출시…한 봉지 단백질 18g",
-                           "link":  "https://www.newsworks.co.kr/news/articleView.html?idxno=905216",
-                           "source":  "newsworks.co.kr",
-                           "time":  "12-01 22:24"
-                       },
-                       {
-                           "title":  "삼양식품 \u0027칙키피\u0027, 파이버맥싱 흐름 타고 \u0027식물성 웰니스 시장\u0027 공략",
-                           "link":  "https://www.s-journal.co.kr/news/articleView.html?idxno=45858",
-                           "source":  "s-journal.co.kr",
-                           "time":  "12-01 20:10"
-                       },
-                       {
-                           "title":  "삼양식품, 단백질·식이섬유 앞세워 식물성 간편식 시장 공략",
-                           "link":  "http://www.4th.kr/news/articleView.html?idxno=2123152",
-                           "source":  "4th.kr",
-                           "time":  "12-01 17:56"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "삼양식품, 기관 순매도 코스피 5위…종가 130만1000원",
@@ -473,6 +453,32 @@
                            "link":  "https://www.newsverse.kr/news/articleView.html?idxno=12420",
                            "source":  "newsverse.kr",
                            "time":  "12-30 02:22"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "[식음료] 김정수 삼양식품 회장 \u0027불닭\u0027 영상 200만뷰…파리바게뜨 \u0027파란...",
+                           "link":  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436021",
+                           "source":  "webeconomy.co.kr",
+                           "time":  "12-31 15:46"
+                       },
+                       {
+                           "title":  "삼양식품 김정수·전병우 모자, 유튜브 동반 출연…조회수 200만 돌파",
+                           "link":  "https://www.newsway.co.kr/news/view?ud=2026123114261776631",
+                           "source":  "newsway.co.kr",
+                           "time":  "12-31 14:28"
+                       },
+                       {
+                           "title":  "삼양식품 회장 모자 불닭볶음면 먹방…유튜브 대박",
+                           "link":  "https://www.ikbc.co.kr/article/view/kbc202612310038",
+                           "source":  "ikbc.co.kr",
+                           "time":  "12-31 13:01"
+                       },
+                       {
+                           "title":  "[민주 식품가] 이디야커피·삼양식품·정관장",
+                           "link":  "http://www.iminju.net/news/articleView.html?idxno=174930",
+                           "source":  "iminju.net",
+                           "time":  "12-31 11:50"
                        }
                    ]
 }

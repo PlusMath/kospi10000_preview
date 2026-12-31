@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "LS에코에너지 7.81% 상승 마감…장중 3만4800원",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=414181",
-                           "source":  "vegannews.co.kr",
-                           "time":  "12-01 03:30"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "제이에스링크·LS에코에너지 강세… 탈중국 희토류 공급망 경쟁 격화",
@@ -223,6 +215,14 @@
                            "link":  "https://www.etoday.co.kr/news/view/2666167",
                            "source":  "etoday.co.kr",
                            "time":  "12-29 09:08"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "LS에코에너지 5만8,700원…북미 케이블 공급 사업 주목",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248947",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-31 15:00"
                        }
                    ]
 }

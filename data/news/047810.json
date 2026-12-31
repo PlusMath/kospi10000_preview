@@ -60,5 +60,13 @@
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-29 14:04"
                        }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "한국항공우주, KF-21 양산 첫해 납기 목표 100% 달성",
+                           "link":  "https://www.m-joongang.com/news/articleView.html?idxno=403517",
+                           "source":  "m-joongang.com",
+                           "time":  "12-31 15:12"
+                       }
                    ]
 }

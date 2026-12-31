@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "강원랜드, 강원 사랑의 온도탑에 3억5000만원 기부",
-                           "link":  "https://www.newsis.com/view/NISX20261201_0003890869",
-                           "source":  "뉴시스",
-                           "time":  "12-01 15:23"
-                       },
-                       {
-                           "title":  "삼척시, \u0027강원랜드 주식 1주 갖기\u0027 시민 릴레이 동참",
-                           "link":  "https://www.yna.co.kr/view/AKR20261201111400062?input=1195m",
-                           "source":  "연합뉴스",
-                           "time":  "12-01 14:17"
-                       },
-                       {
-                           "title":  "강원랜드, 김도균 대표 현장 점검 통해 내부통제 실행력 강화·나눔 확산...",
-                           "link":  "https://gw.newdaily.co.kr/site/data/html/2026/12/01/2026120150278.html",
-                           "source":  "gw.newdaily.co.kr",
-                           "time":  "12-01 16:00"
-                       },
-                       {
-                           "title":  "강원랜드, 지역사회 나눔 확대…강원지역 사회공헌 활동 지속",
-                           "link":  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065593047594422",
-                           "source":  "megaeconomy.co.kr",
-                           "time":  "12-01 16:02"
-                       },
-                       {
-                           "title":  "강원랜드, 도내 대표 나눔 실천 기업 행보",
-                           "link":  "https://www.jeonmae.co.kr/news/articleView.html?idxno=1317936",
-                           "source":  "jeonmae.co.kr",
-                           "time":  "12-01 15:44"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "삼척시, ‘강원랜드 주식 1주 갖기’ 운동 참여",
@@ -651,6 +619,38 @@
                            "link":  "https://www.sisajournal.com/news/articleView.html?idxno=398853",
                            "source":  "sisajournal.com",
                            "time":  "12-30 14:00"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "강원랜드 M650, 입장료 50% 지역상품권 환급",
+                           "link":  "https://www.newsis.com/view/NISX20261231_0003930726",
+                           "source":  "뉴시스",
+                           "time":  "12-31 09:47"
+                       },
+                       {
+                           "title":  "강원랜드, 강풍·한파에 해맞이·불꽃쇼 \u0027취소\u0027",
+                           "link":  "https://www.newsis.com/view/NISX20261231_0003931052",
+                           "source":  "뉴시스",
+                           "time":  "12-31 11:24"
+                       },
+                       {
+                           "title":  "[영상] 강원랜드, 2741억 자사주 소각 결정",
+                           "link":  "https://news.mtn.co.kr/article/2026123110451919952",
+                           "source":  "mtn.co.kr",
+                           "time":  "12-31 12:34"
+                       },
+                       {
+                           "title":  "강원랜드 신입직 채용 4043명 지원…80.9대 1 역대 최대",
+                           "link":  "https://www.pressian.com/pages/articles/2026123112530034574?utm_source=naver\u0026utm_medium=search",
+                           "source":  "pressian.com",
+                           "time":  "12-31 13:01"
+                       },
+                       {
+                           "title":  "[포토뉴스]삼척시노인복지관, 강원랜드 주식 1주 갖기 릴레이 운동 동참",
+                           "link":  "https://www.kwnews.co.kr/article/20261231500106",
+                           "source":  "kwnews.co.kr",
+                           "time":  "12-31 11:03"
                        }
                    ]
 }

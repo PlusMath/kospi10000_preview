@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "LG씨엔에스 7만6200원…자카르타 AI 데이터센터 구축 완료",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242180",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-01 13:54"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "LG씨엔에스 7만5550원…자카르타 30MW 데이터센터 준공",
@@ -295,12 +287,14 @@
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519298",
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-30 15:56"
-                       },
+                       }
+                   ],
+    "2026-12-31":  [
                        {
-                           "title":  "LG씨엔에스 10만4,500원…오후 1.65% 상승",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248616",
+                           "title":  "LG씨엔에스 10만7,200원, 거래대금 2,200억 원대",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248919",
                            "source":  "job-post.co.kr",
-                           "time":  "12-30 13:40"
+                           "time":  "12-31 14:24"
                        }
                    ]
 }

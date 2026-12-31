@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "부산지방우정청·HD현대중공업, 조선산업 역사 우표로 소개",
-                           "link":  "https://news.bbsi.co.kr/news/articleView.html?idxno=4122189",
-                           "source":  "bbsi.co.kr",
-                           "time":  "12-01 15:10"
-                       },
-                       {
-                           "title":  "HD현대중공업 외국인 노동자 10여명 재계약 불발 논란...노조 \"표적해고...",
-                           "link":  "https://www.segye.com/newsView/20261201513149?OutUrl=naver",
-                           "source":  "세계일보",
-                           "time":  "12-01 15:12"
-                       },
-                       {
-                           "title":  "친환경 선박 발주 기대 커졌다…한화오션·HD현대중공업 힘찬 \u0027뱃고동\u0027",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510062",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-01 15:50"
-                       },
-                       {
-                           "title":  "HD현대중공업 \"집회 가면 잘려\"…이주노동자 협박 녹취 공개",
-                           "link":  "http://www.newstomato.com/ReadNews.aspx?no=1322526\u0026inflow=N",
-                           "source":  "newstomato.com",
-                           "time":  "12-01 14:48"
-                       },
-                       {
-                           "title":  "HD현대중공업 26만1500원…LPG 운반선 4척 계약",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242226",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-01 14:16"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "부산지방우정청·HD현대중공업, 韓 조선산업 역사 \u0027우표에\u0027",
@@ -461,6 +429,20 @@
                            "link":  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92507",
                            "source":  "niceeconomy.co.kr",
                            "time":  "12-30 15:02"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "HD현대중공업, 직영·협력사 3만7000여 명에 연말 성과금 5000여억원 지급",
+                           "link":  "https://www.news1.kr/local/ulsan/6404451",
+                           "source":  "뉴스1",
+                           "time":  "12-31 14:03"
+                       },
+                       {
+                           "title":  "[Company Focus] HD현대중공업 노사, AI·로봇 도입에 공동 대응….조선산...",
+                           "link":  "https://www.businesskorea.co.kr/news/articleView.html?idxno=285080",
+                           "source":  "businesskorea.co.kr",
+                           "time":  "12-31 13:20"
                        }
                    ]
 }

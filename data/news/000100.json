@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "강대식 유한양행 전무, 부사장 승진",
-                           "link":  "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200359",
-                           "source":  "doctorsnews.co.kr",
-                           "time":  "12-01 18:18"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "[유한양행 인사추적] 김열홍·강대식 공동부대표 발탁… 강대식 부사장...",
@@ -315,6 +307,14 @@
                            "link":  "https://www.businessplus.kr/news/articleView.html?idxno=122339",
                            "source":  "businessplus.kr",
                            "time":  "12-30 14:42"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "대웅제약, 임효영 전 유한양행 부사장 영입…개발본부 업무 총괄",
+                           "link":  "https://www.jasm.co.kr/news/view/329638/?sc=Naver",
+                           "source":  "jasm.co.kr",
+                           "time":  "12-31 12:42"
                        }
                    ]
 }

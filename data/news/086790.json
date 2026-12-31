@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "[포토] 인사말 하는 함영주 하나금융지주 회장",
-                           "link":  "https://www.ajunews.com/view/20261201224906450",
-                           "source":  "ajunews.com",
-                           "time":  "12-01 22:52"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "하나금융지주, 남궁원 하나생명·양동원 하나저축은행 대표 연임 추천",
@@ -137,6 +129,14 @@
                            "link":  "https://www.ekn.kr/web/view.php?key=20261230028119582",
                            "source":  "ekn.kr",
                            "time":  "12-30 13:20"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "[Who Is ?] 함영주 하나금융지주 대표이사 회장",
+                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=454877",
+                           "source":  "businesspost.co.kr",
+                           "time":  "12-31 07:00"
                        }
                    ]
 }

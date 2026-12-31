@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "엘앤에프 7만6200원…3분기 잠정 영업손실 265억원",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242223",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-01 14:14"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "\"빚 갚기용\"…엘앤에프, 2000억 CB 발행에 장중 8%대 급락",
@@ -261,10 +253,36 @@
                    ],
     "2026-12-30":  [
                        {
-                           "title":  "에코프로비엠·엘앤에프 함박웃음…연말 배터리 소재주 \u0027쌍끌이\u0027 시험대",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519212",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-30 13:34"
+                           "title":  "엘앤에프, 인니 전구체 업체 지분 40% 인수…797억 들여 조달처 다변화",
+                           "link":  "https://www.news1.kr/industry/general-industry/6403699",
+                           "source":  "뉴스1",
+                           "time":  "12-30 19:04"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "엘앤에프 허제홍은 전기차 \u0027캐즘\u0027 이렇게 극복, \u0027고성능 배터리용 양극...",
+                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=455702",
+                           "source":  "businesspost.co.kr",
+                           "time":  "12-31 14:58"
+                       },
+                       {
+                           "title":  "LFP 10조로 닫은 올해..내년 엘앤에프 전용공장·포스코퓨처엠 라인전환...",
+                           "link":  "https://kpenews.com/View.aspx?No=4381310",
+                           "source":  "kpenews.com",
+                           "time":  "12-31 10:22"
+                       },
+                       {
+                           "title":  "엘앤에프, 글로벌 원재료 공급망 강화",
+                           "link":  "https://www.epnc.co.kr/news/articleView.html?idxno=412006",
+                           "source":  "epnc.co.kr",
+                           "time":  "12-31 08:00"
+                       },
+                       {
+                           "title":  "배터리소재 공급망, 중국 손잡되 출구 확보…엘앤에프·포스코퓨처엠의...",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309688",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-31 07:52"
                        }
                    ]
 }

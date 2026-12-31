@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "“OE 공급 확대”..금호타이어, 아우디 신형 ‘A6 올로드’에 ‘엑스타...",
-                           "link":  "https://www.dailycar.co.kr/content/news.html?type=view\u0026autoId=63338",
-                           "source":  "dailycar.co.kr",
-                           "time":  "12-01 10:06"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "자율주행 시대, 타이어도 바뀐다···금호타이어 새먹거리 확대",
@@ -337,12 +329,20 @@
                            "link":  "https://www.sedaily.com/article/20132693?ref=naver",
                            "source":  "서울경제",
                            "time":  "12-30 15:48"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "반도체가 타이어공장 이전 열쇠 되나…금호타이어 광주부지 재조명",
+                           "link":  "https://www.mt.co.kr/policy/2026/12/31/2026123114101226368",
+                           "source":  "머니투데이",
+                           "time":  "12-31 14:19"
                        },
                        {
-                           "title":  "\"금호타이어, \u0027관세·원가\u0027 직격탄에 영업이익 29% 급감…1000억 보험금으...",
-                           "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=307995",
-                           "source":  "newsquest.co.kr",
-                           "time":  "12-30 15:10"
+                           "title":  "금호타이어, 내년 1월 美 마샬 4종 확대···북미 투트랙 강화",
+                           "link":  "http://www.finomy.com/news/articleView.html?idxno=271576",
+                           "source":  "finomy.com",
+                           "time":  "12-31 10:44"
                        }
                    ]
 }

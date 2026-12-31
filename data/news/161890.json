@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "한국콜마, 생산라인 긴급 증설…기초·선케어 생산 약 20% 확대",
-                           "link":  "https://www.news1.kr/industry/distribution/6371937",
-                           "source":  "뉴스1",
-                           "time":  "12-01 13:59"
-                       },
-                       {
-                           "title":  "한국콜마, K뷰티 수주 급증에 세종공장 증설…국내 생산능력 12억개로",
-                           "link":  "https://www.m-i.kr/news/articleView.html?idxno=2025703",
-                           "source":  "m-i.kr",
-                           "time":  "12-01 15:34"
-                       },
-                       {
-                           "title":  "롯데백화점, 자체 뷰티 브랜드 ‘엘트리넬’ 론칭…한국콜마 협업",
-                           "link":  "https://www.inthenews.co.kr/news/article.html?no=95241",
-                           "source":  "inthenews.co.kr",
-                           "time":  "12-01 10:34"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "\u0027K-뷰티 심장\u0027 한국콜마 공장 가보니…\"고마워, 식약처\"",
@@ -263,6 +243,14 @@
                            "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309406",
                            "source":  "financialpost.co.kr",
                            "time":  "12-30 07:42"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "[K-소비재 3대축] K뷰티 111억달러 수출의 숨은 손…한국콜마, 가동률 8...",
+                           "link":  "https://www.joongangenews.com/news/articleView.html?idxno=574523",
+                           "source":  "joongangenews.com",
+                           "time":  "12-31 15:26"
                        }
                    ]
 }

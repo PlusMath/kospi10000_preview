@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "LG디스플레이·주요 협력사 파주 장애인 복지시설서 사랑나눔 봉사활동",
-                           "link":  "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042797",
-                           "source":  "kihoilbo.co.kr",
-                           "time":  "12-01 17:10"
-                       },
-                       {
-                           "title":  "LG디스플레이 봉사단 \u0027품앗이\u0027, 구미 취약계층 15가구에 전기장판 지원",
-                           "link":  "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092699",
-                           "source":  "kyongbuk.co.kr",
-                           "time":  "12-01 16:16"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "LG디스플레이, 이익 눈높이 낮아졌지만…\"IT 방어주로 주목\"",
@@ -201,22 +187,30 @@
                    ],
     "2026-12-30":  [
                        {
-                           "title":  "LG디스플레이, \u0027아이폰 에어2\u0027 OLED 생산 참여…내년 1월부터 공급 시작",
-                           "link":  "https://kbench.com/?q=node/284533",
-                           "source":  "kbench.com",
-                           "time":  "12-30 11:28"
-                       },
-                       {
                            "title":  "AR 글라스부터 휴머노이드까지…삼성·LG디스플레이, 신시장 정조준",
                            "link":  "https://www.asiatime.co.kr/article/20261230500321",
                            "source":  "asiatime.co.kr",
                            "time":  "12-30 13:46"
                        },
                        {
+                           "title":  "LG디스플레이, \u0027아이폰 에어2\u0027 OLED 생산 참여…내년 1월부터 공급 시작",
+                           "link":  "https://kbench.com/?q=node/284533",
+                           "source":  "kbench.com",
+                           "time":  "12-30 11:28"
+                       },
+                       {
                            "title":  "삼성전자·LG디스플레이, AI 저전력 반도체 경쟁의 숨은 수혜주 되나",
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519165",
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-30 10:58"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "[CEO 신년사 검증 ⑤LG디스플레이] 정철동 사장, \u0027흔들리지 않는 체력\u0027 ...",
+                           "link":  "https://www.newsworker.co.kr/news/articleView.html?idxno=522911",
+                           "source":  "newsworker.co.kr",
+                           "time":  "12-31 15:20"
                        }
                    ]
 }

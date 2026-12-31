@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "한국가스공사, 근로자 참여형 자율안전관리 역량 강화...위험성 평가 경...",
-                           "link":  "https://www.hidomin.com/news/articleView.html?idxno=731858",
-                           "source":  "hidomin.com",
-                           "time":  "12-01 15:04"
-                       },
-                       {
-                           "title":  "[뉴스워커_한국가스공사] 로봇으로 가스농도 측정…현장 안전 사각지대...",
-                           "link":  "https://www.newsworker.co.kr/news/articleView.html?idxno=517220",
-                           "source":  "newsworker.co.kr",
-                           "time":  "12-01 15:00"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "[D리그] ‘우동현 34점 폭발’ 한국가스공사, 현대모비스에 4점 차 역전...",
@@ -357,6 +343,20 @@
                            "link":  "https://dgmbc.com/NewsArticle/881729",
                            "source":  "dgmbc.com",
                            "time":  "12-30 11:42"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "한국가스공사, \u00272026년 물가안정 유공\u0027 국무총리 표창 수상",
+                           "link":  "https://www.m-i.kr/news/articleView.html?idxno=2037366",
+                           "source":  "m-i.kr",
+                           "time":  "12-31 15:32"
+                       },
+                       {
+                           "title":  "[공기업 NOW] 한국수력원자력·한국가스공사",
+                           "link":  "https://www.wikileaks-kr.org/news/articleView.html?idxno=197288",
+                           "source":  "wikileaks-kr.org",
+                           "time":  "12-31 14:38"
                        }
                    ]
 }

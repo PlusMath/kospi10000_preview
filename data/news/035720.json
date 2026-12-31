@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "카카오그룹·넷마블, 원화 스테이블코인 기반 게임 결제 생태계 구축",
-                           "link":  "https://www.econovill.com/news/articleView.html?idxno=759005",
-                           "source":  "econovill.com",
-                           "time":  "12-01 16:00"
-                       },
-                       {
-                           "title":  "카카오, \u00272026 지역사회공헌 인정제\u0027 4년 연속 선정…2년 연속 최고 등급",
-                           "link":  "https://www.ziksir.com/news/articleView.html?idxno=155308",
-                           "source":  "ziksir.com",
-                           "time":  "12-01 16:00"
-                       },
-                       {
-                           "title":  "카카오, 플랫폼이 이끈 성장…매출연동비 증가에 이익률은 ‘정체’",
-                           "link":  "https://www.topdaily.kr/articles/113235",
-                           "source":  "topdaily.kr",
-                           "time":  "12-01 15:57"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "카카오 링키지랩, 장애인 고용 2년 새 45% 늘려…IT 전문 일자리 확대",
@@ -369,6 +349,32 @@
                            "link":  "https://view.asiae.co.kr/article/2026123015221715425",
                            "source":  "아시아경제",
                            "time":  "12-30 15:56"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "카카오, AI 에이전트 출시 맞춰 ‘AI 안전·윤리 기준 강화’",
+                           "link":  "https://www.munhwa.com/article/11642616?ref=naver",
+                           "source":  "문화일보",
+                           "time":  "12-31 15:35"
+                       },
+                       {
+                           "title":  "카카오, 자체 AI 에이전트 ‘하츠’로 시장 진출 속도전",
+                           "link":  "https://www.munhwa.com/article/11642617?ref=naver",
+                           "source":  "문화일보",
+                           "time":  "12-31 15:35"
+                       },
+                       {
+                           "title":  "카카오모빌리티, \u0027카카오 T 바이크\u0027 노후 기기 교체에 300억원 투입",
+                           "link":  "https://www.livebiz.today/news/articleView.html?idxno=208292",
+                           "source":  "livebiz.today",
+                           "time":  "12-31 15:46"
+                       },
+                       {
+                           "title":  "카카오, AI 자율성 확대에 안전장치 강화…결제·계약 등 사람 승인 거친...",
+                           "link":  "http://www.thefirstmedia.net/news/articleView.html?idxno=217730",
+                           "source":  "thefirstmedia.net",
+                           "time":  "12-31 15:36"
                        }
                    ]
 }

@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "\"내년 S\u0026P500, 8900까지 상승 가능성\"",
-                           "link":  "https://www.businessplus.kr/news/articleView.html?idxno=120788",
-                           "source":  "businessplus.kr",
-                           "time":  "12-01 16:00"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "[미국 ETF 히든 챔피언] (96) \u0027다우의 개\u0027 S\u0026P500 확장판 SDOG",
@@ -141,6 +133,20 @@
                            "link":  "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003\u0026news_seq_no=5238622",
                            "source":  "mbn.mk.co.kr",
                            "time":  "12-28 14:31"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "월가, 내년 S\u0026P500 지수 6~23% 상승 전망",
+                           "link":  "https://www.delighti.co.kr/news/articleView.html?idxno=127699",
+                           "source":  "delighti.co.kr",
+                           "time":  "12-31 15:44"
+                       },
+                       {
+                           "title":  "S\u0026P500 전망은 비슷하게 맞았는데…금리·달러·유가는 모두 반대로 [마...",
+                           "link":  "http://www.joseilbo.com/news/news_read.php?uid=582939\u0026class=18\u0026grp=",
+                           "source":  "joseilbo.com",
+                           "time":  "12-31 13:03"
                        }
                    ]
 }

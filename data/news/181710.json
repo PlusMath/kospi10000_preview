@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "[뉴스워커_NHN] 총상금 18억원 걸린 홀덤 대회 열린다…빗썸과 제7회 HPT...",
-                           "link":  "https://www.newsworker.co.kr/news/articleView.html?idxno=517166",
-                           "source":  "newsworker.co.kr",
-                           "time":  "12-01 14:22"
-                       },
-                       {
-                           "title":  "NHN, \u0027한게임 포커 투어\u0027 개최…총상금 18억원",
-                           "link":  "https://www.m-i.kr/news/articleView.html?idxno=2025670",
-                           "source":  "m-i.kr",
-                           "time":  "12-01 14:16"
-                       },
-                       {
-                           "title":  "모바일쇼핑 비중 79%…KG이니시스·NHN KCP 성장 기회 잡나",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509970",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-01 13:32"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "NHN KCP, 매장 운영 앱에 AI 메뉴 등록·번역 도입",
@@ -371,6 +351,14 @@
                            "link":  "https://www.mk.co.kr/article/12245874",
                            "source":  "매일경제",
                            "time":  "12-30 11:11"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "전자결제 상장기업 2026년 12월 브랜드평판...카카오페이, 카페24, NHN 順",
+                           "link":  "https://www.energy-news.co.kr/news/articleView.html?idxno=231060",
+                           "source":  "energy-news.co.kr",
+                           "time":  "12-31 12:26"
                        }
                    ]
 }

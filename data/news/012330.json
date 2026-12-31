@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "현대모비스 34만3000원으로 내려…누적 영업익 10.9% 증가",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242152",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-01 13:38"
-                       },
-                       {
-                           "title":  "현대모비스 백철승 체제 출범…램프사업 매각 마무리·로봇사업 확대 \u0027...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509594",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-01 08:28"
-                       },
-                       {
-                           "title":  "전기차 다음은 자율주행·로보택시…현대모비스·HL만도 투자 포인트는...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509824",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-01 08:12"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "진천군 김명식 군수, 현대모비스 진천공장 방문…기업 애로 청취",
@@ -619,6 +599,32 @@
                            "link":  "http://www.newsroad.co.kr/news/articleView.html?idxno=70503",
                            "source":  "newsroad.co.kr",
                            "time":  "12-30 13:12"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "[농구] 한국가스공사, 현대모비스 꺾고 3연승… 이주영·라건아 44점",
+                           "link":  "https://www.newscj.com/news/articleView.html?idxno=3462259",
+                           "source":  "newscj.com",
+                           "time":  "12-31 09:54"
+                       },
+                       {
+                           "title":  "현대모비스, 46만4,000원…우리사주 출연 결과 공개",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248945",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-31 15:00"
+                       },
+                       {
+                           "title":  "[수비수의 시선] 현대모비스 수비가 보여준 이주영의 장점, ‘폭발력’...",
+                           "link":  "https://basketkorea.com/news/newsview.php?ncode=1065614491753055",
+                           "source":  "basketkorea.com",
+                           "time":  "12-31 12:00"
+                       },
+                       {
+                           "title":  "현대모비스, 기술·금융 아우르는 상생경영…미래 모빌리티 공급망 경쟁...",
+                           "link":  "https://www.g-enews.com/view.php?ud=202612311133121334112616b072_1",
+                           "source":  "g-enews.com",
+                           "time":  "12-31 11:38"
                        }
                    ]
 }

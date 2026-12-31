@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "현대해상, KCPI 우수기업 선정… AI로 고객 경험 개선 속도",
-                           "link":  "https://www.fntoday.co.kr/news/articleView.html?idxno=402029",
-                           "source":  "fntoday.co.kr",
-                           "time":  "12-01 11:12"
-                       },
-                       {
-                           "title":  "현대해상, 미래이익 10조 쌓았지만…곳간 채우는 힘 약해졌다",
-                           "link":  "https://dealsite.co.kr/articles/173717",
-                           "source":  "dealsite.co.kr",
-                           "time":  "12-01 09:02"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "현대해상 해약환급금준비금 2000억 축적…부담 경감은 내후년부터, 왜",
@@ -509,16 +495,30 @@
                    ],
     "2026-12-30":  [
                        {
-                           "title":  "현대해상, 운전자보험 변호사 선택권 확대…변협과 MOU",
-                           "link":  "https://www.newsis.com/view/NISX20261230_0003929634",
-                           "source":  "뉴시스",
-                           "time":  "12-30 15:02"
+                           "title":  "[포토] 현대해상·변협, 변호사 선택권 확대 협약",
+                           "link":  "https://www.mk.co.kr/article/12246337",
+                           "source":  "매일경제",
+                           "time":  "12-30 17:49"
                        },
                        {
-                           "title":  "[보험브리핑]한화손보·삼성생명·한화생명·현대해상",
-                           "link":  "https://www.metroseoul.co.kr/article/20261230500699",
-                           "source":  "metroseoul.co.kr",
-                           "time":  "12-30 15:46"
+                           "title":  "이석현 현대해상 대표, 태아보험 가입설계에 AI 접목…설계 소요 시간 ...",
+                           "link":  "https://www.fntimes.com/html/view.php?ud=202612301603005472ed56b8e1f8_18",
+                           "source":  "fntimes.com",
+                           "time":  "12-30 18:52"
+                       },
+                       {
+                           "title":  "[보험 NOW] 한화손보·삼성생명·한화생명·현대해상",
+                           "link":  "https://www.wikileaks-kr.org/news/articleView.html?idxno=197164",
+                           "source":  "wikileaks-kr.org",
+                           "time":  "12-30 17:58"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "입사 3년 만에 현대해상 사장 되는 정경선, 실적 개선·배당 재개 시험...",
+                           "link":  "https://bizhankook.com/articles/jung-kyung-sun-appointed-hyundai-marine-ceo.html",
+                           "source":  "bizhankook.com",
+                           "time":  "12-31 09:36"
                        }
                    ]
 }

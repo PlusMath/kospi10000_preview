@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "6800억 규모 \u0027태국 호위함\u0027 수주전 리셋…한화오션·HD현대, 재격돌 \u0027주...",
-                           "link":  "https://www.dailian.co.kr/news/view/1721905/?sc=Naver",
-                           "source":  "dailian.co.kr",
-                           "time":  "12-01 15:37"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "HD현대, 사회복지공동모금회에 연말 이웃사랑 성금 전달",
@@ -235,6 +227,38 @@
                            "link":  "https://www.dt.co.kr/article/12103013?ref=naver",
                            "source":  "dt.co.kr",
                            "time":  "12-29 15:59"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "정기선 HD현대 회장, 자사주 47억원 추가 매입…지분율 9.71%로 확대",
+                           "link":  "https://www.newsis.com/view/NISX20261231_0003931432",
+                           "source":  "뉴시스",
+                           "time":  "12-31 15:01"
+                       },
+                       {
+                           "title":  "정기선 HD현대 회장 \"변화의 한복판… 무게중심을 유리한 시장으로\"",
+                           "link":  "https://www.hankookilbo.com/news/article/A2026123114530001613?did=NA",
+                           "source":  "한국일보",
+                           "time":  "12-31 15:43"
+                       },
+                       {
+                           "title":  "[신년사]정기선 HD현대 회장 \"시장 재설계 주도·AI 네이티브 전환해야...",
+                           "link":  "http://www.whitepaper.co.kr/news/articleView.html?idxno=270258",
+                           "source":  "whitepaper.co.kr",
+                           "time":  "12-31 15:24"
+                       },
+                       {
+                           "title":  "HD현대 정기선, 中 조선사 추격에 \"새로운 시장 만들고 기준 제시해야\"",
+                           "link":  "https://www.smarttoday.co.kr/ko-kr/articles/115010",
+                           "source":  "smarttoday.co.kr",
+                           "time":  "12-31 15:06"
+                       },
+                       {
+                           "title":  "[2026 재계 결산⑧] HD현대, 조선·정유 호황에 최대 실적…정기선 체제...",
+                           "link":  "https://thetracker.co.kr/View.aspx?No=4381248",
+                           "source":  "thetracker.co.kr",
+                           "time":  "12-31 15:07"
                        }
                    ]
 }

@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "아모레퍼시픽 오딧세이, 남성용 \u0027로맨틱 퍼퓸 바디워시\u0027 출시",
-                           "link":  "https://www.s-journal.co.kr/news/articleView.html?idxno=45834",
-                           "source":  "s-journal.co.kr",
-                           "time":  "12-01 14:36"
-                       },
-                       {
-                           "title":  "아모레퍼시픽 오설록, 해리포터 협업 연말 한정 컬렉션 출시",
-                           "link":  "https://www.cnbizm.com/news/articleView.html?idxno=323298",
-                           "source":  "cnbizm.com",
-                           "time":  "12-01 11:44"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "아모레퍼시픽, CDP 기후변화·수자원 관리 최고 등급…국내 뷰티업계 유...",
@@ -403,6 +389,26 @@
                            "link":  "https://www.ezyeconomy.com/news/articleView.html?idxno=243391",
                            "source":  "ezyeconomy.com",
                            "time":  "12-30 15:04"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "[유통 레이더] 아모레퍼시픽·무신사, 소비자 공략 확대…새해 캠페인·...",
+                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204937",
+                           "source":  "thevaluenews.co.kr",
+                           "time":  "12-31 14:40"
+                       },
+                       {
+                           "title":  "[위클리오늘] 아모레퍼시픽, 이랜드월드, 코웨이(12.31)",
+                           "link":  "http://www.weeklytoday.com/news/articleView.html?idxno=807483",
+                           "source":  "weeklytoday.com",
+                           "time":  "12-31 15:58"
+                       },
+                       {
+                           "title":  "이디야커피 롯데홈쇼핑 아모레퍼시픽 外(유통家 이모저모)",
+                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089401",
+                           "source":  "newsclaim.co.kr",
+                           "time":  "12-31 11:30"
                        }
                    ]
 }

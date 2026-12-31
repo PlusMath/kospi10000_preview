@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "美 반도체주 강세에도 日증시 혼조세 출발…닛케이 0.04% 하락",
-                           "link":  "https://www.newsis.com/view/NISX20261201_0003889928",
-                           "source":  "뉴시스",
-                           "time":  "12-01 09:41"
-                       },
-                       {
-                           "title":  "닛케이 약 350엔 올라 6만 400엔대…투기 선물 매수세",
-                           "link":  "https://www.g-enews.com/view.php?ud=20261201153555880e7e8286d56_1",
-                           "source":  "g-enews.com",
-                           "time":  "12-01 15:38"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "닛케이, \u0027침공설\u0027 내년 앞두고 中·대만 충돌 시나리오 분석",
@@ -285,6 +271,20 @@
                            "link":  "https://www.g-enews.com/view.php?ud=202612301102234588e7e8286d56_1",
                            "source":  "g-enews.com",
                            "time":  "12-30 11:32"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "美다우 4% 오를 때 日닛케이 21% 뛰었다..내년 8만 갈까",
+                           "link":  "https://www.fnnews.com/news/202612311241294646",
+                           "source":  "파이낸셜뉴스",
+                           "time":  "12-31 12:52"
+                       },
+                       {
+                           "title":  "[오늘 일본은] 닛케이, 사상 첫 6만선에서 한 해 마감…연간 상승폭 역...",
+                           "link":  "https://www.pointe.co.kr/news/articleView.html?idxno=89982",
+                           "source":  "pointe.co.kr",
+                           "time":  "12-31 09:10"
                        }
                    ]
 }

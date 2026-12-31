@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "한화솔루션·LG화학, 中 저가 PVC 차단 나섰지만…美 물량 유입 우려",
-                           "link":  "https://www.newspim.com/news/view/20261201000543",
-                           "source":  "newspim.com",
-                           "time":  "12-01 15:10"
-                       },
-                       {
-                           "title":  "LG화학, 인도서 고부가 플라스틱 승부수…\u0027車·전장\u0027 성장세 올라탄다",
-                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=304260",
-                           "source":  "financialpost.co.kr",
-                           "time":  "12-01 13:10"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "美, 한국산 고흡수성수지 반덤핑 재심 절차 돌입…LG화학, 석유화학 위...",
@@ -449,6 +435,26 @@
                            "link":  "http://www.medisobizanews.com/news/articleView.html?idxno=145940",
                            "source":  "medisobizanews.com",
                            "time":  "12-30 13:04"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "LG화학, 내년 영업익 3배 전망에도 목표가 40만원으로 하향-KB證",
+                           "link":  "https://www.fnnews.com/news/202612301831435601",
+                           "source":  "파이낸셜뉴스",
+                           "time":  "12-31 06:00"
+                       },
+                       {
+                           "title":  "석화업계 살리려던 6744억원 정부 지원도 英 반덤핑 쟁점으로…LG화학·...",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519597",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-31 10:30"
+                       },
+                       {
+                           "title":  "석유화학 재편, 승인 2곳뿐…LG화학·에쓰오일·SK지오센트릭 합의 내년...",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309685",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-31 07:46"
                        }
                    ]
 }

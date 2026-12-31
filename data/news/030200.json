@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "KT, ‘냅냅’ 요금제 출시…데이터 무제한 쓰고 덜 쓰면 포인트 환급",
-                           "link":  "https://www.donga.com/news/Economy/article/all/20261201/135122029/1",
-                           "source":  "동아일보",
-                           "time":  "12-01 15:54"
-                       },
-                       {
-                           "title":  "[통신 풍향계] KT 디지털 통신 브랜드 \u0027냅냅\u0027 출범·KT스카이라이프 노조...",
-                           "link":  "https://www.newsworks.co.kr/news/articleView.html?idxno=905157",
-                           "source":  "newsworks.co.kr",
-                           "time":  "12-01 15:56"
-                       },
-                       {
-                           "title":  "도미노피자, 12월 한달간 KT 고객 대상 \u0027달달혜택\u0027 프로모션 진행",
-                           "link":  "http://www.amnews.co.kr/news/articleView.html?idxno=75920",
-                           "source":  "amnews.co.kr",
-                           "time":  "12-01 15:54"
-                       },
-                       {
-                           "title":  "[포토] KT NAPNAP 출시",
-                           "link":  "https://www.etnews.com/20261201000387",
-                           "source":  "etnews.com",
-                           "time":  "12-01 15:48"
-                       },
-                       {
-                           "title":  "KT, 5G 단일요금제 \u0027냅냅\u0027 승부수··제 살 깎기 우려도",
-                           "link":  "https://www.sisajournal-e.com/news/articleView.html?idxno=425449",
-                           "source":  "sisajournal-e.com",
-                           "time":  "12-01 15:48"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "KT, 고객 목소리로 서비스 바꾼다…통신용어 개선·디지털 교육",
@@ -603,6 +571,26 @@
                            "link":  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510181",
                            "source":  "enewstoday.co.kr",
                            "time":  "12-30 14:58"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "KT ‘이음큐브’, KTX 승차권 예매·결제까지…생활형 AI 서비스 확대",
+                           "link":  "https://www.hankyung.com/article/202612313802i",
+                           "source":  "한국경제",
+                           "time":  "12-31 15:47"
+                       },
+                       {
+                           "title":  "KT, FA 외야수 김민혁 붙잡았다…4년 최대 20억 원",
+                           "link":  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918442\u0026plink=ORI\u0026cooper=NAVER",
+                           "source":  "SBS",
+                           "time":  "12-31 15:27"
+                       },
+                       {
+                           "title":  "[오피셜]\"외부 FA에 관심 없다\"던 KT 자신감, 이유 있었다…4년 20억 계약...",
+                           "link":  "https://mhnse.com/news/articleView.html?idxno=1760154",
+                           "source":  "mhnse.com",
+                           "time":  "12-31 15:16"
                        }
                    ]
 }

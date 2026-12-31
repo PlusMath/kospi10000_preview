@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "KCC, \u00272026 대한민국 과일산업대전\u0027 참가 성료",
-                           "link":  "https://www.housingherald.co.kr/news/articleView.html?idxno=63612",
-                           "source":  "housingherald.co.kr",
-                           "time":  "12-01 10:46"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "‘출전 전 종별 입상’ 쾌거 이룬 동탄 KCC, 양양 오색케이블카 농구 왕...",
@@ -501,6 +493,14 @@
                            "link":  "https://www.m-i.kr/news/articleView.html?idxno=2036866",
                            "source":  "m-i.kr",
                            "time":  "12-30 14:04"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "‘동아시아슈퍼리그 PO 확정’ KCC, 봄 농구는 ‘위태위태’",
+                           "link":  "https://www.busan.com/view/busan/view.php?code=2026123115213039102",
+                           "source":  "busan.com",
+                           "time":  "12-31 15:27"
                        }
                    ]
 }

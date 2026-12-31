@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "오리온 초코파이·팔도 도시락 이어 블랙야크 패딩까지…러시아 사로잡...",
-                           "link":  "https://www.newsworker.co.kr/news/articleView.html?idxno=517264",
-                           "source":  "newsworker.co.kr",
-                           "time":  "12-01 16:24"
-                       },
-                       {
-                           "title":  "600억 출자한 오리온·수협 김 사업…생산업계와 갈등 해소 숙제",
-                           "link":  "https://www.ebn.co.kr/news/articleView.html?idxno=1733555",
-                           "source":  "ebn.co.kr",
-                           "time":  "12-01 15:36"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "\u0027루돌프와 눈사람 직접 만들고\u0027…오리온, 크리스마스 한정판 과자세트 ...",
@@ -393,6 +379,26 @@
                            "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204889",
                            "source":  "thevaluenews.co.kr",
                            "time":  "12-30 13:04"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "오리온, 저당제품으로 한·중·베트남 공략… 연매출 500억 눈앞",
+                           "link":  "http://www.biztribune.co.kr/news/articleView.html?idxno=365405",
+                           "source":  "biztribune.co.kr",
+                           "time":  "12-31 12:58"
+                       },
+                       {
+                           "title":  "오리온 성운부터 8억 광년 은하단까지…로먼은 왜 이곳을 바라봤나[코스...",
+                           "link":  "https://www.nocutnews.co.kr/news/6629489?utm_source=naver\u0026utm_medium=article\u0026utm_campaign=20261231120039",
+                           "source":  "nocutnews.co.kr",
+                           "time":  "12-31 12:01"
+                       },
+                       {
+                           "title":  "중국 \u0027초코파이 저당\u0027 누적 5,600만 개 판매…오리온 저당 제품 14종으로...",
+                           "link":  "https://www.youngnong.co.kr/news/articleView.html?idxno=73266",
+                           "source":  "youngnong.co.kr",
+                           "time":  "12-31 11:04"
                        }
                    ]
 }

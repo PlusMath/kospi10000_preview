@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "박현주 회장 장남, 미래에셋증권 합류 1년 만에 \u0027성장투자 팀장\u0027 승진",
-                           "link":  "https://www.s-journal.co.kr/news/articleView.html?idxno=45851",
-                           "source":  "s-journal.co.kr",
-                           "time":  "12-01 15:50"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "미래에셋증권, 기관 넘어 개인투자자까지…영국 ETF 시장 공략 본격화",
@@ -281,6 +273,20 @@
                            "link":  "https://www.ziksir.com/news/articleView.html?idxno=159084",
                            "source":  "ziksir.com",
                            "time":  "12-30 15:46"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "[신년사 그 후②] 미래에셋증권, \u00273.0 원년\u0027 디지털자산·IMA 확대...손익...",
+                           "link":  "https://www.thebigdata.co.kr/view.php?ud=2026123112554159610ecbf9426b_23",
+                           "source":  "thebigdata.co.kr",
+                           "time":  "12-31 14:08"
+                       },
+                       {
+                           "title":  "미래에셋증권, 구독자 300만·연금자산 76조원…콘텐츠와 자산관리 경쟁...",
+                           "link":  "https://www.upkoreanews.kr/news/articleView.html?idxno=101989",
+                           "source":  "upkoreanews.kr",
+                           "time":  "12-31 13:52"
                        }
                    ]
 }

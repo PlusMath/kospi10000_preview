@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "삼성SDI, 소듐 메탈 배터리 수명 개선…초박막 코팅 기술 개발",
-                           "link":  "https://www.epnc.co.kr/news/articleView.html?idxno=410561",
-                           "source":  "epnc.co.kr",
-                           "time":  "12-01 15:42"
-                       },
-                       {
-                           "title":  "삼성SDI 인디애나 두 공장 ESS로 돌린다",
-                           "link":  "http://www.smedaily.co.kr/news/articleView.html?idxno=366879",
-                           "source":  "smedaily.co.kr",
-                           "time":  "12-01 14:52"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "소듐이온 한계 넘은 소듐메탈...삼성SDI, 기술 완성도로 차세대 ESS·UPS ...",
@@ -531,6 +517,38 @@
                            "link":  "https://www.energy-news.co.kr/news/articleView.html?idxno=231020",
                            "source":  "energy-news.co.kr",
                            "time":  "12-30 12:22"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "삼성SDI, 미국 ESS 단독 거점 승부…2027년 전고체까지 간다",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309816",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-31 14:32"
+                       },
+                       {
+                           "title":  "삼성SDI, 스텔란티스 보유 지분 전량 인수…미국 공장 독자 운영",
+                           "link":  "https://www.mediapen.com/news/view/1148302",
+                           "source":  "mediapen.com",
+                           "time":  "12-31 14:20"
+                       },
+                       {
+                           "title":  "﻿삼성SDI, 1조821억 들여 美 스타플러스에너지 지분 전량 인수…북미 단...",
+                           "link":  "https://www.mdtoday.co.kr/news/articleView.html?idxno=634521",
+                           "source":  "mdtoday.co.kr",
+                           "time":  "12-31 13:56"
+                       },
+                       {
+                           "title":  "CATL 전고체 배터리 투자… 삼성SDI·LG에너지솔루션 매수 노려라",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519728",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-31 15:40"
+                       },
+                       {
+                           "title":  "삼성SDI 47만2,000원…연말 종가 0.32% 올라",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248917",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-31 14:24"
                        }
                    ]
 }

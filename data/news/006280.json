@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "녹십자홀딩스, 신규 임원으로 임규성 경영관리본부장 영입",
-                           "link":  "https://www.businessplus.kr/news/articleView.html?idxno=120787",
-                           "source":  "businessplus.kr",
-                           "time":  "12-01 15:58"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "영업통은 미국으로, 재무통은 외부서…GC녹십자그룹의 인사 셈법",
@@ -313,6 +305,20 @@
                            "link":  "http://www.dailypop.kr/news/articleView.html?idxno=106447",
                            "source":  "dailypop.kr",
                            "time":  "12-30 14:30"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "대웅·한미·녹십자 이어 삼진제약도 해킹…제약업계 보안 비상",
+                           "link":  "https://www.sentv.co.kr/article/view/sentv202612310022",
+                           "source":  "sentv.co.kr",
+                           "time":  "12-31 09:28"
+                       },
+                       {
+                           "title":  "[K바이오 기술수출] ⑥GC녹십자, 희귀질환서 기술 경쟁력 입증",
+                           "link":  "https://www.fetv.co.kr/news/articleView.html?idxno=316195",
+                           "source":  "fetv.co.kr",
+                           "time":  "12-31 07:00"
                        }
                    ]
 }

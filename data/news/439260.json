@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "대한조선, 또 원유운반선 수주..年목표 200% 달성",
-                           "link":  "https://www.fnnews.com/news/202612011528515175",
-                           "source":  "파이낸셜뉴스",
-                           "time":  "12-01 15:31"
-                       },
-                       {
-                           "title":  "[산업 브리핑] LS일렉트릭·가온전선·삼성중공업·대한조선",
-                           "link":  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92096",
-                           "source":  "niceeconomy.co.kr",
-                           "time":  "12-01 14:32"
-                       },
-                       {
-                           "title":  "[산업 Pick] 두산에너빌리티·가온전선·대한조선, 발전플랜트·북미 전...",
-                           "link":  "https://www.lcnews.co.kr/news/articleView.html?idxno=212300",
-                           "source":  "lcnews.co.kr",
-                           "time":  "12-01 13:30"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "[코스피·코스닥, 삼성중공업 SK네트웍스 대한조선 SNT에너지 한화에어...",
@@ -63,6 +43,14 @@
                            "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639163",
                            "source":  "cbci.co.kr",
                            "time":  "12-25 06:30"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "조선주 혼조…한화오션 0.5%대 오르고 HD현대중공업·대한조선 내려",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640257",
+                           "source":  "cbci.co.kr",
+                           "time":  "12-31 06:40"
                        }
                    ]
 }

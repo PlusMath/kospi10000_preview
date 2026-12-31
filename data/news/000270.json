@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "기아, 멕시코 진출 11년 만에 누적 판매 100만대 돌파",
-                           "link":  "https://www.newscj.com/news/articleView.html?idxno=3453793",
-                           "source":  "newscj.com",
-                           "time":  "12-01 15:54"
-                       },
-                       {
-                           "title":  "기아 텃밭 멕시코에 베트남 전기차 업체 도전장",
-                           "link":  "https://news.mtn.co.kr/article/2026120115432633577",
-                           "source":  "mtn.co.kr",
-                           "time":  "12-01 15:58"
-                       },
-                       {
-                           "title":  "\"전기차 팔면 손해?\"…국내생산세액공제, 현대차·기아 해결책 될까",
-                           "link":  "https://news.tf.co.kr/read/economy/2395621.htm",
-                           "source":  "tf.co.kr",
-                           "time":  "12-01 15:49"
-                       },
-                       {
-                           "title":  "급발진 사고 \u0027피해자 입증책임 완화\u0027 입법 진전, 현대차·기아 등 자동차...",
-                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=453373",
-                           "source":  "businesspost.co.kr",
-                           "time":  "12-01 15:42"
-                       },
-                       {
-                           "title":  "[산업 브리핑] 한글과컴퓨터·롯데이노베이트·기아",
-                           "link":  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92099",
-                           "source":  "niceeconomy.co.kr",
-                           "time":  "12-01 15:20"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "현대차·기아, 11월 美 판매 \u0027희비\u0027…기아, 10개월 만에 형님 추월",
@@ -557,6 +525,26 @@
                            "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=307984",
                            "source":  "newsquest.co.kr",
                            "time":  "12-30 15:18"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "내연기관 시대 끝?···현대차·기아 전동화 전략에 남은 \u0027엔진의 가치...",
+                           "link":  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262900",
+                           "source":  "womaneconomy.co.kr",
+                           "time":  "12-31 15:30"
+                       },
+                       {
+                           "title":  "美 테네시주, 현대차·기아 제소…엔진 화재 고지 미흡 주장",
+                           "link":  "https://www.mydaily.co.kr/page/view/2026123111594206024",
+                           "source":  "mydaily.co.kr",
+                           "time":  "12-31 15:24"
+                       },
+                       {
+                           "title":  "기아, 51년 만에 안방 1위…브리사 이후 처음으로 현대차 넘었다",
+                           "link":  "https://www.todayeconomic.com/news/article.html?no=33539",
+                           "source":  "todayeconomic.com",
+                           "time":  "12-31 15:16"
                        }
                    ]
 }

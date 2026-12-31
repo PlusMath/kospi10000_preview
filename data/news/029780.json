@@ -172,5 +172,21 @@
                            "source":  "seoultimes.news",
                            "time":  "12-29 08:00"
                        }
+                   ],
+    "2026-12-30":  [
+                       {
+                           "title":  "공정위, \"네이버·두나무 결합 불허\"… 삼성카드, 1532억원 투자 \u0027비상\u0027",
+                           "link":  "https://www.s-journal.co.kr/news/articleView.html?idxno=46936",
+                           "source":  "s-journal.co.kr",
+                           "time":  "12-30 19:32"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "신한·삼성카드 순익 경쟁 재점화…롯데카드 제재·KB국민카드 스테이블...",
+                           "link":  "https://www.fntimes.com/html/view.php?ud=2026123115114848109efc5ce4ae_18",
+                           "source":  "fntimes.com",
+                           "time":  "12-31 15:36"
+                       }
                    ]
 }

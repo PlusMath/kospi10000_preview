@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "DN오토모티브 4만700원 마감…5.71% 상승",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=414227",
-                           "source":  "vegannews.co.kr",
-                           "time":  "12-01 05:02"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "하나증권, DN오토모티브 목표주가 7만원으로 하향",
@@ -65,6 +57,14 @@
                            "link":  "https://biz.heraldcorp.com/article/10977702?ref=naver",
                            "source":  "헤럴드경제",
                            "time":  "12-22 20:22"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "[지분View] DN오토모티브, 최대주주 측 보유 지분 35% 담보",
+                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=900159",
+                           "source":  "hansbiz.co.kr",
+                           "time":  "12-31 10:30"
                        }
                    ]
 }

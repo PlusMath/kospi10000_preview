@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "KT\u0026G, 인도네시아서 전자담배 독자 판매... 해외 사업 확대",
-                           "link":  "https://www.meconomynews.com/news/articleView.html?idxno=204312",
-                           "source":  "meconomynews.com",
-                           "time":  "12-01 13:08"
-                       },
-                       {
-                           "title":  "KT\u0026G 청년창업 지원 돋보였다... 상상스타트업캠프 192개팀 배출",
-                           "link":  "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89468",
-                           "source":  "ekoreanews.co.kr",
-                           "time":  "12-01 14:02"
-                       },
-                       {
-                           "title":  "[THE COMPASS] ‘현금 마른’ 영진약품, KT\u0026G 95억 차입에 정관까지 고치...",
-                           "link":  "https://www.fntimes.com/html/view.php?ud=2026120109544819647fd637f543_18",
-                           "source":  "fntimes.com",
-                           "time":  "12-01 10:52"
-                       },
-                       {
-                           "title":  "4년간 치솟던 수입 잎담배값 꺾였다 … KT\u0026G, 수익성 개선 \u0027청신호\u0027",
-                           "link":  "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050034.html",
-                           "source":  "biz.newdaily.co.kr",
-                           "time":  "12-01 10:32"
-                       },
-                       {
-                           "title":  "KT\u0026G, 해외 궐련 이어 전자담배 직접사업 확대...NGP 성장 속도 높인다",
-                           "link":  "https://www.news2day.co.kr/article/20261130500297",
-                           "source":  "news2day.co.kr",
-                           "time":  "12-01 06:32"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "영진약품, 소송·사채 상환에 378억원 지출…KT\u0026G 차입 이어 사업부 매각",
@@ -495,18 +463,6 @@
                            "link":  "http://www.thefirstmedia.net/news/articleView.html?idxno=217558",
                            "source":  "thefirstmedia.net",
                            "time":  "12-29 19:28"
-                       },
-                       {
-                           "title":  "KT\u0026G 방경만 체제 3년…글로벌 니코틴 기업으로 체질 전환",
-                           "link":  "https://www.asiatime.co.kr/article/20261229500382",
-                           "source":  "asiatime.co.kr",
-                           "time":  "12-29 16:42"
-                       },
-                       {
-                           "title":  "[민주 유통가] 퍼실·KT\u0026G·한샘",
-                           "link":  "http://www.iminju.net/news/articleView.html?idxno=174718",
-                           "source":  "iminju.net",
-                           "time":  "12-29 15:10"
                        }
                    ],
     "2026-12-30":  [
@@ -521,6 +477,14 @@
                            "link":  "https://magazine.hankyung.com/business/article/202612237859b",
                            "source":  "magazine.hankyung.com",
                            "time":  "12-30 09:00"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "남동구 취약계층에 온기 전한다…KT\u0026G 상상펀드 4천만 원 후원",
+                           "link":  "http://www.newstown.co.kr/news/articleView.html?idxno=727296",
+                           "source":  "newstown.co.kr",
+                           "time":  "12-31 11:12"
                        }
                    ]
 }

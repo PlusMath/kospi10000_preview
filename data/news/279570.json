@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "케이뱅크, 국내거주 외국인 금융서비스 출시",
-                           "link":  "https://www.newsis.com/view/NISX20261201_0003890395",
-                           "source":  "뉴시스",
-                           "time":  "12-01 11:31"
-                       },
-                       {
-                           "title":  "케이뱅크, 외국인 금융 서비스…예·적금, 사장님통장도 개설",
-                           "link":  "https://www.yna.co.kr/view/AKR20261201123600002?input=1195m",
-                           "source":  "연합뉴스",
-                           "time":  "12-01 14:33"
-                       },
-                       {
-                           "title":  "3분기 국내은행 자본비율 13.87%로 개선…케이뱅크·카카오뱅크는 하락",
-                           "link":  "http://www.dailypop.kr/news/articleView.html?idxno=105181",
-                           "source":  "dailypop.kr",
-                           "time":  "12-01 15:30"
-                       },
-                       {
-                           "title":  "케이뱅크·토스뱅크 연간 순이익 2위 놓고 29억 차 \u0027초접전\u0027",
-                           "link":  "https://www.sisajournal-e.com/news/articleView.html?idxno=425443",
-                           "source":  "sisajournal-e.com",
-                           "time":  "12-01 14:40"
-                       },
-                       {
-                           "title":  "카카오·케이뱅크 수장 \u0027연임\u0027 명분 충분할까…이달 \u0027윤곽\u0027 나올 듯",
-                           "link":  "https://weekly.hankooki.com/news/articleView.html?idxno=7196546",
-                           "source":  "weekly.hankooki.com",
-                           "time":  "12-01 11:42"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "카카오·케이뱅크 전세대출 감소율 5대 은행의 두 배…사업자대출로 눈...",
@@ -391,16 +359,18 @@
                    ],
     "2026-12-30":  [
                        {
-                           "title":  "[12월 30일 고용24 채용정보] 케이뱅크·메리츠증권·유라·푸본현대생명...",
-                           "link":  "https://www.news2day.co.kr/article/20261230500095",
-                           "source":  "news2day.co.kr",
-                           "time":  "12-30 10:34"
-                       },
+                           "title":  "케이뱅크, VAN사 해킹으로 고객 카드번호 유출...\"선제적 보호 조치\"",
+                           "link":  "https://www.fnnews.com/news/202612301621026399",
+                           "source":  "파이낸셜뉴스",
+                           "time":  "12-30 17:15"
+                       }
+                   ],
+    "2026-12-31":  [
                        {
-                           "title":  "12월 30일 하나원큐 퀴즈 정답 ‘동전’…케이뱅크·NH올원뱅크도",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=433504",
+                           "title":  "12월 31일 하나원큐 퀴즈 정답 ‘주장’…케이뱅크·NH올원뱅크도",
+                           "link":  "https://www.vegannews.co.kr/news/article.html?no=434278",
                            "source":  "vegannews.co.kr",
-                           "time":  "12-30 08:12"
+                           "time":  "12-31 08:14"
                        }
                    ]
 }

@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "[CFA 피플즈] 금융사 곳간에서 고객 자산으로…김민재 신영증권 과장",
-                           "link":  "https://www.bloter.net/news/articleView.html?idxno=680102",
-                           "source":  "bloter.net",
-                           "time":  "12-01 14:34"
-                       },
-                       {
-                           "title":  "[더벨][증권사 패밀리오피스 지형도] 신영증권, 오너 가문의 ‘전략·기...",
-                           "link":  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611261352573400106289",
-                           "source":  "thebell.co.kr",
-                           "time":  "12-01 11:22"
-                       },
-                       {
-                           "title":  "[종목 브리핑] 신영증권 3.04% 상승 마감",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=414350",
-                           "source":  "vegannews.co.kr",
-                           "time":  "12-01 08:56"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "신영증권, 조선 목표배수 낮추고도 14종목 \u0027매수\u0027",
@@ -203,6 +183,14 @@
                            "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309537",
                            "source":  "financialpost.co.kr",
                            "time":  "12-30 13:44"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "코스피 9000 시대의 명암…신영증권, AI·반도체 전망 실패 돌아본 \u0027반성...",
+                           "link":  "https://www.polinews.co.kr/news/articleView.html?idxno=752054",
+                           "source":  "polinews.co.kr",
+                           "time":  "12-31 14:17"
                        }
                    ]
 }

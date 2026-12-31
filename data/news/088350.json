@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "한화생명, 고객·설계사 288명 개인정보 유출…\"수습·재발방지 최선\"",
-                           "link":  "https://view.asiae.co.kr/article/2026120115530522530",
-                           "source":  "아시아경제",
-                           "time":  "12-01 15:53"
-                       },
-                       {
-                           "title":  "한화생명, KCPI 우수기업 선정… 320명 고객패널 의견 상품·서비스에 반...",
-                           "link":  "https://www.etoday.co.kr/news/view/2655293",
-                           "source":  "etoday.co.kr",
-                           "time":  "12-01 14:00"
-                       },
-                       {
-                           "title":  "700종신 이어 간병보험까지…한화생명, 규제에 상품 손질 대응",
-                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=304278",
-                           "source":  "financialpost.co.kr",
-                           "time":  "12-01 13:42"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "한화생명, 다이렉트 홈페이지 해킹...288명 개인정보 유출",
@@ -433,6 +413,38 @@
                            "link":  "https://www.e-science.co.kr/news/articleView.html?idxno=143521",
                            "source":  "e-science.co.kr",
                            "time":  "12-30 15:32"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "한화생명, 보험계약대출 등 민원 처리 기간 평균 반나절로 단축",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333816",
+                           "source":  "thepublic.kr",
+                           "time":  "12-31 13:26"
+                       },
+                       {
+                           "title":  "내실 다지는 한화생명·손보···기업가치 제고 속도낼까",
+                           "link":  "https://www.smartbizn.com/news/articleView.html?idxno=164045",
+                           "source":  "smartbizn.com",
+                           "time":  "12-31 12:42"
+                       },
+                       {
+                           "title":  "[DQN] 삼성생명 투자손익 성장세 두각…한화생명 빅3 중 수익성 최하 [2...",
+                           "link":  "https://www.fntimes.com/html/view.php?ud=202612011611189812ed56b8e1f8_18",
+                           "source":  "fntimes.com",
+                           "time":  "12-31 11:16"
+                       },
+                       {
+                           "title":  "12월 31일 신한 쏠퀴즈 정답 ‘대전 한화생명 볼파크’",
+                           "link":  "https://www.vegannews.co.kr/news/article.html?no=434274",
+                           "source":  "vegannews.co.kr",
+                           "time":  "12-31 08:12"
+                       },
+                       {
+                           "title":  "한화생명, 현장중심 소비자보호실천 가속...사전예방적 리스크 관리 본...",
+                           "link":  "https://www.greened.kr/news/articleView.html?idxno=359129",
+                           "source":  "greened.kr",
+                           "time":  "12-31 07:56"
                        }
                    ]
 }

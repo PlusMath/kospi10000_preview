@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "디지털 전환 기대에 IT서비스주 매수 봇물… 현대오토에버·포스코DX 무...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510066",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-01 15:54"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "[따뜻한 경영] 포스코DX \u0027보네이션\u0027 눈길... 임직원들이 목소리 재능 기...",
@@ -137,6 +129,26 @@
                            "link":  "https://www.newsis.com/view/NISX20261230_0003929521",
                            "source":  "뉴시스",
                            "time":  "12-30 14:42"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "포스코DX·더존비즈온과 제조기업 AX 지원",
+                           "link":  "https://biz.heraldcorp.com/article/10985214?ref=naver",
+                           "source":  "헤럴드경제",
+                           "time":  "12-31 11:26"
+                       },
+                       {
+                           "title":  "매출 97%가 그룹사…포스코DX, AI로 \u0027포스코 울타리\u0027 넘을까",
+                           "link":  "https://www.newsis.com/view/NISX20261229_0003928096",
+                           "source":  "뉴시스",
+                           "time":  "12-31 10:10"
+                       },
+                       {
+                           "title":  "포스코DX, 포스코그룹 IT 아웃소싱 계약 \u00272013억원 확정\u0027",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309804",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-31 13:52"
                        }
                    ]
 }

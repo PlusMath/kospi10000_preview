@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "‘하이브 레이블’ 방탄소년단·르세라핌·코르티스, 美 빌보드 연말 결...",
-                           "link":  "http://www.breaknews.com/1255674",
-                           "source":  "breaknews.com",
-                           "time":  "12-01 15:54"
-                       },
-                       {
-                           "title":  "하이브 18만2000원 약세…3분기 영업손익 흑자 전환",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242214",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-01 14:12"
-                       },
-                       {
-                           "title":  "‘하이브 신인’ 튜이드, 배스킨라빈스 모델 발탁..광고계 러브콜 이어...",
-                           "link":  "http://www.breaknews.com/1255590",
-                           "source":  "breaknews.com",
-                           "time":  "12-01 13:26"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "하이브, 부패방지·규범준수 국제표준 통합 인증 획득",
@@ -427,6 +407,38 @@
                            "link":  "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050117.html",
                            "source":  "newdaily.co.kr",
                            "time":  "12-30 11:06"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "하이브, \u0027백상·골든디스크\u0027 인수 유력…HLL중앙 우선협상대상자 선정",
+                           "link":  "https://www.newsis.com/view/NISX20261231_0003931493",
+                           "source":  "뉴시스",
+                           "time":  "12-31 15:42"
+                       },
+                       {
+                           "title":  "CJ 이미경·하이브 이재상, 2년 연속 \u0027영향력 있는 경영진\u0027 선정(종합)",
+                           "link":  "https://www.yna.co.kr/view/AKR20261231116700005?input=1195m",
+                           "source":  "연합뉴스",
+                           "time":  "12-31 15:37"
+                       },
+                       {
+                           "title":  "디즈니 CEO와 나란히…CJ 이미경·하이브 이재상, 美 주목한 글로벌 엔터...",
+                           "link":  "https://www.mk.co.kr/article/12246998",
+                           "source":  "매일경제",
+                           "time":  "12-31 15:48"
+                       },
+                       {
+                           "title":  "방시혁 하이브 의장 공소청 조사…기소 여부 해 넘기나",
+                           "link":  "http://www.rightknow.co.kr/news/articleView.html?idxno=35630",
+                           "source":  "rightknow.co.kr",
+                           "time":  "12-31 15:38"
+                       },
+                       {
+                           "title":  "하이브, 8.01% 올라 19만 원대에 한 해 마쳐",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248956",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-31 15:04"
                        }
                    ]
 }

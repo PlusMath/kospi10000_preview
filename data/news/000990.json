@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "DB하이텍, 삼성·TSMC 떠난 8인치 \u0027풀가동\u0027… 3분기 영업이익률 22%",
-                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=304228",
-                           "source":  "financialpost.co.kr",
-                           "time":  "12-01 11:30"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "DB하이텍 자회사, 합금철 사업 일시 중단… 3분기까지 441억 손실",
@@ -153,6 +145,14 @@
                            "link":  "https://news.dealsitetv.com/articles/180492",
                            "source":  "dealsitetv.com",
                            "time":  "12-30 08:02"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "DB하이텍 개발 이미지 센서 특허, 美서 애플과 소송전",
+                           "link":  "https://www.autodaily.co.kr/news/articleView.html?idxno=603302",
+                           "source":  "autodaily.co.kr",
+                           "time":  "12-31 09:56"
                        }
                    ]
 }

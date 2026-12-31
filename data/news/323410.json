@@ -522,5 +522,25 @@
                            "source":  "thevaluenews.co.kr",
                            "time":  "12-30 13:34"
                        }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "카카오뱅크, 코카콜라와 새해 세뱃돈 이벤트… 최대 5,000원 지급",
+                           "link":  "https://www.s-journal.co.kr/news/articleView.html?idxno=46958",
+                           "source":  "s-journal.co.kr",
+                           "time":  "12-31 14:46"
+                       },
+                       {
+                           "title":  "12월 31일 카카오뱅크 AI 이모지 퀴즈 정답 ‘달러패권’",
+                           "link":  "https://www.vegannews.co.kr/news/article.html?no=434476",
+                           "source":  "vegannews.co.kr",
+                           "time":  "12-31 14:12"
+                       },
+                       {
+                           "title":  "윤호영 카카오뱅크 대표, 원화 스테이블코인 \u0027대반전\u0027 기회 잡았다",
+                           "link":  "https://www.insightkorea.co.kr/news/articleView.html?idxno=262604",
+                           "source":  "insightkorea.co.kr",
+                           "time":  "12-31 11:16"
+                       }
                    ]
 }

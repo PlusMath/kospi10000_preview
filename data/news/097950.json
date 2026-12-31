@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "쿠팡, \u0027크리스마스 푸드 마켓\u0027 개최…코카콜라·CJ제일제당 등 참여",
-                           "link":  "https://www.thepowernews.co.kr/view.php?ud=202612011416552355de3f0aa1be_7",
-                           "source":  "thepowernews.co.kr",
-                           "time":  "12-01 14:18"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "CJ제일제당, 광고대상 2개 부문 수상…비비고 캠페인 성과",
@@ -471,6 +463,26 @@
                            "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204891",
                            "source":  "thevaluenews.co.kr",
                            "time":  "12-30 13:04"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "[단독]CJ제일제당, 합병·분할에 ‘독립이사 관문’ 세웠다",
+                           "link":  "https://www.edaily.co.kr/News/Read?newsId=03073366645684096\u0026mediaCodeNo=257\u0026utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=news_syndication\u0026utm_content=original_article",
+                           "source":  "이데일리",
+                           "time":  "12-31 15:05"
+                       },
+                       {
+                           "title":  "CJ제일제당, \u0027햇반 30곡밥\u0027 14만4000개 완판...신제품 평균 판매량 3배 넘...",
+                           "link":  "http://www.bizwnews.com/news/articleView.html?idxno=157008",
+                           "source":  "bizwnews.com",
+                           "time":  "12-31 10:56"
+                       },
+                       {
+                           "title":  "[DCM] CJ제일제당, 별도 이자보상배율 0.48배…만기 회사채 차환 나선다",
+                           "link":  "https://www.fntimes.com/html/view.php?ud=2026123102224160141825007d_18",
+                           "source":  "fntimes.com",
+                           "time":  "12-31 06:50"
                        }
                    ]
 }

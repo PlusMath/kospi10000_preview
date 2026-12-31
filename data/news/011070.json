@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "LG이노텍, 기판 매출 실적 견인 본격화...목표가 41만원 -신영證",
-                           "link":  "https://www.fnnews.com/news/202612010625178974",
-                           "source":  "파이낸셜뉴스",
-                           "time":  "12-01 06:53"
-                       },
-                       {
-                           "title":  "LG이노텍 31만4000원…1~9월 영업이익 약 6359억원",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242163",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-01 13:42"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "LG이노텍, \u0027철새 서식지\u0027 구미 지산 샛강 생태환경 복원 나서",
@@ -437,6 +423,14 @@
                            "link":  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612282344137840104583",
                            "source":  "thebell.co.kr",
                            "time":  "12-30 08:48"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "‘기판 강화’ 일본통 찾는 삼성전기·LG이노텍",
+                           "link":  "https://biz.heraldcorp.com/article/10985216?ref=naver",
+                           "source":  "헤럴드경제",
+                           "time":  "12-31 11:27"
                        }
                    ]
 }

@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "CJ, 주가 하락에도 성장 기대 유효",
-                           "link":  "https://www.consumuch.com/news/articleView.html?idxno=79718",
-                           "source":  "consumuch.com",
-                           "time":  "12-01 15:52"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "빅테크에 밀린 유통사 페이…CJ 퇴장, 롯데·이마트 \u0027앱 올인\u0027",
@@ -405,6 +397,38 @@
                            "link":  "http://www.breaknews.com/1265506",
                            "source":  "breaknews.com",
                            "time":  "12-30 15:24"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "이미경 CJ 부회장·이재상 하이브 대표, 2년 연속 美 버라이어티 \u0027엔터 ...",
+                           "link":  "https://www.newsis.com/view/NISX20261231_0003931398",
+                           "source":  "뉴시스",
+                           "time":  "12-31 15:14"
+                       },
+                       {
+                           "title":  "CJ 이미경·하이브 이재상, 2년 연속 \u0027영향력 있는 경영진\u0027 선정(종합)",
+                           "link":  "https://www.yna.co.kr/view/AKR20261231116700005?input=1195m",
+                           "source":  "연합뉴스",
+                           "time":  "12-31 15:37"
+                       },
+                       {
+                           "title":  "[기업 소식] LG전자 AI 전시·CJ 4DPLEX 특별관 계약 등 연말 기업 활동",
+                           "link":  "http://www.dailypop.kr/news/articleView.html?idxno=106506",
+                           "source":  "dailypop.kr",
+                           "time":  "12-31 16:00"
+                       },
+                       {
+                           "title":  "CJ그룹 이미경 할리우드 거물 순위에 2년 연속 올랐다 : 미국 매체 버라...",
+                           "link":  "https://www.huffingtonpost.kr/article/263424",
+                           "source":  "huffingtonpost.kr",
+                           "time":  "12-31 15:02"
+                       },
+                       {
+                           "title":  "CJ CGV, 국내 SCREENX 50개관 돌파…기념 이벤트 전개",
+                           "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1440657",
+                           "source":  "daily.hankooki.com",
+                           "time":  "12-31 14:48"
                        }
                    ]
 }

@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "서울보증보험, 누적 순익 10.4% 증가…밸류업 속도",
-                           "link":  "http://www.metroseoul.co.kr/article/20261201500129",
-                           "source":  "metroseoul.co.kr",
-                           "time":  "12-01 13:44"
-                       }
-                   ],
     "2026-12-15":  [
                        {
                            "title":  "예보, 서울보증보험 지분 191억원 추가 매각",
@@ -65,6 +57,14 @@
                            "link":  "http://www.segyebiz.com/newsView/20261229515996?OutUrl=naver",
                            "source":  "segyebiz.com",
                            "time":  "12-30 07:02"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "서울보증보험 직원들 \"부산 이전 근거 공개하고 원점 재검토하라\"",
+                           "link":  "https://www.getnews.co.kr/news/articleView.html?idxno=892627",
+                           "source":  "getnews.co.kr",
+                           "time":  "12-31 15:52"
                        }
                    ]
 }

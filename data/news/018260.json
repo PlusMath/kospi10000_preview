@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "삼성에스디에스 21만5500원…분기 매출 3조7725억원",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242225",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-01 14:16"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "삼성에스디에스·LG전자까지 폭풍질주… AI 인프라 투자 수혜주 부각",
@@ -265,16 +257,18 @@
                    ],
     "2026-12-30":  [
                        {
-                           "title":  "삼성에스디에스 29만3,000원…31만원대 고점서 내려",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248618",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-30 13:42"
-                       },
-                       {
                            "title":  "[특징주] 삼성에스디에스, 보안주 동반 강세에 CES 기대감까지⋯5%대↑",
                            "link":  "https://www.etoday.co.kr/news/view/2666744",
                            "source":  "etoday.co.kr",
                            "time":  "12-30 09:50"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "삼성에스디에스, 장중 31만5,000원에서 29만9,000원 마감",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248932",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-31 14:30"
                        }
                    ]
 }

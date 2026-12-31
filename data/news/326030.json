@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "SK바이오팜, \u0027오파칼림\u0027 기술도입 내달 3일 종결 예정…FDA 임상 보류 변...",
-                           "link":  "https://www.mdtoday.co.kr/news/articleView.html?idxno=628466",
-                           "source":  "mdtoday.co.kr",
-                           "time":  "12-01 08:08"
-                       },
-                       {
-                           "title":  "SK바이오팜 엑스코프리, 에콰도르·파라과이 출시…중남미 시장 확대",
-                           "link":  "http://www.press9.kr/news/articleView.html?idxno=87376",
-                           "source":  "press9.kr",
-                           "time":  "12-01 15:00"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "SK바이오팜, 지배구조 최우수기업 선정…2년 연속 수상",
@@ -297,12 +283,6 @@
                            "link":  "https://www.medicopharma.co.kr/news/articleView.html?idxno=71134",
                            "source":  "medicopharma.co.kr",
                            "time":  "12-30 12:00"
-                       },
-                       {
-                           "title":  "SK바이오팜 엑스코프리, 응급 발작 치료 가능성 확대…고용량 투여 연구...",
-                           "link":  "https://www.medicopharma.co.kr/news/articleView.html?idxno=71125",
-                           "source":  "medicopharma.co.kr",
-                           "time":  "12-30 06:56"
                        }
                    ]
 }

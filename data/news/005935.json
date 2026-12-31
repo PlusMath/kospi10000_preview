@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "삼성전자우 15만9000원…보통주와 3만5700원 차이",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242128",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-01 13:24"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "삼성전자우 16만700원…보통주보다 상승률 높아",
@@ -201,6 +193,14 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248609",
                            "source":  "job-post.co.kr",
                            "time":  "12-30 13:38"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "삼성전자우 14만6,300원, 보통주와 3만200원 차이",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248925",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-31 14:26"
                        }
                    ]
 }

@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "코웨이, 1·2연구소장 나란히 승진…2027년 정기임원인사",
-                           "link":  "http://www.financialreview.co.kr/news/articleView.html?idxno=46752",
-                           "source":  "financialreview.co.kr",
-                           "time":  "12-01 15:52"
-                       },
-                       {
-                           "title":  "코웨이, 정수기·비렉스 연구소장 동반 승진…기술 경영 힘 싣는다",
-                           "link":  "https://www.bloter.net/news/articleView.html?idxno=680104",
-                           "source":  "bloter.net",
-                           "time":  "12-01 15:11"
-                       },
-                       {
-                           "title":  "코웨이, 임원 인사 단행…연구개발 조직 강화하고 신제품 실적 확대",
-                           "link":  "http://www.dailypop.kr/news/articleView.html?idxno=105237",
-                           "source":  "dailypop.kr",
-                           "time":  "12-01 15:00"
-                       },
-                       {
-                           "title":  "[위클리오늘] 한샘, 코웨이(12.01)",
-                           "link":  "http://www.weeklytoday.com/news/articleView.html?idxno=804145",
-                           "source":  "weeklytoday.com",
-                           "time":  "12-01 14:48"
-                       },
-                       {
-                           "title":  "\u003c인사\u003e 코웨이",
-                           "link":  "https://www.naeil.com/news/read/610763?ref=naver",
-                           "source":  "naeil.com",
-                           "time":  "12-01 14:16"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "공기청정기 이어 매트리스까지…中사업 판 키우는 코웨이",
@@ -571,6 +539,38 @@
                            "link":  "http://www.weeklytoday.com/news/articleView.html?idxno=807364",
                            "source":  "weeklytoday.com",
                            "time":  "12-30 15:02"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "코웨이, 브랜드스탁 \u0027대한민국 100대 브랜드\u0027 18년 연속 선정…30위",
+                           "link":  "https://www.betanews.net/article/view/beta202612310066",
+                           "source":  "betanews.net",
+                           "time":  "12-31 15:26"
+                       },
+                       {
+                           "title":  "[위클리오늘] 아모레퍼시픽, 이랜드월드, 코웨이(12.31)",
+                           "link":  "http://www.weeklytoday.com/news/articleView.html?idxno=807483",
+                           "source":  "weeklytoday.com",
+                           "time":  "12-31 15:58"
+                       },
+                       {
+                           "title":  "[산업 브리핑] 코웨이·교원그룹·브리타",
+                           "link":  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92522",
+                           "source":  "niceeconomy.co.kr",
+                           "time":  "12-31 15:26"
+                       },
+                       {
+                           "title":  "코웨이 \u00275조 클럽\u0027 눈앞, 청호 새 주인⋯렌털업계 지각변동",
+                           "link":  "http://www.inews24.com/view/9994051",
+                           "source":  "inews24.com",
+                           "time":  "12-31 14:03"
+                       },
+                       {
+                           "title":  "[유통 레이더] 롯데홈쇼핑·BGF리테일·코웨이, 소비자 공략…신년 특집...",
+                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204934",
+                           "source":  "thevaluenews.co.kr",
+                           "time":  "12-31 12:44"
                        }
                    ]
 }

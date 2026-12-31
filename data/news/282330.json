@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "[유통 레이더] BGF리테일·GS샵·롯데물산, 고객 접점 확대… 와인 할인...",
-                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=203861",
-                           "source":  "thevaluenews.co.kr",
-                           "time":  "12-01 16:20"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "[유통 레이더] BGF리테일·롯데홈쇼핑·풀무원, 소비자 접점 확대… 그릭...",
@@ -191,6 +183,20 @@
                            "link":  "http://www.popcornnews.net/news/articleView.html?idxno=145868",
                            "source":  "popcornnews.net",
                            "time":  "12-30 08:30"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "[유통 레이더] 롯데홈쇼핑·BGF리테일·코웨이, 소비자 공략…신년 특집...",
+                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204934",
+                           "source":  "thevaluenews.co.kr",
+                           "time":  "12-31 12:44"
+                       },
+                       {
+                           "title":  "[모닝 리포트] \"유통업 비중확대…BGF리테일·이마트 매수\"",
+                           "link":  "https://www.newspim.com/news/view/20261231000085",
+                           "source":  "newspim.com",
+                           "time":  "12-31 09:07"
                        }
                    ]
 }

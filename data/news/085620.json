@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "[특징주] 미래에셋생명, 증안펀드·3분기 실적에 장 후반 \u0027上\u0027 기록",
-                           "link":  "https://www.ajunews.com/view/20261201144447299",
-                           "source":  "ajunews.com",
-                           "time":  "12-01 14:48"
-                       },
-                       {
-                           "title":  "미래에셋생명 28.61% 올라 2만3150원…지급여력비율 148.5% 공시",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242221",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-01 14:14"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "[특징주] 미래에셋생명, 전날 상한가 이어 8%대 강세…증안펀드 기대 지...",
@@ -261,16 +247,16 @@
                    ],
     "2026-12-30":  [
                        {
+                           "title":  "미래에셋생명, 14년째 경로당 찾아 온정…전 임직원 연 8시간 이상 봉사",
+                           "link":  "https://economist.co.kr/article/view/ecn202612300035",
+                           "source":  "economist.co.kr",
+                           "time":  "12-30 17:03"
+                       },
+                       {
                            "title":  "내년부터 보험사 \u0027자본의 질\u0027 따진다 … 미래에셋생명, 규제 기준 1.9배...",
                            "link":  "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050274.html",
                            "source":  "biz.newdaily.co.kr",
                            "time":  "12-30 15:44"
-                       },
-                       {
-                           "title":  "미래에셋생명, 사내 \u0027마음충전소\u0027 진행…뇌파 측정부터 1대1 맞춤 상담까...",
-                           "link":  "https://www.goodkyung.com/news/articleView.html?idxno=294908",
-                           "source":  "goodkyung.com",
-                           "time":  "12-30 08:00"
                        },
                        {
                            "title":  "미래에셋생명, 임직원 정신건강 관리 강화…심리상담 프로그램 운영",
@@ -279,15 +265,15 @@
                            "time":  "12-30 10:32"
                        },
                        {
-                           "title":  "미래에셋생명, 고객 응대 직원 대상 \u0027마음토크쇼\u0027 개최",
-                           "link":  "https://www.press9.kr/news/articleView.html?idxno=91103",
-                           "source":  "press9.kr",
-                           "time":  "12-30 09:00"
-                       },
-                       {
                            "title":  "미래에셋생명, 창구·보험금 심사 직원 \u0027마음 돌봄\u0027…상담 연 4회",
                            "link":  "https://www.joongangenews.com/news/articleView.html?idxno=573834",
                            "source":  "joongangenews.com",
+                           "time":  "12-30 09:00"
+                       },
+                       {
+                           "title":  "미래에셋생명, 고객 응대 직원 대상 \u0027마음토크쇼\u0027 개최",
+                           "link":  "https://www.press9.kr/news/articleView.html?idxno=91103",
+                           "source":  "press9.kr",
                            "time":  "12-30 09:00"
                        }
                    ]

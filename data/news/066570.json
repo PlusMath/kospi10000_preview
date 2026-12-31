@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "LG전자, 두 발로 선 휴머노이드 \u0027클로이드\u0027 공개",
-                           "link":  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005974422",
-                           "source":  "mbnmoney.mbn.co.kr",
-                           "time":  "12-01 15:58"
-                       },
-                       {
-                           "title":  "부산대, ‘전략산업AX융합연구원’ 출범…조주완 전 LG전자 대표 영입",
-                           "link":  "https://www.joongang.co.kr/article/25483579",
-                           "source":  "중앙일보",
-                           "time":  "12-01 15:19"
-                       },
-                       {
-                           "title":  "“GPU 발열 잡아라”… LG전자·GS네오텍, AIDC 액체냉각 공동사업 추진",
-                           "link":  "https://www.sedaily.com/article/20121271?ref=naver",
-                           "source":  "서울경제",
-                           "time":  "12-01 14:59"
-                       },
-                       {
-                           "title":  "경남농협, LG전자 찾아 고향사랑기부제 현장 홍보",
-                           "link":  "https://www.youngnong.co.kr/news/articleView.html?idxno=72307",
-                           "source":  "youngnong.co.kr",
-                           "time":  "12-01 15:40"
-                       },
-                       {
-                           "title":  "수주 3조원 돌파··· LG전자, AIDC 냉각사업에 힘 싣는다",
-                           "link":  "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308216",
-                           "source":  "greenpostkorea.co.kr",
-                           "time":  "12-01 15:10"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "LG전자, 스마트팩토리 글로벌 수주 속도전",
@@ -695,6 +663,38 @@
                            "link":  "https://www.ebn.co.kr/news/articleView.html?idxno=1735426",
                            "source":  "ebn.co.kr",
                            "time":  "12-30 15:00"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "LG전자, CES서 AI 통합 전장 ‘온스파이어’ 선보인다",
+                           "link":  "https://www.donga.com/news/Economy/article/all/20261231/135298276/1",
+                           "source":  "동아일보",
+                           "time":  "12-31 15:07"
+                       },
+                       {
+                           "title":  "LG전자, AI가 차량 기능 총괄하는 ‘LG 온스파이어’ CES서 공개",
+                           "link":  "https://economist.co.kr/article/view/ecn202612310035",
+                           "source":  "economist.co.kr",
+                           "time":  "12-31 15:44"
+                       },
+                       {
+                           "title":  "LG전자 베스트샵 상록수점, 상록수 가구거리 특화 \u00272027년 가전×가구 SA...",
+                           "link":  "https://www.delighti.co.kr/news/articleView.html?idxno=127698",
+                           "source":  "delighti.co.kr",
+                           "time":  "12-31 15:08"
+                       },
+                       {
+                           "title":  "[2026 결산] 中 추격 거셌던 한 해…삼성전자·LG전자, 프리미엄 경쟁도...",
+                           "link":  "https://www.greened.kr/news/articleView.html?idxno=359153",
+                           "source":  "greened.kr",
+                           "time":  "12-31 15:06"
+                       },
+                       {
+                           "title":  "LG전자 베스트샵 경기광주본점, 신년 구독 행사 진행",
+                           "link":  "https://www.handmk.com/news/articleView.html?idxno=46488",
+                           "source":  "handmk.com",
+                           "time":  "12-31 14:44"
                        }
                    ]
 }

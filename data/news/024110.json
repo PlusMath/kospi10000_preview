@@ -1,30 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "기업은행, 한국세계자연기금에 2억원 기부",
-                           "link":  "https://www.fnnews.com/news/202612011458494230",
-                           "source":  "파이낸셜뉴스",
-                           "time":  "12-01 15:10"
-                       },
-                       {
-                           "title":  "IBK기업은행, 고객의견 반영해 ‘나라사랑카드’ 디자인 전면개편",
-                           "link":  "https://www.inthenews.co.kr/news/article.html?no=95271",
-                           "source":  "inthenews.co.kr",
-                           "time":  "12-01 15:12"
-                       },
-                       {
-                           "title":  "기업은행, \u0027금융권 최초\u0027 해외직판 정산서비스 11년 만에 종료",
-                           "link":  "https://news.mtn.co.kr/article/2026120114364797517",
-                           "source":  "mtn.co.kr",
-                           "time":  "12-01 14:54"
-                       },
-                       {
-                           "title":  "IBK기업은행 인니, 자본 확충해 내년 은행 등급 승격 추진",
-                           "link":  "https://www.theguru.co.kr/news/article.html?no=110430",
-                           "source":  "theguru.co.kr",
-                           "time":  "12-01 14:08"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "기업은행·5대 시중은행 등 중소기업·소상공인에 6조4000억원 후속대출...",
@@ -399,6 +373,38 @@
                            "link":  "https://www.newsworks.co.kr/news/articleView.html?idxno=908628",
                            "source":  "newsworks.co.kr",
                            "time":  "12-30 15:38"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "IBK기업은행·산은, 금융취약계층 생계지원에 118억 기부…재기 돕는다",
+                           "link":  "https://www.g-enews.com/view.php?ud=202612311549059451cd0bfacc1c_1",
+                           "source":  "g-enews.com",
+                           "time":  "12-31 15:54"
+                       },
+                       {
+                           "title":  "신보·기업은행, 해외진출기업에 2000억 원 규모 보증 지원",
+                           "link":  "https://www.sisaon.co.kr/news/articleView.html?idxno=207405",
+                           "source":  "sisaon.co.kr",
+                           "time":  "12-31 15:20"
+                       },
+                       {
+                           "title":  "[금융권 소식] KB국민은행ㆍNH농협은행ㆍIBK기업은행(12.31)",
+                           "link":  "http://www.weeklytoday.com/news/articleView.html?idxno=807491",
+                           "source":  "weeklytoday.com",
+                           "time":  "12-31 15:58"
+                       },
+                       {
+                           "title":  "IBK기업은행, 정책금융기관과 상생금융 \u0027맞손\u0027...다른 은행은?",
+                           "link":  "http://www.choicenews.co.kr/news/articleView.html?idxno=174505",
+                           "source":  "choicenews.co.kr",
+                           "time":  "12-31 15:30"
+                       },
+                       {
+                           "title":  "IBK기업은행·신한은행, 신용보증기금과 잇단 협약…기업 해외 진출 지...",
+                           "link":  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2434593",
+                           "source":  "webeconomy.co.kr",
+                           "time":  "12-31 15:30"
                        }
                    ]
 }

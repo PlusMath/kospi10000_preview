@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "현대글로비스, 해진공 금융지원 초대형 PCTC 3척 확보",
-                           "link":  "http://www.dailylog.co.kr/news/articleView.html?idxno=26934",
-                           "source":  "dailylog.co.kr",
-                           "time":  "12-01 08:56"
-                       },
-                       {
-                           "title":  "현대글로비스, 폐차 배터리·알루미늄 재활용 확대 추진",
-                           "link":  "http://www.snmnews.com/news/articleView.html?idxno=578089",
-                           "source":  "snmnews.com",
-                           "time":  "12-01 08:18"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "현대글로비스, ESG 평가 A+로 상승…물류업계 첫 우수기업",
@@ -173,6 +159,26 @@
                            "link":  "https://www.theguru.co.kr/news/article.html?no=111648",
                            "source":  "theguru.co.kr",
                            "time":  "12-30 11:32"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "[산업 직썰] 중국 조선소, 자동차운반선 수주 94% 독식…현대글로비스,...",
+                           "link":  "https://www.ziksir.com/news/articleView.html?idxno=159201",
+                           "source":  "ziksir.com",
+                           "time":  "12-31 13:12"
+                       },
+                       {
+                           "title":  "[단독] 현대글로비스, 폐배터리 직접 처리한다…화성에 첫 자체 센터",
+                           "link":  "https://www.ebn.co.kr/news/articleView.html?idxno=1735539",
+                           "source":  "ebn.co.kr",
+                           "time":  "12-31 12:56"
+                       },
+                       {
+                           "title":  "이규복 현대글로비스 대표, 초대형선 투입해 中 수출 운송 1위 굳힌다",
+                           "link":  "https://www.insightkorea.co.kr/news/articleView.html?idxno=262539",
+                           "source":  "insightkorea.co.kr",
+                           "time":  "12-31 10:42"
                        }
                    ]
 }

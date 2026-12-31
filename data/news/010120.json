@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "북미 전력망 교체에 AI 데이터센터까지…산일전기·LS ELECTRIC \u0027화력 폭발...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510052",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-01 15:34"
-                       },
-                       {
-                           "title":  "LS ELECTRIC·한온시스템 \u0027폭풍쇼\u0027…전기차 전력·열관리 시장 커진다",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509994",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-01 14:12"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "LS ELECTRIC 15만2800원…미국 배전장비 공급 일정 주목",
@@ -261,12 +247,14 @@
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519076",
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-30 09:00"
-                       },
+                       }
+                   ],
+    "2026-12-31":  [
                        {
-                           "title":  "LS ELECTRIC 15만6,300원…오후 3.28% 하락",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248683",
+                           "title":  "LS ELECTRIC, 16만 원 아래서 연말 장 종료",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248953",
                            "source":  "job-post.co.kr",
-                           "time":  "12-30 15:02"
+                           "time":  "12-31 15:02"
                        }
                    ]
 }

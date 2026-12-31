@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "코스피, 삼성전자·SK하이닉스 나란히 4거래일 연속 상승…외국인 7398억...",
-                           "link":  "https://www.ppss.kr/news/articleView.html?idxno=324168",
-                           "source":  "ppss.kr",
-                           "time":  "12-01 15:56"
-                       },
-                       {
-                           "title":  "외국인 \u0027사자\u0027 코스피 5280대로…SK하이닉스 2%↑",
-                           "link":  "http://www.smedaily.co.kr/news/articleView.html?idxno=366896",
-                           "source":  "smedaily.co.kr",
-                           "time":  "12-01 15:54"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "SK하이닉스 김주선 사장, 스톡옵션 행사…자사주 459주 취득",
@@ -465,6 +451,26 @@
                            "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=455618",
                            "source":  "businesspost.co.kr",
                            "time":  "12-30 15:44"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "SK하이닉스, 여주에 AI 교육 ‘요람’… 이천·안성 등 5개 거점서 8785명...",
+                           "link":  "https://www.donga.com/news/Economy/article/all/20261231/135298385/1",
+                           "source":  "동아일보",
+                           "time":  "12-31 15:45"
+                       },
+                       {
+                           "title":  "SK하이닉스, 핵심 조직 서린빌딩으로…반도체 중심 경영 가속",
+                           "link":  "https://www.m-i.kr/news/articleView.html?idxno=2037387",
+                           "source":  "m-i.kr",
+                           "time":  "12-31 15:54"
+                       },
+                       {
+                           "title":  "SK 새 주주환원책에 \u0027SK하이닉스 초호황\u0027 반영될까, 최태원 \u0027손 크기\u0027 좌...",
+                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=455701",
+                           "source":  "businesspost.co.kr",
+                           "time":  "12-31 15:34"
                        }
                    ]
 }

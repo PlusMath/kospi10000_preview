@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "신세계·신라면세점, 인천공항에 위약금 2065억원 돌려달라…반환 소송",
-                           "link":  "https://www.seoultimes.news/news/article.html?no=2000102953",
-                           "source":  "seoultimes.news",
-                           "time":  "12-01 15:55"
-                       },
-                       {
-                           "title":  "정유경 신세계 회장 \u0027독립경영\u0027 첫발...\u0027프리미엄 플랫폼\u0027 앞세워 이커머...",
-                           "link":  "https://www.insightkorea.co.kr/news/articleView.html?idxno=260181",
-                           "source":  "insightkorea.co.kr",
-                           "time":  "12-01 15:44"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "[포토] 광주신세계, 헌혈로 지역사회와 생명나눔 \u0027따뜻\u0027",
@@ -451,6 +437,20 @@
                            "link":  "http://www.dtnews24.com/news/articleView.html?idxno=819137",
                            "source":  "dtnews24.com",
                            "time":  "12-30 15:16"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "\u0027신세계 3세\u0027 애니, 지갑에 현금 챙긴다 \"부모님이 당부하셔\"",
+                           "link":  "https://www.newsis.com/view/NISX20261231_0003931207",
+                           "source":  "뉴시스",
+                           "time":  "12-31 15:27"
+                       },
+                       {
+                           "title":  "정용진 신세계그룹 회장, 트럼프 주최 신년맞이 행사 참석",
+                           "link":  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005996008",
+                           "source":  "mbnmoney.mbn.co.kr",
+                           "time":  "12-31 15:48"
                        }
                    ]
 }

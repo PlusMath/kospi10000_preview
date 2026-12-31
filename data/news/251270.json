@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "넷마블, ‘페이트/그랜드 오더’ 메인스토리 제2부 4장 업데이트",
-                           "link":  "https://www.mk.co.kr/article/12222831",
-                           "source":  "매일경제",
-                           "time":  "12-01 15:42"
-                       },
-                       {
-                           "title":  "카카오·넷마블, 원화 스테이블코인 기반 게임 결제 생태계 구축",
-                           "link":  "https://www.fnnews.com/news/202612010810498285",
-                           "source":  "파이낸셜뉴스",
-                           "time":  "12-01 15:32"
-                       },
-                       {
-                           "title":  "[게임 NOW] 넥슨·넷마블·네오위즈·크래프톤·카카오게임즈·컴투스",
-                           "link":  "https://www.wikileaks-kr.org/news/articleView.html?idxno=195541",
-                           "source":  "wikileaks-kr.org",
-                           "time":  "12-01 16:00"
-                       },
-                       {
-                           "title":  "넷마블 \u0027블소 레볼루션\u0027, 8주년 맞아 거래소-메인 퀘스트 정비",
-                           "link":  "https://www.gamevu.co.kr/news/articleView.html?idxno=62718",
-                           "source":  "gamevu.co.kr",
-                           "time":  "12-01 15:44"
-                       },
-                       {
-                           "title":  "[게임 레이더] 넥슨·넷마블·크래프톤, 이용자 접점 확대…맘스터치 협...",
-                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=203871",
-                           "source":  "thevaluenews.co.kr",
-                           "time":  "12-01 15:10"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "넷마블 ‘솔: 인챈트’, 신규 서버 ‘인피니티’ 오픈…성장·장비 지원",
@@ -647,6 +615,38 @@
                            "link":  "https://www.ppss.kr/news/articleView.html?idxno=329286",
                            "source":  "ppss.kr",
                            "time":  "12-30 15:00"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "\u0027둠스데이\u0027 호불호에도 웃는 넷마블…IP 게임 글로벌 \u0027역주행\u0027",
+                           "link":  "https://www.yna.co.kr/view/AKR20261231104300017?input=1195m",
+                           "source":  "연합뉴스",
+                           "time":  "12-31 14:30"
+                       },
+                       {
+                           "title":  "넷마블 ‘스톤에이지’ IP 신작·엔씨 ‘미스트바운드’, 中 판호 획득",
+                           "link":  "https://biz.chosun.com/it-science/ict/2026/12/31/2XHVKXQVZFFFDE5Y23PGR6NNOE/?utm_source=naver\u0026utm_medium=original\u0026utm_campaign=biz",
+                           "source":  "조선비즈",
+                           "time":  "12-31 14:28"
+                       },
+                       {
+                           "title":  "넷마블 \u0027이블베인\u0027, 쏘고 베는 액션의 재미 한층 깊어진다",
+                           "link":  "https://www.gamevu.co.kr/news/articleView.html?idxno=63648",
+                           "source":  "gamevu.co.kr",
+                           "time":  "12-31 16:02"
+                       },
+                       {
+                           "title":  "넷마블 \u0027칠대죄: 오리진\u0027, 신규 영웅·지역 추가 및 전투 시스템 개편",
+                           "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1440737",
+                           "source":  "daily.hankooki.com",
+                           "time":  "12-31 15:42"
+                       },
+                       {
+                           "title":  "[게임 브리핑] 넷마블·펄어비스·컴투스홀딩스",
+                           "link":  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92520",
+                           "source":  "niceeconomy.co.kr",
+                           "time":  "12-31 15:26"
                        }
                    ]
 }

@@ -94,5 +94,13 @@
                            "source":  "energy-news.co.kr",
                            "time":  "12-30 14:28"
                        }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "SK가스, 내년 1월 국내 LPG가격 동결",
+                           "link":  "http://www.e-platform.net/news/articleView.html?idxno=108363",
+                           "source":  "e-platform.net",
+                           "time":  "12-31 13:58"
+                       }
                    ]
 }

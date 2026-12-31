@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "건설로봇 상용화 속도···GS·현대건설, 현장 실증 데이터 확보 맞손",
-                           "link":  "https://www.smartbizn.com/news/articleView.html?idxno=161184",
-                           "source":  "smartbizn.com",
-                           "time":  "12-01 15:52"
-                       },
-                       {
-                           "title":  "GS·SK 강세에 정유주 온기 확산…덕양에너젠도 폭풍매수",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510061",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-01 15:44"
-                       },
-                       {
-                           "title":  "허태수의 GS, 4세 3인 동시 승진…미래 성장 밑그림은 [제계 PICK]",
-                           "link":  "https://www.newspost.kr/news/articleView.html?idxno=227984",
-                           "source":  "newspost.kr",
-                           "time":  "12-01 15:38"
-                       }
-                   ],
     "2026-12-09":  [
                        {
                            "title":  "데이터센터 착공·스포츠 우승…GS, 하반기 호재의 연속",
@@ -109,6 +89,14 @@
                            "link":  "http://www.4th.kr/news/articleView.html?idxno=2125237",
                            "source":  "4th.kr",
                            "time":  "12-30 15:28"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "[2026 재계 결산⑨] GS 영업이익 4조2507억 97% 증가…폐배터리 자회사는...",
+                           "link":  "https://thetracker.co.kr/View.aspx?No=4381249",
+                           "source":  "thetracker.co.kr",
+                           "time":  "12-31 15:12"
                        }
                    ]
 }

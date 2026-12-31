@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "효성 60년, 조현준의 인사 키워드... \u0027성과엔 보상, 미래엔 기회\u0027",
-                           "link":  "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525866",
-                           "source":  "ilyoseoul.co.kr",
-                           "time":  "12-01 15:42"
-                       },
-                       {
-                           "title":  "효성그룹, 창립 60주년 맞아 대규모 승진 인사",
-                           "link":  "http://www.kwangju.co.kr/article.php?aid=1796106726805894005",
-                           "source":  "kwangju.co.kr",
-                           "time":  "12-01 15:38"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "HS효성 그룹 강화나들길서 플로깅 봉사…\"지역사회와 상생 실현\"",
@@ -335,6 +321,38 @@
                            "link":  "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011979",
                            "source":  "asiatoday.co.kr",
                            "time":  "12-30 15:24"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "“AI 사령관 돼라”… 조현준 효성 회장, ‘AI 에이스’ 인재론 선언",
+                           "link":  "https://www.mk.co.kr/article/12246931",
+                           "source":  "매일경제",
+                           "time":  "12-31 14:51"
+                       },
+                       {
+                           "title":  "조현준 효성 회장 “모든 업무에 AI 결합…2027년 혁신 원년 만들자”",
+                           "link":  "https://www.dizzotv.com/site/data/html_dir/2026/12/31/2026123180061.html",
+                           "source":  "dizzotv.com",
+                           "time":  "12-31 16:02"
+                       },
+                       {
+                           "title":  "[신년사] 조현준 \"AI에 악착같이 질문하라\"…백년 효성 그린다",
+                           "link":  "https://www.apnews.kr/news/articleView.html?idxno=3054809",
+                           "source":  "apnews.kr",
+                           "time":  "12-31 15:50"
+                       },
+                       {
+                           "title":  "HS효성, \u0027올해의 자랑스러운 HS효성인상\u0027에 이은배 PL…베트남 투자비 절...",
+                           "link":  "http://www.popcornnews.net/news/articleView.html?idxno=146108",
+                           "source":  "popcornnews.net",
+                           "time":  "12-31 15:18"
+                       },
+                       {
+                           "title":  "효성 조현준 \"자유자재 활용하되 주도권 갖는 AI 에이스 돼야\"",
+                           "link":  "https://imnews.imbc.com/news/2026/econo/article/10004493_36932.html",
+                           "source":  "imnews.imbc.com",
+                           "time":  "12-31 15:56"
                        }
                    ]
 }

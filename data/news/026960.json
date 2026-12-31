@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "함양~창녕 고속도로 개통…경남 내륙 동서 교통축 연결",
-                           "link":  "https://news.bbsi.co.kr/news/articleView.html?idxno=4122225",
-                           "source":  "bbsi.co.kr",
-                           "time":  "12-01 15:48"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "재무 안정 필요한 IS동서, 건설부문 수익성 반전 모색",
@@ -181,6 +173,14 @@
                            "link":  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027220",
                            "source":  "spotvnews.co.kr",
                            "time":  "12-28 14:42"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "\u0027커피믹스\u0027 세계 최초 개발한 김재명 동서 명예회장 별세",
+                           "link":  "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190186.html",
+                           "source":  "tvchosun.com",
+                           "time":  "12-31 15:51"
                        }
                    ]
 }

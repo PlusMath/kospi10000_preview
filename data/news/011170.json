@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "롯데케미칼 11월 관심도 전월비 82.6% 급등...고부가 사업재편 및 기부소...",
-                           "link":  "https://www.thebigdata.co.kr/view.php?ud=202612011020054950d0a8833aad_23",
-                           "source":  "thebigdata.co.kr",
-                           "time":  "12-01 10:52"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "신평 3사, 롯데케미칼 신용등급 \u0027A+\u0027로 일제히 강등",
@@ -237,6 +229,14 @@
                            "link":  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451940",
                            "source":  "einfomax.co.kr",
                            "time":  "12-30 15:08"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "롯데케미칼, 주주환원 목표 대비 3분의1…자사주 활용 \u0027시험대\u0027",
+                           "link":  "https://www.bloter.net/news/articleView.html?idxno=682929",
+                           "source":  "bloter.net",
+                           "time":  "12-31 16:00"
                        }
                    ]
 }

@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "SKC, 11월 30일 7만1700원 마감…4.67% 상승",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=414263",
-                           "source":  "vegannews.co.kr",
-                           "time":  "12-01 06:14"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "SKC, 반등 경영 역량 집중으로 임원 조직개편…반도체 사업 리더십 승부...",
@@ -77,6 +69,14 @@
                            "link":  "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011509",
                            "source":  "asiatoday.co.kr",
                            "time":  "12-29 16:26"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "[2026 리그테이블-유증주관] 한투, \u0027삼바·SKC\u0027 빅딜 잡고 1위",
+                           "link":  "https://news.einfomax.co.kr/news/articleView.html?idxno=4452038",
+                           "source":  "einfomax.co.kr",
+                           "time":  "12-31 09:32"
                        }
                    ]
 }

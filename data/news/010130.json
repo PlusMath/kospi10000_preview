@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "고려아연 온산제련소, 울산적십자사에 1억 후원금…김장 봉사도",
-                           "link":  "https://www.yna.co.kr/view/AKR20261201122900057?input=1195m",
-                           "source":  "연합뉴스",
-                           "time":  "12-01 14:42"
-                       },
-                       {
-                           "title":  "고려아연 온산제련소, 인도주의 사업 팔 걷어…\"상생 실천\"",
-                           "link":  "https://www.newsis.com/view/NISX20261201_0003890563",
-                           "source":  "뉴시스",
-                           "time":  "12-01 13:57"
-                       },
-                       {
-                           "title":  "[사회공헌 Pick] HS효성첨단소재·고려아연, 지역사회공헌·겨울김장 나...",
-                           "link":  "https://www.lcnews.co.kr/news/articleView.html?idxno=212325",
-                           "source":  "lcnews.co.kr",
-                           "time":  "12-01 14:30"
-                       },
-                       {
-                           "title":  "고려아연 최 회장 일가, 사방이 ‘돈맥경화’…주가 130만원 넘어야 ‘...",
-                           "link":  "https://swtvnews.com/news/newsview.php?ncode=1065583997831191",
-                           "source":  "swtvnews.com",
-                           "time":  "12-01 15:42"
-                       },
-                       {
-                           "title":  "최윤범 고려아연 회장, 美 제련소 차입 부담 \u0027조기 가동\u0027으로 푼다",
-                           "link":  "https://www.insightkorea.co.kr/news/articleView.html?idxno=260156",
-                           "source":  "insightkorea.co.kr",
-                           "time":  "12-01 15:40"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "최윤범 고려아연 회장, 암참 \u0027대미 투자 리더십\u0027 수상…공급망 강화 공...",
@@ -707,6 +675,38 @@
                            "link":  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726631",
                            "source":  "newsfreezone.co.kr",
                            "time":  "12-30 15:44"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "최윤범號 고려아연, 사법리스크 해소…\"내년 주총 경영권 방어에 힘 실...",
+                           "link":  "https://www.newsis.com/view/NISX20261231_0003930599",
+                           "source":  "뉴시스",
+                           "time":  "12-31 10:39"
+                       },
+                       {
+                           "title":  "영풍·MBK, 고려아연 공모 비판 반박…“독립성 확보가 핵심”",
+                           "link":  "https://www.mydaily.co.kr/page/view/2026123113270576589",
+                           "source":  "mydaily.co.kr",
+                           "time":  "12-31 13:30"
+                       },
+                       {
+                           "title":  "고려아연-UNIST, 호주산 그린수소 공급망 최적화 기술 공동 개발",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333813",
+                           "source":  "thepublic.kr",
+                           "time":  "12-31 13:26"
+                       },
+                       {
+                           "title":  "고려아연 최윤범 회장, 2.5조 유상증자 의혹 \u0027불기소\u0027",
+                           "link":  "https://www.mdtoday.co.kr/news/articleView.html?idxno=634507",
+                           "source":  "mdtoday.co.kr",
+                           "time":  "12-31 12:14"
+                       },
+                       {
+                           "title":  "\u002775년 동업\u0027 균열, 고려아연 경영권 분쟁... 공정위 판단 주목",
+                           "link":  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298743\u0026CMPT_CD=P0010\u0026utm_source=naver\u0026utm_medium=newsearch\u0026utm_campaign=naver_news",
+                           "source":  "ohmynews.com",
+                           "time":  "12-31 15:32"
                        }
                    ]
 }

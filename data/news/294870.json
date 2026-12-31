@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "강민석 IPARK현대산업개발 대표 “최고의 품질이 최고의 서비스”",
-                           "link":  "https://biz.chosun.com/real_estate/real_estate_general/2026/12/01/Q4PPPLQ4SJCDNBXDPNLMQNVZ34/?utm_source=naver\u0026utm_medium=original\u0026utm_campaign=biz",
-                           "source":  "조선비즈",
-                           "time":  "12-01 15:25"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "IPARK현대산업개발, 용산 ‘아이파크 주거벨트’ 구축 시동",
@@ -231,6 +223,26 @@
                            "link":  "https://biz.chosun.com/real_estate/real_estate_general/2026/12/30/YWMRDDOQ2JG6TIG4VHMU4LLSE4/?utm_source=naver\u0026utm_medium=original\u0026utm_campaign=biz",
                            "source":  "조선비즈",
                            "time":  "12-30 15:41"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "IPARK현대산업개발, 이웃과 함께한 사회공헌 활동 100회",
+                           "link":  "https://www.m-joongang.com/news/articleView.html?idxno=403515",
+                           "source":  "m-joongang.com",
+                           "time":  "12-31 13:06"
+                       },
+                       {
+                           "title":  "IPARK현대산업개발, 12개 도시정비사업 잇단 수주…6조8,216억원 달성",
+                           "link":  "https://www.tournews21.com/news/articleView.html?idxno=151468",
+                           "source":  "tournews21.com",
+                           "time":  "12-31 13:56"
+                       },
+                       {
+                           "title":  "IPARK현대산업개발, 분당 목련마을 재건축 설계에 역량 집중…강민석 대...",
+                           "link":  "https://www.gokorea.kr/news/articleView.html?idxno=891070",
+                           "source":  "gokorea.kr",
+                           "time":  "12-31 08:32"
                        }
                    ]
 }

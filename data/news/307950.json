@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "디지털 전환 기대에 IT서비스주 매수 봇물… 현대오토에버·포스코DX 무...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510066",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-01 15:54"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "[휴머노이드 양산의 조건⑤] 포스코퓨처엠·현대오토에버 계약서로 본 ...",
@@ -247,6 +239,20 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248677",
                            "source":  "job-post.co.kr",
                            "time":  "12-30 15:00"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "현대오토에버, 1년 만에 또 대표 교체…김윤구 이어 류석문도 중도 사임",
+                           "link":  "http://www.newskr.kr/news/articleView.html?idxno=109453",
+                           "source":  "newskr.kr",
+                           "time":  "12-31 12:28"
+                       },
+                       {
+                           "title":  "현대오토에버, 류석문 대표 사임…김정원 재경사업부장 대표직 승계",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309791",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-31 11:50"
                        }
                    ]
 }

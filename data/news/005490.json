@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "POSCO홀딩스 25만7000원…3분기 주당 2000원 배당",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242154",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-01 13:40"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "POSCO홀딩스 26만원…3분기 배당은 주당 2000원",
@@ -259,6 +251,14 @@
                            "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089107",
                            "source":  "newsclaim.co.kr",
                            "time":  "12-30 07:46"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "POSCO홀딩스 29만1,500원…호주 리튬광산 지분 인수 마무리",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248928",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-31 14:28"
                        }
                    ]
 }

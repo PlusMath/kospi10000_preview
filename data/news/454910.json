@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "두산로보틱스, 원엑시아 기반 북미 거점 확대 본격화…인수 1년만에 솔...",
-                           "link":  "https://www.wikileaks-kr.org/news/articleView.html?idxno=195584",
-                           "source":  "wikileaks-kr.org",
-                           "time":  "12-01 17:06"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "두산로보틱스 5만8700원 마감…오후 약세 뒤 상승 전환",
@@ -217,6 +209,26 @@
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519278",
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-30 15:36"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "블록체인 로봇 시대 오나…레인보우로보틱스·두산로보틱스 실적호전 기...",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519537",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-31 09:14"
+                       },
+                       {
+                           "title":  "두산로보틱스, 동남아 협동로봇 판매 목표 달성률 52%에 그쳐",
+                           "link":  "http://www.koreastocknews.com/news/articleView.html?idxno=123179",
+                           "source":  "koreastocknews.com",
+                           "time":  "12-31 14:00"
+                       },
+                       {
+                           "title":  "두산로보틱스, 300대 MOU 절반 넘겼다…잔여 143대 \u0027개별 발주\u0027",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309805",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-31 13:56"
                        }
                    ]
 }

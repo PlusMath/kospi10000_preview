@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "HD현대일렉트릭 48만3500원…3분기 수주잔고 88억달러",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242164",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-01 13:42"
-                       },
-                       {
-                           "title":  "트럼프 가족 AI 데이터센터 투자 확대…LS ELECTRIC·HD현대일렉트릭 주...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509786",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-01 05:00"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "블랙록이 다시 베팅한 AI 산업…HD현대일렉트릭·효성중공업까지 온기 ...",
@@ -387,22 +373,30 @@
                    ],
     "2026-12-30":  [
                        {
-                           "title":  "HD현대일렉트릭 57만3,000원…오후 0.87% 하락",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248702",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-30 15:30"
+                           "title":  "[분석] HD현대일렉트릭 2225억 풍력 EPC 수주…\u0027텀 시트\u0027 선서명 구조",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309653",
+                           "source":  "financialpost.co.kr",
+                           "time":  "12-30 19:28"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "HD현대일렉트릭, 변압기 공급난 장기화에 증설 속도",
+                           "link":  "http://datanews.co.kr/news/article.html?no=148405",
+                           "source":  "datanews.co.kr",
+                           "time":  "12-31 08:42"
                        },
                        {
-                           "title":  "데이터센터 짓는데 빚까지 동원…HD현대일렉트릭·효성중공업 눈여겨 봐...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519176",
+                           "title":  "[코스피·코스닥, 대우건설 삼성SDI HD현대일렉트릭 포스코퓨처엠 삼성...",
+                           "link":  "https://www.public25.com/news/articleView.html?idxno=61419",
+                           "source":  "public25.com",
+                           "time":  "12-31 08:14"
+                       },
+                       {
+                           "title":  "전력망 투자에 구리까지 부족…HD현대일렉트릭·효성중공업 관심",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519443",
                            "source":  "pinpointnews.co.kr",
-                           "time":  "12-30 11:06"
-                       },
-                       {
-                           "title":  "[시선집중] HD현대일렉트릭 美 법인, 인종·출신국 차별·보복 해고 피소...",
-                           "link":  "https://www.the-today.com/news/articleView.html?idxno=95922",
-                           "source":  "the-today.com",
-                           "time":  "12-30 09:48"
+                           "time":  "12-31 06:46"
                        }
                    ]
 }

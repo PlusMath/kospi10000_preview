@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "LG, 광화문광장 전광판에 \u0027미소 사진\u0027 60점 전시",
-                           "link":  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005974417",
-                           "source":  "mbnmoney.mbn.co.kr",
-                           "time":  "12-01 15:58"
-                       },
-                       {
-                           "title":  "삼성·LG 휴머노이드 CES 출격…\u0027일하는 로봇\u0027 경쟁 본격화",
-                           "link":  "http://www.inews24.com/view/2032473",
-                           "source":  "inews24.com",
-                           "time":  "12-01 15:54"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "\"AI와 미소로 정리하는 2026년\"...SK·LG, 이색 마케팅 \u0027눈길\u0027",
@@ -241,6 +227,14 @@
                            "link":  "https://www.it-b.co.kr/news/articleView.html?idxno=91317",
                            "source":  "it-b.co.kr",
                            "time":  "12-29 16:00"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "팬이 뽑은 치어리더 1위는? LG 트윈스 응원단 양효주",
+                           "link":  "https://www.kyeonggi.com/article/20261231580150",
+                           "source":  "kyeonggi.com",
+                           "time":  "12-31 15:52"
                        }
                    ]
 }

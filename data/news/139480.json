@@ -1,30 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "“장보고 모은 스탬프로 할인·굿즈 혜택”…이마트, ‘e리워드’ 출시",
-                           "link":  "https://www.sedaily.com/article/20121267?ref=naver",
-                           "source":  "서울경제",
-                           "time":  "12-01 14:56"
-                       },
-                       {
-                           "title":  "\"장보러 왔다가 1000만원 행운까지\" 이마트, 로열티 프로그램 \u0027e리워드\u0027...",
-                           "link":  "https://www.hidomin.com/news/articleView.html?idxno=731871",
-                           "source":  "hidomin.com",
-                           "time":  "12-01 15:54"
-                       },
-                       {
-                           "title":  "롯데하이마트, 12월 \u0027연말 총결산 세일\u0027…\"이사·혼수 가전 최대 600만 원...",
-                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=329315",
-                           "source":  "thepublic.kr",
-                           "time":  "12-01 15:24"
-                       },
-                       {
-                           "title":  "이마트, 장 볼수록 쌓이는 스탬프 ‘e리워드’ 상시 운영",
-                           "link":  "https://www.knnews.co.kr/news/articleView.php?idxno=1556357",
-                           "source":  "knnews.co.kr",
-                           "time":  "12-01 14:54"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "한우도 미국산 스테이크도 반값…이마트·롯데마트 연말 할인 맞불",
@@ -679,6 +653,38 @@
                            "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1440073",
                            "source":  "daily.hankooki.com",
                            "time":  "12-30 15:38"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "이마트, 2027년 새해 맞이 \u0027고래잇 페스타\u0027",
+                           "link":  "https://www.news1.kr/photos/8289862",
+                           "source":  "뉴스1",
+                           "time":  "12-31 13:47"
+                       },
+                       {
+                           "title":  "\u0027명절 선물에도 웰니스 열풍\u0027…이마트, 자연주의 선물세트 확대",
+                           "link":  "https://www.cnbnews.com/news/articleView.html?idxno=1030995",
+                           "source":  "cnbnews.com",
+                           "time":  "12-31 15:20"
+                       },
+                       {
+                           "title":  "“다이소 잡으러 집 앞까지 왔다”…이마트, 에브리데이에 와우샵 입점",
+                           "link":  "https://www.mk.co.kr/article/12246841",
+                           "source":  "매일경제",
+                           "time":  "12-31 13:15"
+                       },
+                       {
+                           "title":  "[2026 재계 결산⑩] 신세계, 백화점 강남점 4조 시대…이마트 오프라인...",
+                           "link":  "https://thetracker.co.kr/View.aspx?No=4381252",
+                           "source":  "thetracker.co.kr",
+                           "time":  "12-31 15:57"
+                       },
+                       {
+                           "title":  "[똑똑한소비] 쿠팡, 이마트, CU, 롯데홈쇼핑, 신세계면세점, 쇼피, 이케...",
+                           "link":  "https://www.ekn.kr/web/view.php?key=20261231025150088",
+                           "source":  "ekn.kr",
+                           "time":  "12-31 14:30"
                        }
                    ]
 }

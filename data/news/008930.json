@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "[민주 약국] 동국제약·한미사이언스·한국유나이티드제약",
-                           "link":  "http://www.iminju.net/news/articleView.html?idxno=173436",
-                           "source":  "iminju.net",
-                           "time":  "12-01 17:38"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "한미사이언스, 6만1300원 마감…52주 최고 종가",
@@ -163,6 +155,26 @@
                            "link":  "http://www.bokuennews.com/news/article.html?no=289403",
                            "source":  "bokuennews.com",
                            "time":  "12-30 08:42"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "한미사이언스, 무가당 두유 누적 827만팩 판매",
+                           "link":  "https://biz.chosun.com/science-chosun/bio/2026/12/31/SRNSAOZGO5BPDHSKNRG3UNQJ64/?utm_source=naver\u0026utm_medium=original\u0026utm_campaign=biz",
+                           "source":  "조선비즈",
+                           "time":  "12-31 15:20"
+                       },
+                       {
+                           "title":  "[제약·바이오 브리핑]한미사이언스·시지바이오·광동제약·셀트리온·...",
+                           "link":  "https://www.businessplus.kr/news/articleView.html?idxno=122403",
+                           "source":  "businessplus.kr",
+                           "time":  "12-31 14:16"
+                       },
+                       {
+                           "title":  "한미사이언스, 파크골프에 영양 더하다…\u0027케어미\u0027 마케팅",
+                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=900344",
+                           "source":  "hansbiz.co.kr",
+                           "time":  "12-31 15:32"
                        }
                    ]
 }

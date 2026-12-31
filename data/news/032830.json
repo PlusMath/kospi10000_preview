@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "삼성생명·화재 인사통 맞교환…CEO 등용문 이어질까",
-                           "link":  "https://www.mk.co.kr/article/12222819",
-                           "source":  "매일경제",
-                           "time":  "12-01 15:33"
-                       },
-                       {
-                           "title":  "삼성생명, 글로벌사업본부 신설",
-                           "link":  "https://news.dealsitetv.com/articles/179460",
-                           "source":  "dealsitetv.com",
-                           "time":  "12-01 15:08"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "[삼성생명 해묵은 숙제]② 보험료로 산 주식..180배 불어난 경영권 버팀...",
@@ -265,6 +251,38 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248684",
                            "source":  "job-post.co.kr",
                            "time":  "12-30 15:02"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "올해 생보사 배타적사용권 2배 증가…삼성생명·한화손보 업권 최다",
+                           "link":  "https://www.newsis.com/view/NISX20261231_0003931293",
+                           "source":  "뉴시스",
+                           "time":  "12-31 14:26"
+                       },
+                       {
+                           "title":  "삼성생명, 의료자문 생보업계 최다…보험금 일부 지급률도 업계 최고",
+                           "link":  "https://news.tf.co.kr/read/economy/2407028.htm",
+                           "source":  "tf.co.kr",
+                           "time":  "12-31 14:34"
+                       },
+                       {
+                           "title":  "[DQN] 삼성생명 투자손익 성장세 두각…한화생명 빅3 중 수익성 최하 [2...",
+                           "link":  "https://www.fntimes.com/html/view.php?ud=202612011611189812ed56b8e1f8_18",
+                           "source":  "fntimes.com",
+                           "time":  "12-31 11:16"
+                       },
+                       {
+                           "title":  "\u0027수련선수 신화\u0027 여자농구 삼성생명 김단비, 2027년 1월 3일 홈경기서 은...",
+                           "link":  "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553828754",
+                           "source":  "sportalkorea.com",
+                           "time":  "12-31 10:54"
+                       },
+                       {
+                           "title":  "삼성생명, 삼성화재·생명 英·美 대형 보험사 인수 보도 관련 입장",
+                           "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16314860",
+                           "source":  "topstarnews.net",
+                           "time":  "12-31 10:32"
                        }
                    ]
 }

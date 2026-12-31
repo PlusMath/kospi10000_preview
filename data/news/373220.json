@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "LG에너지솔루션 오창에너지플랜트, \u00272026 지역사회공헌 인정제 시상식\u0027...",
-                           "link":  "https://www.dynews.co.kr/news/articleView.html?idxno=876554",
-                           "source":  "dynews.co.kr",
-                           "time":  "12-01 15:48"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "LG에너지솔루션, 2조원 규모 美 배터리 법인 출자 2년 연기",
@@ -153,6 +145,20 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248408",
                            "source":  "job-post.co.kr",
                            "time":  "12-29 15:20"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "CATL 전고체 배터리 투자… 삼성SDI·LG에너지솔루션 매수 노려라",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519728",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-31 15:40"
+                       },
+                       {
+                           "title":  "LG에너지솔루션, 36만5,000원…연말 2.96% 상승",
+                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248938",
+                           "source":  "job-post.co.kr",
+                           "time":  "12-31 14:58"
                        }
                    ]
 }

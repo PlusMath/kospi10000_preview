@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "LG유플러스, 임직원 자발적 기부금으로 장애아동 가정 지원",
-                           "link":  "https://www.ziksir.com/news/articleView.html?idxno=155307",
-                           "source":  "ziksir.com",
-                           "time":  "12-01 15:58"
-                       },
-                       {
-                           "title":  "LG유플러스, 평촌2센터 직원 사망 사고 산재 인정",
-                           "link":  "http://www.koreastocknews.com/news/articleView.html?idxno=122588",
-                           "source":  "koreastocknews.com",
-                           "time":  "12-01 15:24"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "LG유플러스, 디지털 취약계층 교육 200회 돌파...범죄 예방부터 AI 활용...",
@@ -429,6 +415,26 @@
                            "link":  "http://www.popcornnews.net/news/articleView.html?idxno=145992",
                            "source":  "popcornnews.net",
                            "time":  "12-30 16:00"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "LG유플러스, 임직원 기부금 4000만원 전달…장애인 가정·참전유공자 지...",
+                           "link":  "https://www.todayeconomic.com/news/article.html?no=33528",
+                           "source":  "todayeconomic.com",
+                           "time":  "12-31 14:44"
+                       },
+                       {
+                           "title":  "LG유플러스, 연말연시 통신량 급증 대비...\u0027AI 네트워크\u0027 비상운영",
+                           "link":  "http://www.bizwnews.com/news/articleView.html?idxno=156809",
+                           "source":  "bizwnews.com",
+                           "time":  "12-31 06:28"
+                       },
+                       {
+                           "title":  "[ESG] 한화손보, 가족돌봄여성에 1억6400만원…LG유플러스, 취약계층 4천...",
+                           "link":  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2434681",
+                           "source":  "webeconomy.co.kr",
+                           "time":  "12-31 01:10"
                        }
                    ]
 }

@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-01":  [
-                       {
-                           "title":  "현대제철 당진제철소, \u0027나눔 사진전\u0027 모금액 등 이웃돕기 성금 1807만원...",
-                           "link":  "http://www.cctimes.kr/news/articleView.html?idxno=939938",
-                           "source":  "cctimes.kr",
-                           "time":  "12-01 14:10"
-                       }
-                   ],
     "2026-12-02":  [
                        {
                            "title":  "현대제철, 한수원과 이산화탄소 포집·활용 기술개발 ‘맞손’",
@@ -519,6 +511,32 @@
                            "link":  "http://www.ferrotimes.com/news/articleView.html?idxno=52348",
                            "source":  "ferrotimes.com",
                            "time":  "12-30 10:26"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "현대제철, \u0027H ONE\u0027 용접 H형강 첫 공급…대형 건축용 강재 시장 공략",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519501",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-31 08:34"
+                       },
+                       {
+                           "title":  "현대제철, 인천 제물포구에 3천만원 상당 쌀 기탁",
+                           "link":  "https://www.joongboo.com/news/articleView.html?idxno=363746665",
+                           "source":  "joongboo.com",
+                           "time":  "12-31 11:24"
+                       },
+                       {
+                           "title":  "현대제철, 생산 현장 넘어 고객·사내 업무까지…전사 AI 혁신 가속",
+                           "link":  "https://www.g-enews.com/view.php?ud=202612310940275220112616b072_1",
+                           "source":  "g-enews.com",
+                           "time":  "12-31 09:46"
+                       },
+                       {
+                           "title":  "현대제철, 통합 고객 플랫폼 \u0027HCORE STORE\u0027 구축…전사 AX 추진",
+                           "link":  "http://www.newswatch.kr/news/articleView.html?idxno=82529",
+                           "source":  "newswatch.kr",
+                           "time":  "12-31 09:44"
                        }
                    ]
 }
