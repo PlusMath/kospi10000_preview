@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "재무 안정 필요한 IS동서, 건설부문 수익성 반전 모색",
-                           "link":  "https://www.wikileaks-kr.org/news/articleView.html?idxno=195641",
-                           "source":  "wikileaks-kr.org",
-                           "time":  "12-02 15:32"
-                       },
-                       {
-                           "title":  "아이에스동서, 환경사업 반등...폐배터리가 끌고 폐기물이 받쳤다",
-                           "link":  "https://www.newsway.co.kr/news/view?ud=2026120211000424327",
-                           "source":  "newsway.co.kr",
-                           "time":  "12-02 15:18"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "화성특례시, 철도 9개 사업 국가계획안 진입…동서 교통 격차 해소는 남...",
@@ -181,6 +167,14 @@
                            "link":  "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190186.html",
                            "source":  "tvchosun.com",
                            "time":  "12-31 15:51"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "“역 양쪽에 광장이”…위트레흐트 중앙역의 동서 연결",
+                           "link":  "https://www.vegannews.co.kr/news/article.html?no=435009",
+                           "source":  "vegannews.co.kr",
+                           "time":  "01-01 16:02"
                        }
                    ]
 }

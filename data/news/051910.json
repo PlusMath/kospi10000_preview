@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "美, 한국산 고흡수성수지 반덤핑 재심 절차 돌입…LG화학, 석유화학 위...",
-                           "link":  "https://www.greened.kr/news/articleView.html?idxno=356146",
-                           "source":  "greened.kr",
-                           "time":  "12-02 15:06"
-                       },
-                       {
-                           "title":  "\u00272.6% 굴욕\u0027 씻는다…LG화학, 양극재 빼고 반도체·로봇에 사활",
-                           "link":  "https://www.newstopkorea.com/ko-kr/articles/49350",
-                           "source":  "newstopkorea.com",
-                           "time":  "12-02 07:02"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "LG화학, ‘2026 환경안전 파트너스 데이’ 개최",
@@ -439,22 +425,30 @@
                    ],
     "2026-12-31":  [
                        {
-                           "title":  "LG화학, 내년 영업익 3배 전망에도 목표가 40만원으로 하향-KB證",
-                           "link":  "https://www.fnnews.com/news/202612301831435601",
-                           "source":  "파이낸셜뉴스",
-                           "time":  "12-31 06:00"
+                           "title":  "KB증권 \"LG화학 목표주가 하향, 2027년 양극재 공장 가동률은 회복 기대...",
+                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=455685",
+                           "source":  "businesspost.co.kr",
+                           "time":  "12-31 11:14"
                        },
                        {
                            "title":  "석화업계 살리려던 6744억원 정부 지원도 英 반덤핑 쟁점으로…LG화학·...",
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519597",
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-31 10:30"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "LG화학 채용·연봉·복지… 김동춘 대표와 첨단소재 전환",
+                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089578",
+                           "source":  "newsclaim.co.kr",
+                           "time":  "01-01 08:10"
                        },
                        {
-                           "title":  "석유화학 재편, 승인 2곳뿐…LG화학·에쓰오일·SK지오센트릭 합의 내년...",
-                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309685",
-                           "source":  "financialpost.co.kr",
-                           "time":  "12-31 07:46"
+                           "title":  "[단독] 美 ESS 화재 수질오염 소송 합의…운영사 1865만달러, LG화학 청구...",
+                           "link":  "https://www.the-today.com/news/articleView.html?idxno=96023",
+                           "source":  "the-today.com",
+                           "time":  "01-01 07:14"
                        }
                    ]
 }

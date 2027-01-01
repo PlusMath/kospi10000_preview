@@ -138,5 +138,13 @@
                            "source":  "businesspost.co.kr",
                            "time":  "12-31 07:00"
                        }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "하나금융지주 채용·연봉·복지… 함영주 회장과 3분기 역대 최대",
+                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089580",
+                           "source":  "newsclaim.co.kr",
+                           "time":  "01-01 08:10"
+                       }
                    ]
 }

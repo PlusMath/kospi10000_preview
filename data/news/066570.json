@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "LG전자, 스마트팩토리 글로벌 수주 속도전",
-                           "link":  "https://www.mk.co.kr/article/12224030",
-                           "source":  "매일경제",
-                           "time":  "12-02 15:48"
-                       },
-                       {
-                           "title":  "LG전자, \u0027CES 2027\u0027서 피지컬 AI 비전 제시… 이족보행 로봇 \u0027클로이드\u0027 ...",
-                           "link":  "http://www.biztribune.co.kr/news/articleView.html?idxno=363641",
-                           "source":  "biztribune.co.kr",
-                           "time":  "12-02 15:22"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "“복잡한 배선 사라진다”… LG전자, 차세대 사이니지 첫선",
@@ -695,6 +681,38 @@
                            "link":  "https://www.handmk.com/news/articleView.html?idxno=46488",
                            "source":  "handmk.com",
                            "time":  "12-31 14:44"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "LG전자 베스트샵 인천본점, 매장 새단장 1주년 기념행사 진행",
+                           "link":  "https://biz.chosun.com/industry/business_info/2027/01/01/CMJ35ITSEJDU7HVLGMBVHKSGI4/?utm_source=naver\u0026utm_medium=original\u0026utm_campaign=biz",
+                           "source":  "조선비즈",
+                           "time":  "01-01 10:01"
+                       },
+                       {
+                           "title":  "LG전자, CES 2027서 AI 통합 전장 솔루션 \u0027LG 온스파이어\u0027 공개",
+                           "link":  "https://www.newspost.kr/news/articleView.html?idxno=229002",
+                           "source":  "newspost.kr",
+                           "time":  "01-01 11:46"
+                       },
+                       {
+                           "title":  "LG전자, AI 전장 솔루션으로 사업 확장···완성차 고객사 확보가 관건",
+                           "link":  "https://www.polinews.co.kr/news/articleView.html?idxno=752159",
+                           "source":  "polinews.co.kr",
+                           "time":  "01-01 15:33"
+                       },
+                       {
+                           "title":  "LG전자 베스트샵 노은점, \u0027올해의 전문점 우수상\u0027 2년 연속 수상…2027 새...",
+                           "link":  "https://www.gokorea.kr/news/articleView.html?idxno=891000",
+                           "source":  "gokorea.kr",
+                           "time":  "01-01 14:00"
+                       },
+                       {
+                           "title":  "LG전자 베스트샵 불당대로점, 개점 20주년 할인행사…OLED TV부터 워시콤...",
+                           "link":  "http://www.e2news.com/news/articleView.html?idxno=337631",
+                           "source":  "e2news.com",
+                           "time":  "01-01 09:26"
                        }
                    ]
 }

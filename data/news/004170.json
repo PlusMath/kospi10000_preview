@@ -1,30 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "[포토] 광주신세계, 헌혈로 지역사회와 생명나눔 \u0027따뜻\u0027",
-                           "link":  "https://view.asiae.co.kr/article/2026120214121117997",
-                           "source":  "아시아경제",
-                           "time":  "12-02 15:25"
-                       },
-                       {
-                           "title":  "롯데·신세계, \u0027디벨로퍼\u0027 역량 확장…공간 서비스·기술 고도화 나서",
-                           "link":  "http://www.srtimes.kr/news/articleView.html?idxno=219290",
-                           "source":  "srtimes.kr",
-                           "time":  "12-02 15:56"
-                       },
-                       {
-                           "title":  "신세계 센텀시티, 부산 로컬 브랜드 알린다…‘부산슈퍼 홀리데이’ 팝...",
-                           "link":  "http://www.inews24.com/view/2033020",
-                           "source":  "inews24.com",
-                           "time":  "12-02 15:53"
-                       },
-                       {
-                           "title":  "신세계그룹, 정용진 회장 \u0027본업 경재력 강화\u0027 通…이마트 총매출 5조 돌...",
-                           "link":  "http://www.sisacast.kr/news/articleView.html?idxno=102659",
-                           "source":  "sisacast.kr",
-                           "time":  "12-02 14:44"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "대구 신세계 개점 10년…장학금 전달·집수리 지원",
@@ -451,6 +425,20 @@
                            "link":  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005996008",
                            "source":  "mbnmoney.mbn.co.kr",
                            "time":  "12-31 15:48"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "정용진 신세계 회장, 트럼프 주최 신년행사 참석",
+                           "link":  "https://www.sisajournal.com/news/articleView.html?idxno=399435",
+                           "source":  "sisajournal.com",
+                           "time":  "01-01 15:44"
+                       },
+                       {
+                           "title":  "광주신세계, 설 선물세트 사전예약…최대 20% 할인",
+                           "link":  "https://www.joongangenews.com/news/articleView.html?idxno=574649",
+                           "source":  "joongangenews.com",
+                           "time":  "01-01 15:30"
                        }
                    ]
 }

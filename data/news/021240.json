@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "공기청정기 이어 매트리스까지…中사업 판 키우는 코웨이",
-                           "link":  "https://www.sedaily.com/article/20121955?ref=naver",
-                           "source":  "서울경제",
-                           "time":  "12-02 18:00"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "코웨이, 정수기·공기청정기·비데 브랜드 평가 1위",
@@ -543,10 +535,22 @@
                    ],
     "2026-12-31":  [
                        {
-                           "title":  "코웨이, 브랜드스탁 \u0027대한민국 100대 브랜드\u0027 18년 연속 선정…30위",
-                           "link":  "https://www.betanews.net/article/view/beta202612310066",
-                           "source":  "betanews.net",
-                           "time":  "12-31 15:26"
+                           "title":  "코웨이, 18년 연속 대한민국 100대 브랜드 선정",
+                           "link":  "https://www.thelec.kr/news/articleView.html?idxno=67643",
+                           "source":  "thelec.kr",
+                           "time":  "12-31 20:50"
+                       },
+                       {
+                           "title":  "\u003c신제품·신기술\u003e코웨이, 헤드보드 접고 펼치는 침대 주목",
+                           "link":  "https://biz.heraldcorp.com/article/10985609?ref=naver",
+                           "source":  "헤럴드경제",
+                           "time":  "12-31 16:20"
+                       },
+                       {
+                           "title":  "\u0027매출 5조 눈앞\u0027 코웨이, 제품 혁신으로 브랜드 경쟁력 입증",
+                           "link":  "http://www.srtimes.kr/news/articleView.html?idxno=221833",
+                           "source":  "srtimes.kr",
+                           "time":  "12-31 17:08"
                        },
                        {
                            "title":  "[위클리오늘] 아모레퍼시픽, 이랜드월드, 코웨이(12.31)",
@@ -555,22 +559,10 @@
                            "time":  "12-31 15:58"
                        },
                        {
-                           "title":  "[산업 브리핑] 코웨이·교원그룹·브리타",
+                           "title":  "[산업 브리핑] 코웨이·교원그룹",
                            "link":  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92522",
                            "source":  "niceeconomy.co.kr",
                            "time":  "12-31 15:26"
-                       },
-                       {
-                           "title":  "코웨이 \u00275조 클럽\u0027 눈앞, 청호 새 주인⋯렌털업계 지각변동",
-                           "link":  "http://www.inews24.com/view/9994051",
-                           "source":  "inews24.com",
-                           "time":  "12-31 14:03"
-                       },
-                       {
-                           "title":  "[유통 레이더] 롯데홈쇼핑·BGF리테일·코웨이, 소비자 공략…신년 특집...",
-                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204934",
-                           "source":  "thevaluenews.co.kr",
-                           "time":  "12-31 12:44"
                        }
                    ]
 }

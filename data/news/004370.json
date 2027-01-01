@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "K-푸드 수출 확대 기대감… CJ제일제당·농심·오리온도 상승랠리 합류",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510489",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-02 16:00"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "일본서 입소문 난 삼계탕사발면…농심, 봉지면으로 외국인 관광객 공략",
@@ -459,6 +451,14 @@
                            "link":  "https://www.kyeonggi.com/article/20261230580168",
                            "source":  "kyeonggi.com",
                            "time":  "12-30 13:33"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "[2027 신년사] 송태성 한농연중앙연합회장 \"농심, 정부·정치권에 가감...",
+                           "link":  "https://www.agrinet.co.kr/news/articleView.html?idxno=410083",
+                           "source":  "agrinet.co.kr",
+                           "time":  "01-01 00:02"
                        }
                    ]
 }

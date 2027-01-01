@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "OCI홀딩스 4.37% 상승 마감…기관 순매수 104억원대",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=414908",
-                           "source":  "vegannews.co.kr",
-                           "time":  "12-02 07:12"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "[단독] 한화큐셀·OCI홀딩스, 美 관세 면제 구체화…북미 사업확대 기회...",
@@ -117,16 +109,18 @@
                    ],
     "2026-12-30":  [
                        {
-                           "title":  "부광약품 창업주 상속 마무리…OCI홀딩스, 30% 지분 숙제 풀까",
-                           "link":  "https://biz.chosun.com/science-chosun/bio/2026/12/30/N4VC2H3DABDAPNAHTT5YAJ7OBE/?utm_source=naver\u0026utm_medium=original\u0026utm_campaign=biz",
-                           "source":  "조선비즈",
-                           "time":  "12-30 07:00"
-                       },
-                       {
                            "title":  "OCI홀딩스 23만5,500원…오후 0.64% 올라",
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248669",
                            "source":  "job-post.co.kr",
                            "time":  "12-30 14:58"
+                       }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "OCI홀딩스, 부광약품 지분 확보 시한 9개월 앞으로…창업주 지분 상속은...",
+                           "link":  "https://www.mdtoday.co.kr/news/articleView.html?idxno=634271",
+                           "source":  "mdtoday.co.kr",
+                           "time":  "12-31 08:58"
                        }
                    ]
 }

@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "코스피 상승 랠리…5,348선 마감",
-                           "link":  "https://www.news1.kr/photos/8244266",
-                           "source":  "뉴스1",
-                           "time":  "12-02 15:55"
-                       },
-                       {
-                           "title":  "증안펀드 1차 출자금 1조760억 납입…증안펀드 시동에 코스피 5거래일 째...",
-                           "link":  "https://news.jtbc.co.kr/article/NB12330975?influxDiv=NAVER",
-                           "source":  "JTBC",
-                           "time":  "12-02 15:56"
-                       },
-                       {
-                           "title":  "외인 \u0027사자\u0027 나흘째…코스피 1.22% 오른 5348.86 마감",
-                           "link":  "https://www.kado.net/news/articleView.html?idxno=2088730",
-                           "source":  "kado.net",
-                           "time":  "12-02 16:03"
-                       },
-                       {
-                           "title":  "[마감시황] 장중 3% 급등 코스피, 1%대로 후퇴하며 마감",
-                           "link":  "https://www.joongangenews.com/news/articleView.html?idxno=568292",
-                           "source":  "joongangenews.com",
-                           "time":  "12-02 16:00"
-                       },
-                       {
-                           "title":  "코스피, 외국인 매수에 닷새째 상승.. 한 때 5400 회복",
-                           "link":  "https://www.smarttoday.co.kr/ko-kr/articles/114263",
-                           "source":  "smarttoday.co.kr",
-                           "time":  "12-02 16:00"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "코스피, 6거래일 연속 상승…5,500선 탈환",
@@ -845,6 +813,38 @@
                            "link":  "https://www.sisajournal.com/news/articleView.html?idxno=399376",
                            "source":  "sisajournal.com",
                            "time":  "12-31 15:16"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "5천~9천 코스피? \u0027그 전망, 나도 한다\u0027…걸림돌은 바로 [이슈가 머니]",
+                           "link":  "https://news.jtbc.co.kr/article/NB12335836?influxDiv=NAVER",
+                           "source":  "JTBC",
+                           "time":  "01-01 15:35"
+                       },
+                       {
+                           "title":  "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
+                           "link":  "https://www.mk.co.kr/article/12247696",
+                           "source":  "매일경제",
+                           "time":  "01-01 14:09"
+                       },
+                       {
+                           "title":  "절망이 된 코스피, 조선일보 \"정부여당 믿었다가 직격탄\" 한겨레 \"금융당...",
+                           "link":  "https://www.mediatoday.co.kr/news/articleView.html?idxno=339475",
+                           "source":  "mediatoday.co.kr",
+                           "time":  "01-01 13:10"
+                       },
+                       {
+                           "title":  "\u00274300선 추락\u0027 vs \u00279000선 회복\u0027…새해 코스피 전망 \u0027극과 극\u0027",
+                           "link":  "http://www.newsfc.co.kr/news/articleView.html?idxno=83574",
+                           "source":  "newsfc.co.kr",
+                           "time":  "01-01 12:54"
+                       },
+                       {
+                           "title":  "[2026년 금융시장 결산] 코스피 1년간 22.87% 올랐는데…고점 투자자는 ...",
+                           "link":  "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045793",
+                           "source":  "kihoilbo.co.kr",
+                           "time":  "01-01 12:16"
                        }
                    ]
 }

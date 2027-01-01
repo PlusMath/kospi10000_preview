@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "한전KPS, 재무·안전·노사 비상경영…\"CEO 직속 대책반\"",
-                           "link":  "https://www.newsis.com/view/NISX20261202_0003892081",
-                           "source":  "뉴시스",
-                           "time":  "12-02 10:32"
-                       },
-                       {
-                           "title":  "한전KPS, 품질경쟁력 8년 연속 1등급…작업자 안전 위해 \u00272인 1조\u0027 기준 ...",
-                           "link":  "http://www.dailypop.kr/news/articleView.html?idxno=105281",
-                           "source":  "dailypop.kr",
-                           "time":  "12-02 16:00"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "인적자원개발 빛난 한전KPS…공공도, 프로그램도 \"대상\"",
@@ -353,6 +339,12 @@
                            "link":  "https://www.sedaily.com/article/20133063?ref=naver",
                            "source":  "서울경제",
                            "time":  "12-31 12:05"
+                       },
+                       {
+                           "title":  "허상국 한전KPS 사장, 적재적소 인사 배치로 제2 도약 첫걸음",
+                           "link":  "https://www.fnnews.com/news/202612311027455085",
+                           "source":  "파이낸셜뉴스",
+                           "time":  "12-31 10:44"
                        },
                        {
                            "title":  "[줌인] 한전KPS, 발전정비 사업 외연 넓힌다...허상국의 첫 경영 키워드...",

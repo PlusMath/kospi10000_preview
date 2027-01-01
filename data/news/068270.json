@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "셀트리온, 공정위 제재에 법원 판단까지 불복…상생경영은 어디에",
-                           "link":  "https://www.ppss.kr/news/articleView.html?idxno=324428",
-                           "source":  "ppss.kr",
-                           "time":  "12-02 15:28"
-                       },
-                       {
-                           "title":  "셀트리온 글로벌 직판체제 구축 후 출시 \u0027바이오시밀러 5총사\u0027로 체질 전...",
-                           "link":  "https://www.huffingtonpost.kr/article/262583",
-                           "source":  "huffingtonpost.kr",
-                           "time":  "12-02 15:20"
-                       },
-                       {
-                           "title":  "[K-빅바이오 동행]① 에피스 분할 전부터…셀트리온 시험시설에 삼성",
-                           "link":  "https://www.bloter.net/news/articleView.html?idxno=680225",
-                           "source":  "bloter.net",
-                           "time":  "12-02 14:42"
-                       },
-                       {
-                           "title":  "피노바이오, 스위스 알렌티스 라이선스 이어 셀트리온 ADC 3종 임상 1상 ...",
-                           "link":  "https://www.the-stock.kr/news/articleView.html?idxno=33978",
-                           "source":  "the-stock.kr",
-                           "time":  "12-02 14:34"
-                       },
-                       {
-                           "title":  "셀트리온 22만원…쑤저우에 공동연구 거점 확보",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242440",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-02 13:38"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "셀트리온 ‘트룩시마’ 美 시장 점유율 39%…9개월 연속 1위",
@@ -551,6 +519,14 @@
                            "link":  "https://www.greened.kr/news/articleView.html?idxno=359184",
                            "source":  "greened.kr",
                            "time":  "12-31 15:23"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "셀트리온, 스테키마 \u0027AI 제형\u0027 국내 허가…라인업 다변화로 점유율↑",
+                           "link":  "https://www.apnews.kr/news/articleView.html?idxno=3054821",
+                           "source":  "apnews.kr",
+                           "time":  "01-01 13:28"
                        }
                    ]
 }

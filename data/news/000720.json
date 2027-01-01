@@ -578,5 +578,31 @@
                            "source":  "dealsitetv.com",
                            "time":  "12-31 13:54"
                        }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "현대건설, \u0027디에이치 반포124\u0027 1801가구 일반분양…내달 4일 청약 시작",
+                           "link":  "https://economist.co.kr/article/view/ecn202612310028",
+                           "source":  "economist.co.kr",
+                           "time":  "01-01 15:00"
+                       },
+                       {
+                           "title":  "건설·재건주, 현대건설 2%대 내려…HD건설기계·태영건설 소폭 상승",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640540",
+                           "source":  "cbci.co.kr",
+                           "time":  "01-01 12:06"
+                       },
+                       {
+                           "title":  "5세트 5연속 득점…한국도로공사, 현대건설 꺾고 5연승 선두",
+                           "link":  "https://www.jbnews.com/news/articleView.html?idxno=1519202",
+                           "source":  "jbnews.com",
+                           "time":  "01-01 10:14"
+                       },
+                       {
+                           "title":  "현대건설 “정미년 새해 무재해·무결점 도전”",
+                           "link":  "http://mcnews.co.kr/87111",
+                           "source":  "mcnews.co.kr",
+                           "time":  "01-01 09:48"
+                       }
                    ]
 }

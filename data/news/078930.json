@@ -98,5 +98,19 @@
                            "source":  "thetracker.co.kr",
                            "time":  "12-31 15:12"
                        }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "2027년 전력·소재 택한 HD현대·두산·GS···\u0027시차·마진\u0027 숙제",
+                           "link":  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726951",
+                           "source":  "newsfreezone.co.kr",
+                           "time":  "01-01 12:04"
+                       },
+                       {
+                           "title":  "[신년사] 허태수 GS그룹 회장,\"AI 활용으로 없었던 기회 열리고 있다\"…...",
+                           "link":  "https://www.ppss.kr/news/articleView.html?idxno=329571",
+                           "source":  "ppss.kr",
+                           "time":  "01-01 10:21"
+                       }
                    ]
 }

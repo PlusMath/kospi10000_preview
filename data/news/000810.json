@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "삼성화재 고객 18명 개인정보 유출…위탁업체 해킹 여파",
-                           "link":  "https://www.news1.kr/finance/insurance-card/6373673",
-                           "source":  "뉴스1",
-                           "time":  "12-02 15:41"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "삼성화재, 간·폐·신장질환 치료비 담보 배타적 사용권 획득",
@@ -413,6 +405,26 @@
                            "link":  "https://www.topstarnews.net/news/articleView.html?idxno=16314860",
                            "source":  "topstarnews.net",
                            "time":  "12-31 10:32"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "프로배구 대한항공, 새해 첫날 삼성화재 완파하고 2위 탈환",
+                           "link":  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919610\u0026plink=ORI\u0026cooper=NAVER",
+                           "source":  "SBS",
+                           "time":  "01-01 15:51"
+                       },
+                       {
+                           "title":  "[포토] 삼성화재 호키, 어디로 때릴까",
+                           "link":  "https://www.sportschosun.com/volleyball/2027-01-01/202701010100004140000168",
+                           "source":  "sportschosun.com",
+                           "time":  "01-01 15:40"
+                       },
+                       {
+                           "title":  "아쉬워하는 삼성화재[포토]",
+                           "link":  "https://www.xportsnews.com/article/2234412",
+                           "source":  "xportsnews.com",
+                           "time":  "01-01 15:39"
                        }
                    ]
 }

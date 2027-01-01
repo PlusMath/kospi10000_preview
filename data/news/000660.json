@@ -472,5 +472,25 @@
                            "source":  "businesspost.co.kr",
                            "time":  "12-31 15:34"
                        }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "SK하이닉스, HBM 생산 준비 \u0027착착\u0027…용인반도체클러스터 용수 공급 개시",
+                           "link":  "https://www.news1.kr/local/gyeonggi/6405295",
+                           "source":  "뉴스1",
+                           "time":  "01-01 13:30"
+                       },
+                       {
+                           "title":  "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤",
+                           "link":  "https://www.hankyung.com/article/2027010150437",
+                           "source":  "한국경제",
+                           "time":  "01-01 14:29"
+                       },
+                       {
+                           "title":  "삼성·SK하이닉스 中 공장 장비 반입 美 승인 해 넘겨",
+                           "link":  "https://www.m-i.kr/news/articleView.html?idxno=2037530",
+                           "source":  "m-i.kr",
+                           "time":  "01-01 15:18"
+                       }
                    ]
 }

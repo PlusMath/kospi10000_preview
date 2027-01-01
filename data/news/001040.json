@@ -1,30 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "빅테크에 밀린 유통사 페이…CJ 퇴장, 롯데·이마트 \u0027앱 올인\u0027",
-                           "link":  "https://www.bloter.net/news/articleView.html?idxno=680228",
-                           "source":  "bloter.net",
-                           "time":  "12-02 15:54"
-                       },
-                       {
-                           "title":  "CJ ENM, 콘텐츠·커머스·AI 잇는다…통합광고 경쟁력 강화",
-                           "link":  "http://www.thefirstmedia.net/news/articleView.html?idxno=215400",
-                           "source":  "thefirstmedia.net",
-                           "time":  "12-02 15:51"
-                       },
-                       {
-                           "title":  "K-컬처 세계화 이끈 30년…해외 언론, 이미경 CJ 부회장 리더십 주목",
-                           "link":  "http://www.thefirstmedia.net/news/articleView.html?idxno=215363",
-                           "source":  "thefirstmedia.net",
-                           "time":  "12-02 15:50"
-                       },
-                       {
-                           "title":  "포브스·버라이어티·빌보드, CJ 이미경 \u0027아시안 명예의 전당\u0027 수상 소식...",
-                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=453503",
-                           "source":  "businesspost.co.kr",
-                           "time":  "12-02 15:50"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "CJ, 제일제당 부문 대표에 박린·김대현 선임...세대교체·여성 발탁 기...",
@@ -429,6 +403,14 @@
                            "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1440657",
                            "source":  "daily.hankooki.com",
                            "time":  "12-31 14:48"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "이미경 CJ 부회장·이재상 하이브 대표, 버라이어티 선정 \u0027영향력 있는 ...",
+                           "link":  "https://www.ddaily.co.kr/page/view/2027010114180874902",
+                           "source":  "ddaily.co.kr",
+                           "time":  "01-01 14:19"
                        }
                    ]
 }

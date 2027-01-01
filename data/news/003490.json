@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "대한항공, 암참 \u0027비즈니스 얼라이언스 어워즈\u0027 수상…한미 항공 공급망...",
-                           "link":  "http://www.thefirstmedia.net/news/articleView.html?idxno=215318",
-                           "source":  "thefirstmedia.net",
-                           "time":  "12-02 15:51"
-                       },
-                       {
-                           "title":  "보잉 부품 생산부터 델타항공 조인트벤처까지… 대한항공, 암참 2026 비즈...",
-                           "link":  "http://www.ttlnews.com/news/articleView.html?idxno=3168706",
-                           "source":  "ttlnews.com",
-                           "time":  "12-02 15:54"
-                       },
-                       {
-                           "title":  "대한항공 3만950원 마감…통합 출범 12월 17일 예정",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242524",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-02 15:50"
-                       },
-                       {
-                           "title":  "서울로보틱스, 인천공항공사·대한항공·한국공항과 4자 협약 체결",
-                           "link":  "https://www.irobotnews.com/news/articleView.html?idxno=49908",
-                           "source":  "irobotnews.com",
-                           "time":  "12-02 15:40"
-                       },
-                       {
-                           "title":  "초이락·대한항공, 헬로카봇 협업 완구 출시…9일까지 사전예약",
-                           "link":  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065594705577674",
-                           "source":  "megaeconomy.co.kr",
-                           "time":  "12-02 15:34"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "통합 대한항공 사장에 송보영 아시아나 대표 내정",
@@ -695,6 +663,32 @@
                            "link":  "http://www.newswatch.kr/news/articleView.html?idxno=82534",
                            "source":  "newswatch.kr",
                            "time":  "12-31 14:12"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "프로배구 대한항공, 새해 첫날 삼성화재 완파하고 2위 탈환",
+                           "link":  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919610\u0026plink=ORI\u0026cooper=NAVER",
+                           "source":  "SBS",
+                           "time":  "01-01 15:51"
+                       },
+                       {
+                           "title":  "대한항공 ‘승리로 시작하는 2027년’[포토]",
+                           "link":  "https://www.xportsnews.com/article/2234411",
+                           "source":  "xportsnews.com",
+                           "time":  "01-01 15:39"
+                       },
+                       {
+                           "title":  "대한항공 ‘27년 출발이 매우 좋다’[포토]",
+                           "link":  "https://www.xportsnews.com/article/2234416",
+                           "source":  "xportsnews.com",
+                           "time":  "01-01 15:39"
+                       },
+                       {
+                           "title":  "대한항공, 통합 출범 후 첫 새해 행사···오사카발 첫 입국편 승객 환...",
+                           "link":  "https://www.polinews.co.kr/news/articleView.html?idxno=752168",
+                           "source":  "polinews.co.kr",
+                           "time":  "01-01 15:32"
                        }
                    ]
 }

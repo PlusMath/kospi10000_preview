@@ -88,5 +88,13 @@
                            "source":  "서울경제",
                            "time":  "12-29 08:30"
                        }
+                   ],
+    "2026-12-31":  [
+                       {
+                           "title":  "코로나 백신 \u0027스카이코비원\u0027 허가 반납한 SK바이오사이언스… 실적 반등...",
+                           "link":  "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=527333",
+                           "source":  "ilyoseoul.co.kr",
+                           "time":  "12-31 17:32"
+                       }
                    ]
 }

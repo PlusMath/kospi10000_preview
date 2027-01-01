@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "현대해상 해약환급금준비금 2000억 축적…부담 경감은 내후년부터, 왜",
-                           "link":  "https://www.bloter.net/news/articleView.html?idxno=680255",
-                           "source":  "bloter.net",
-                           "time":  "12-02 17:55"
-                       },
-                       {
-                           "title":  "[보험사 풍향계] 현대해상, 어린이책미술관에 육아 가정 초대 外",
-                           "link":  "https://www.ekn.kr/web/view.php?key=20261202026347851",
-                           "source":  "ekn.kr",
-                           "time":  "12-02 17:12"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "[더밸류 브리핑] 오늘의 손해보험사 소식...삼성화재·현대해상·DB손해...",
@@ -515,10 +501,18 @@
                    ],
     "2026-12-31":  [
                        {
-                           "title":  "입사 3년 만에 현대해상 사장 되는 정경선, 실적 개선·배당 재개 시험...",
-                           "link":  "https://bizhankook.com/articles/jung-kyung-sun-appointed-hyundai-marine-ceo.html",
-                           "source":  "bizhankook.com",
-                           "time":  "12-31 09:36"
+                           "title":  "현대해상, 부장급 4명 승진·전보 인사",
+                           "link":  "https://www.betanews.net/article/view/beta202612310096",
+                           "source":  "betanews.net",
+                           "time":  "12-31 17:58"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "현대해상, 대한변협과 운전자보험 법률서비스 협력…변호사 선택권 확대",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333861",
+                           "source":  "thepublic.kr",
+                           "time":  "01-01 11:40"
                        }
                    ]
 }

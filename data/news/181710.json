@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "NHN KCP, 매장 운영 앱에 AI 메뉴 등록·번역 도입",
-                           "link":  "https://www.edaily.co.kr/News/Read?newsId=02765046645674584\u0026mediaCodeNo=257\u0026utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=news_syndication\u0026utm_content=original_article",
-                           "source":  "이데일리",
-                           "time":  "12-02 11:27"
-                       },
-                       {
-                           "title":  "\"아메리카노 4천원\" 말하면 메뉴 등록…NHN KCP, AI 기능 도입",
-                           "link":  "https://zdnet.co.kr/view/?no=20261202140622",
-                           "source":  "zdnet.co.kr",
-                           "time":  "12-02 14:07"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "[더밸류 브리핑] 오늘의 디지털금융 소식...티머니·NHN KCP",
@@ -359,6 +345,18 @@
                            "link":  "https://www.energy-news.co.kr/news/articleView.html?idxno=231060",
                            "source":  "energy-news.co.kr",
                            "time":  "12-31 12:26"
+                       },
+                       {
+                           "title":  "구글 결제 수수료 개편…NHN KCP·KG이니시스 기회 잡을까",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519824",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "12-31 18:20"
+                       },
+                       {
+                           "title":  "[주간 게임주 동향] NHN \u0027나 홀로 독주\u0027 속 새해 반등 기회 \u0027주목\u0027",
+                           "link":  "https://www.khgames.co.kr/news/articleView.html?idxno=311853",
+                           "source":  "khgames.co.kr",
+                           "time":  "12-31 16:06"
                        }
                    ]
 }

@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "[종목 브리핑] 한전기술 목표가 10만원…LS증권 매수 유지",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=414876",
-                           "source":  "vegannews.co.kr",
-                           "time":  "12-02 06:04"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "[특징주] 한전기술, 성광벤드·태광 등 원전 테마 강세 속 동반 급등…...",
@@ -215,6 +207,14 @@
                            "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=639680",
                            "source":  "cbci.co.kr",
                            "time":  "12-29 06:16"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "우리기술 홀로 4%대…원전주, 한전기술·한국전력은 1~2%대 하락",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640527",
+                           "source":  "cbci.co.kr",
+                           "time":  "01-01 06:46"
                        }
                    ]
 }

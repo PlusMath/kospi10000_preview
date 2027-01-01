@@ -1,30 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "HMM 2만3300원에 거래 종료…3분기 이익 1조3946억원",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242523",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-02 15:50"
-                       },
-                       {
-                           "title":  "해운 탈탄소 해법 실운항 무대 오른다…한국선급(KR), \u0027HMM 몽글라호\u0027서...",
-                           "link":  "https://www.betanews.net/article/view/beta202612020096",
-                           "source":  "betanews.net",
-                           "time":  "12-02 15:50"
-                       },
-                       {
-                           "title":  "내년 컨테이너 운임 30% 하락 전망…HMM, 벌크 키운다",
-                           "link":  "https://www.busan.com/view/busan/view.php?code=2026120210301872336",
-                           "source":  "busan.com",
-                           "time":  "12-02 11:39"
-                       },
-                       {
-                           "title":  "운임 하나에 울고 웃던 HMM…벌크가 ‘두 번째 엔진’ 됐다",
-                           "link":  "https://www.ceoscoredaily.com/page/view/2026120110252825707",
-                           "source":  "ceoscoredaily.com",
-                           "time":  "12-02 07:00"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "임직원이 직접 만든 수면조끼 230벌…HMM, 취약계층 영유아 지원",
@@ -443,6 +417,14 @@
                            "link":  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612281459519560103083",
                            "source":  "thebell.co.kr",
                            "time":  "12-31 07:02"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "美해사위, HMM 투자 롱비치항 터미널 수수료 조사…수익성 영향 받나",
+                           "link":  "https://www.kpinews.kr/newsView/1065583978662869",
+                           "source":  "kpinews.kr",
+                           "time":  "01-01 12:46"
                        }
                    ]
 }

@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "\u0027샐러리맨 신화\u0027 삼성물산 최영재 사장…반도체 팹 시대 이끈다",
-                           "link":  "https://www.asiatime.co.kr/article/20261202500276",
-                           "source":  "asiatime.co.kr",
-                           "time":  "12-02 15:30"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "[현장] 1.8조 미아2구역 재개발...삼성물산 2차 현설 단독 참석",
@@ -369,6 +361,14 @@
                            "link":  "https://www.todayeconomic.com/news/article.html?no=33530",
                            "source":  "todayeconomic.com",
                            "time":  "12-31 14:42"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "지난해 도시정비 수주 83조원 돌파…현대건설·삼성물산·GS건설 3강",
+                           "link":  "https://www.newsian.co.kr/news/articleView.html?idxno=104275",
+                           "source":  "newsian.co.kr",
+                           "time":  "01-01 07:00"
                        }
                    ]
 }

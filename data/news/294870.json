@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "IPARK현대산업개발, 용산 ‘아이파크 주거벨트’ 구축 시동",
-                           "link":  "https://www.sedaily.com/article/20121866?ref=naver",
-                           "source":  "서울경제",
-                           "time":  "12-02 15:45"
-                       },
-                       {
-                           "title":  "13년째 이어온 IPARK현대산업개발 \u0027심포니 작은도서관\u0027…올해 6곳 조성",
-                           "link":  "https://www.joongangenews.com/news/articleView.html?idxno=568285",
-                           "source":  "joongangenews.com",
-                           "time":  "12-02 15:52"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "IPARK현대산업개발, 은평구 주거취약가구 환경 개선",
@@ -243,6 +229,14 @@
                            "link":  "https://www.gokorea.kr/news/articleView.html?idxno=891070",
                            "source":  "gokorea.kr",
                            "time":  "12-31 08:32"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "IPARK현대산업개발, 새 조경 디자인 \u0027사유의 정원\u0027 도입",
+                           "link":  "https://www.newsis.com/view/NISX20261231_0003931989",
+                           "source":  "뉴시스",
+                           "time":  "01-01 09:00"
                        }
                    ]
 }

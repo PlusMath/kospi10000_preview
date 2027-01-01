@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "\"빚 갚기용\"…엘앤에프, 2000억 CB 발행에 장중 8%대 급락",
-                           "link":  "https://www.hankyung.com/article/2026120241456",
-                           "source":  "한국경제",
-                           "time":  "12-02 11:03"
-                       },
-                       {
-                           "title":  "엘앤에프 6만7800원…오후 9.36% 하락",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242429",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-02 13:34"
-                       },
-                       {
-                           "title":  "[개장 전 주요 공시] 유진증권·크래프톤·현대건설·엘앤에프·SK네트웍...",
-                           "link":  "https://www.g-enews.com/view.php?ud=202612020822358848923c501012_1",
-                           "source":  "g-enews.com",
-                           "time":  "12-02 08:40"
-                       },
-                       {
-                           "title":  "[더벨]EB 상환 우려에도…엘앤에프 CB 투자자들 셈법은",
-                           "link":  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611270957114320103225",
-                           "source":  "thebell.co.kr",
-                           "time":  "12-02 08:22"
-                       },
-                       {
-                           "title":  "엘앤에프, 해외 교환사채 조기 취득·소각 추진",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=414754",
-                           "source":  "vegannews.co.kr",
-                           "time":  "12-02 01:26"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "엘앤에프, 해외 CB 통해 재무안정성 강화",
@@ -261,7 +229,13 @@
                    ],
     "2026-12-31":  [
                        {
-                           "title":  "엘앤에프 허제홍은 전기차 \u0027캐즘\u0027 이렇게 극복, \u0027고성능 배터리용 양극...",
+                           "title":  "엘앤에프, 인니 전구체 업체 지분 40% 취득",
+                           "link":  "https://biz.heraldcorp.com/article/10985224?ref=naver",
+                           "source":  "헤럴드경제",
+                           "time":  "12-31 11:28"
+                       },
+                       {
+                           "title":  "[오늘Who] 허제홍 엘앤에프 전기차 캐즘 극복기, \u0027고성능 배터리용 양극...",
                            "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=455702",
                            "source":  "businesspost.co.kr",
                            "time":  "12-31 14:58"

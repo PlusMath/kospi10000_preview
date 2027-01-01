@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "블랙록이 다시 베팅한 AI 산업…HD현대일렉트릭·효성중공업까지 온기 ...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510478",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-02 15:42"
-                       },
-                       {
-                           "title":  "HD현대일렉트릭, 배전사업 성장 자신감…수주 호황에 투자 고삐",
-                           "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1431384",
-                           "source":  "daily.hankooki.com",
-                           "time":  "12-02 15:16"
-                       },
-                       {
-                           "title":  "AI 데이터센터가 키우는 ESS 시장…HD현대일렉트릭·삼화콘덴서 \u0027찌릿\u0027",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510429",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-02 15:04"
-                       },
-                       {
-                           "title":  "HD현대일렉트릭 49만2000원…전력기기주 2.50% 상승",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242495",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-02 14:12"
-                       },
-                       {
-                           "title":  "미국 기술주 조정에도 올해 최대 순매수…한미반도체·HD현대일렉트릭 ...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510394",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-02 14:06"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "HD현대일렉트릭·효성중공업 주가 급등…공매도까지 몰렸다",
@@ -397,6 +365,14 @@
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519443",
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-31 06:46"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "데이터센터 전력 수요 폭증…HD현대일렉트릭·LS ELECTRIC 주목하라",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519831",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-01 07:20"
                        }
                    ]
 }

@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "삼성전자, 협력사 장비 계약 잇단 연장… 반도체 투자 \u0027속도 조절\u0027",
-                           "link":  "http://www.the-biz.co.kr/news/articleView.html?idxno=732620",
-                           "source":  "the-biz.co.kr",
-                           "time":  "12-02 15:58"
-                       },
-                       {
-                           "title":  "美기술주 훈풍에 코스피 5340선으로 증안펀드 기대 지속…삼성전자 1%↑",
-                           "link":  "http://www.smedaily.co.kr/news/articleView.html?idxno=366967",
-                           "source":  "smedaily.co.kr",
-                           "time":  "12-02 15:54"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "10대 로펌 대표가 반도체 기술유출 가담 혐의…삼성전자 자회사 기술 빼...",
@@ -647,6 +633,20 @@
                            "link":  "https://www.greened.kr/news/articleView.html?idxno=359199",
                            "source":  "greened.kr",
                            "time":  "12-31 15:33"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "노태문 삼성전자 사장, KEA 신임 회장 취임",
+                           "link":  "https://www.m-i.kr/news/articleView.html?idxno=2037528",
+                           "source":  "m-i.kr",
+                           "time":  "01-01 15:08"
+                       },
+                       {
+                           "title":  "삼성전자, 기업대상 16개월 연속 1위…현대자동차와 1,149표 차 [연말 결...",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640507",
+                           "source":  "cbci.co.kr",
+                           "time":  "01-01 14:46"
                        }
                    ]
 }

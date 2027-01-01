@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "넷마블 ‘솔: 인챈트’, 신규 서버 ‘인피니티’ 오픈…성장·장비 지원",
-                           "link":  "https://www.todayeconomic.com/news/article.html?no=33086",
-                           "source":  "todayeconomic.com",
-                           "time":  "12-02 16:02"
-                       },
-                       {
-                           "title":  "넷마블 \u0027뱀피르\u0027, 오후 7시 개발자 라이브 \u0027밤의 회담\u0027진행…2027 로드맵...",
-                           "link":  "https://www.nextdaily.co.kr/news/articleView.html?idxno=255606",
-                           "source":  "nextdaily.co.kr",
-                           "time":  "12-02 15:52"
-                       },
-                       {
-                           "title":  "넷마블 \u0027몬길: STAR DIVE\u0027, 신규 캐릭터 \u0027루\u0027 추가…스토리·이벤트 확장",
-                           "link":  "http://www.thefirstmedia.net/news/articleView.html?idxno=215313",
-                           "source":  "thefirstmedia.net",
-                           "time":  "12-02 15:50"
-                       },
-                       {
-                           "title":  "넷마블 \u0027뱀피르\u0027, 2027년 대규모 업데이트 예고… 신규 클래스·서버 공...",
-                           "link":  "https://www.koreaittimes.com/news/articleView.html?idxno=159704",
-                           "source":  "koreaittimes.com",
-                           "time":  "12-02 16:00"
-                       },
-                       {
-                           "title":  "글로벌 게임 시장 공략 기대…넷마블·넥슨게임즈·위메이드 \u0027희희낙낙...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510423",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-02 14:58"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "넷마블 \u0027뱀피르\u0027, 오늘 밤 개발자 라이브…2027 로드맵·신규 서버 \u0027ONE\u0027...",
@@ -619,34 +587,36 @@
                    ],
     "2026-12-31":  [
                        {
-                           "title":  "\u0027둠스데이\u0027 호불호에도 웃는 넷마블…IP 게임 글로벌 \u0027역주행\u0027",
-                           "link":  "https://www.yna.co.kr/view/AKR20261231104300017?input=1195m",
-                           "source":  "연합뉴스",
-                           "time":  "12-31 14:30"
+                           "title":  "넷마블, 마신의 힘 깨웠다... \u0027일곱 개의 대죄_ Origin\u0027 새해 대공세",
+                           "link":  "https://www.stnsports.co.kr/news/articleView.html?idxno=327136",
+                           "source":  "stnsports.co.kr",
+                           "time":  "12-31 20:23"
                        },
                        {
-                           "title":  "넷마블 ‘스톤에이지’ IP 신작·엔씨 ‘미스트바운드’, 中 판호 획득",
-                           "link":  "https://biz.chosun.com/it-science/ict/2026/12/31/2XHVKXQVZFFFDE5Y23PGR6NNOE/?utm_source=naver\u0026utm_medium=original\u0026utm_campaign=biz",
-                           "source":  "조선비즈",
-                           "time":  "12-31 14:28"
+                           "title":  "[C109] 넷마블 \u0027펄인블루\u0027 정형준 PD, 순애도 하렘도 모두 만족하는 러브...",
+                           "link":  "https://www.gamechosun.co.kr/webzine/article/view.php?no=229893",
+                           "source":  "gamechosun.co.kr",
+                           "time":  "12-31 19:42"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "넷마블, 2027년 신작 13종 이상 출시 계획···장르·플랫폼 다변화",
+                           "link":  "https://www.polinews.co.kr/news/articleView.html?idxno=752164",
+                           "source":  "polinews.co.kr",
+                           "time":  "01-01 15:33"
                        },
                        {
-                           "title":  "넷마블 \u0027이블베인\u0027, 쏘고 베는 액션의 재미 한층 깊어진다",
-                           "link":  "https://www.gamevu.co.kr/news/articleView.html?idxno=63648",
+                           "title":  "넷마블 \u0027일곱 개의 대죄:그랜드 크로스\u0027 웹툰, \u0027풀 파워22 - 마엘\u0026에스카...",
+                           "link":  "https://www.gamechosun.co.kr/webzine/article/view.php?no=229910",
+                           "source":  "gamechosun.co.kr",
+                           "time":  "01-01 15:16"
+                       },
+                       {
+                           "title":  "넷마블 \u0027솔: 인챈트\u0027, 신 위에 군림하는 절대 권력 \u0027주신\u0027 온다",
+                           "link":  "https://www.gamevu.co.kr/news/articleView.html?idxno=63649",
                            "source":  "gamevu.co.kr",
-                           "time":  "12-31 16:02"
-                       },
-                       {
-                           "title":  "넷마블 \u0027칠대죄: 오리진\u0027, 신규 영웅·지역 추가 및 전투 시스템 개편",
-                           "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1440737",
-                           "source":  "daily.hankooki.com",
-                           "time":  "12-31 15:42"
-                       },
-                       {
-                           "title":  "[게임 브리핑] 넷마블·펄어비스·컴투스홀딩스",
-                           "link":  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92520",
-                           "source":  "niceeconomy.co.kr",
-                           "time":  "12-31 15:26"
+                           "time":  "01-01 10:54"
                        }
                    ]
 }

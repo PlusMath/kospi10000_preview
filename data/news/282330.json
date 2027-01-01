@@ -191,12 +191,14 @@
                            "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204934",
                            "source":  "thevaluenews.co.kr",
                            "time":  "12-31 12:44"
-                       },
+                       }
+                   ],
+    "2027-01-01":  [
                        {
-                           "title":  "[모닝 리포트] \"유통업 비중확대…BGF리테일·이마트 매수\"",
-                           "link":  "https://www.newspim.com/news/view/20261231000085",
-                           "source":  "newspim.com",
-                           "time":  "12-31 09:07"
+                           "title":  "희망브리지-BGF리테일, 진도 기름유출 제주 방제 현장에 간식 5418점 긴급...",
+                           "link":  "http://www.bizwnews.com/news/articleView.html?idxno=157218",
+                           "source":  "bizwnews.com",
+                           "time":  "01-01 09:12"
                        }
                    ]
 }

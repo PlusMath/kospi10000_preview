@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "두산 66만9000원 마감…장중 최고 71만6000원",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242518",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-02 15:48"
-                       },
-                       {
-                           "title":  "성장통 겪은 아기곰들…두산, 이젠 “중심 타선 폭발력”이 필요하다",
-                           "link":  "https://sports.khan.co.kr/article/202612021538003?pt=nv",
-                           "source":  "sports.khan.co.kr",
-                           "time":  "12-02 15:39"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "두산, 홍창기? 원태인? 시선 돌리나…\"구자욱, 몇 차례 만나 최선 다했...",
@@ -317,6 +303,38 @@
                            "link":  "https://biz.sbs.co.kr/article_hub/20000355353?division=NAVER",
                            "source":  "biz.sbs.co.kr",
                            "time":  "12-28 15:13"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "박정원 두산 회장 “적기 투자로 AI시대 성장 기반 공고히 해야”",
+                           "link":  "https://www.joongang.co.kr/article/25492671",
+                           "source":  "중앙일보",
+                           "time":  "01-01 15:03"
+                       },
+                       {
+                           "title":  "SK 최태원 “상득익창”-두산 박정원 “적기 투자”…새해 AI 전략 제시",
+                           "link":  "https://www.donga.com/news/Economy/article/all/20270101/135302331/1",
+                           "source":  "동아일보",
+                           "time":  "01-01 15:16"
+                       },
+                       {
+                           "title":  "박정원 두산 회장 \"올해는 중요한 기회의 시기\"...전자소재·반도체에 역...",
+                           "link":  "https://www.insight.co.kr/news/588215",
+                           "source":  "insight.co.kr",
+                           "time":  "01-01 14:10"
+                       },
+                       {
+                           "title":  "AI 수요 겨냥한 두산…박정원 회장이 주문한 투자 원칙",
+                           "link":  "http://www.newsprime.co.kr/news/article.html?no=761507",
+                           "source":  "newsprime.co.kr",
+                           "time":  "01-01 15:06"
+                       },
+                       {
+                           "title":  "\"충격\" \u0027韓 3000만 유로 스타\u0027 오현규 EPL 입성 무산되나…맨유, 두산 블...",
+                           "link":  "https://www.sportschosun.com/football/2027-01-01/202701010100003720000135",
+                           "source":  "sportschosun.com",
+                           "time":  "01-01 14:47"
                        }
                    ]
 }

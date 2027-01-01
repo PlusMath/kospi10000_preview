@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "부산지방우정청·HD현대중공업, 韓 조선산업 역사 \u0027우표에\u0027",
-                           "link":  "https://view.asiae.co.kr/article/2026120207411696489",
-                           "source":  "아시아경제",
-                           "time":  "12-02 07:41"
-                       },
-                       {
-                           "title":  "iM증권, HD현대중공업 목표가 한 달 새 86만→46만원",
-                           "link":  "https://www.hinews.co.kr/view.php?ud=202612021500001999cd8b879b3c_48",
-                           "source":  "hinews.co.kr",
-                           "time":  "12-02 15:04"
-                       },
-                       {
-                           "title":  "HD현대중공업·한화오션, 수주 호황에도 숙련인력 부족..기술인재 확보...",
-                           "link":  "https://kpenews.com/View.aspx?No=4339344",
-                           "source":  "kpenews.com",
-                           "time":  "12-02 10:52"
-                       },
-                       {
-                           "title":  "“집회 가면 잘려” 협박 뒤 노조 대의원도 재계약 거부…HD현대중공업...",
-                           "link":  "https://newscham.net/130246/",
-                           "source":  "newscham.net",
-                           "time":  "12-02 09:16"
-                       },
-                       {
-                           "title":  "[\"집회 가면 인마, 잘려\"] 노조 가입 이주노동자 겁박한 HD현대중공업",
-                           "link":  "https://www.labortoday.co.kr/news/articleView.html?idxno=238022",
-                           "source":  "labortoday.co.kr",
-                           "time":  "12-02 06:34"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "HD현대중공업, 36년째 김장김치 나눔…올해도 5000박스 기탁",
@@ -443,6 +411,14 @@
                            "link":  "https://www.businesskorea.co.kr/news/articleView.html?idxno=285080",
                            "source":  "businesskorea.co.kr",
                            "time":  "12-31 13:20"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "HD현대중공업, 연말 성과금 5000억 쐈다…1인당 최대 2200만원",
+                           "link":  "https://www.seoul.co.kr/news/publicnews/2027/01/01/20270101500041?wlog_tag3=naver",
+                           "source":  "서울신문",
+                           "time":  "01-01 10:11"
                        }
                    ]
 }

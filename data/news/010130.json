@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "최윤범 고려아연 회장, 암참 \u0027대미 투자 리더십\u0027 수상…공급망 강화 공...",
-                           "link":  "http://www.fieldnews.kr/news/articleView.html?idxno=33611",
-                           "source":  "fieldnews.kr",
-                           "time":  "12-02 15:56"
-                       },
-                       {
-                           "title":  "대한적십자사-고려아연, 연탄 봉사활동 전개",
-                           "link":  "https://www.newsis.com/view/NISI20261202_0021553100",
-                           "source":  "뉴시스",
-                           "time":  "12-02 15:00"
-                       },
-                       {
-                           "title":  "고려아연 온산제련소, 보건복지부 장관상…4년 연속 사회공헌 최고등급",
-                           "link":  "https://view.asiae.co.kr/article/2026120215514371165",
-                           "source":  "아시아경제",
-                           "time":  "12-02 15:51"
-                       },
-                       {
-                           "title":  "日 타이드스퀘어 30억에 매각…고려아연 투자 손실 현실화",
-                           "link":  "https://biz.chosun.com/stock/stock_general/2026/12/02/ENYTAESTCVDRTDLPMQK7WJBA3Q/?utm_source=naver\u0026utm_medium=original\u0026utm_campaign=biz",
-                           "source":  "조선비즈",
-                           "time":  "12-02 15:32"
-                       },
-                       {
-                           "title":  "최윤범 경영권 방어 \u0027중대 기로\u0027…고려아연 이사회 주도권 흔들리나",
-                           "link":  "https://www.newsway.co.kr/news/view?ud=2026120215380379000",
-                           "source":  "newsway.co.kr",
-                           "time":  "12-02 15:46"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "고려아연 \u0027올해의 금속공예가상\u0027에 백현·윤이랑 작가···6일까지 특별...",
@@ -679,12 +647,6 @@
                    ],
     "2026-12-31":  [
                        {
-                           "title":  "최윤범號 고려아연, 사법리스크 해소…\"내년 주총 경영권 방어에 힘 실...",
-                           "link":  "https://www.newsis.com/view/NISX20261231_0003930599",
-                           "source":  "뉴시스",
-                           "time":  "12-31 10:39"
-                       },
-                       {
                            "title":  "영풍·MBK, 고려아연 공모 비판 반박…“독립성 확보가 핵심”",
                            "link":  "https://www.mydaily.co.kr/page/view/2026123113270576589",
                            "source":  "mydaily.co.kr",
@@ -703,10 +665,18 @@
                            "time":  "12-31 12:14"
                        },
                        {
-                           "title":  "\u002775년 동업\u0027 균열, 고려아연 경영권 분쟁... 공정위 판단 주목",
-                           "link":  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298743\u0026CMPT_CD=P0010\u0026utm_source=naver\u0026utm_medium=newsearch\u0026utm_campaign=naver_news",
-                           "source":  "ohmynews.com",
-                           "time":  "12-31 15:32"
+                           "title":  "고려아연 220만주 의무보유 풀린다…내년 1월 상장사 66곳 해제",
+                           "link":  "https://www.businessplus.kr/news/articleView.html?idxno=122415",
+                           "source":  "businessplus.kr",
+                           "time":  "12-31 16:36"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "\u0027전자주총 시대\u0027 열린다…한진칼·고려아연·카카오 주목",
+                           "link":  "https://news.bizwatch.co.kr/article/market/2026/12/31/0018",
+                           "source":  "bizwatch.co.kr",
+                           "time":  "01-01 09:00"
                        }
                    ]
 }

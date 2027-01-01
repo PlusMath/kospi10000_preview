@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "[더벨][뷰티 디바이스 2라운드] LG생활건강, 프라엘 주력 ‘써마샷’ 내...",
-                           "link":  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301538433560108161",
-                           "source":  "thebell.co.kr",
-                           "time":  "12-02 15:58"
-                       },
-                       {
-                           "title":  "고바이오랩 상승에 마이크로바이옴株 꿈틀…LG생활건강·비피도도 매수...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510404",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-02 14:28"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "주가로 읽는 K-뷰티 대표주: 코스맥스, 외국인 매수 강세…LG생활건강 시...",
@@ -309,22 +295,30 @@
                    ],
     "2026-12-31":  [
                        {
-                           "title":  "LG생활건강 엘라스틴 수티컬즈, 첫 올리브영 라이브서 샴푸 랭킹 1위",
-                           "link":  "https://www.ziksir.com/news/articleView.html?idxno=159228",
-                           "source":  "ziksir.com",
-                           "time":  "12-31 14:04"
+                           "title":  "[뉴스워커_LG생활건강] 수티컬즈, 첫 올리브영 라이브서 샴푸 1위…누적...",
+                           "link":  "https://www.newsworker.co.kr/news/articleView.html?idxno=522856",
+                           "source":  "newsworker.co.kr",
+                           "time":  "12-31 23:04"
+                       },
+                       {
+                           "title":  "[위클리오늘] 산업일반 소식_한미사이언스, LG생활건강(12.31)",
+                           "link":  "http://www.weeklytoday.com/news/articleView.html?idxno=807470",
+                           "source":  "weeklytoday.com",
+                           "time":  "12-31 18:04"
                        },
                        {
                            "title":  "LG생활건강 ‘닥터노비드’, 가수 존박과 협업",
                            "link":  "https://www.sportschosun.com/life/2026-12-31/202612310100178730013465",
                            "source":  "sportschosun.com",
                            "time":  "12-31 13:31"
-                       },
+                       }
+                   ],
+    "2027-01-01":  [
                        {
-                           "title":  "LG생활건강, 피부처럼 두피·모발도 관리한다…\u0027헤어 롱제비티\u0027 주목",
-                           "link":  "https://www.e-science.co.kr/news/articleView.html?idxno=143597",
-                           "source":  "e-science.co.kr",
-                           "time":  "12-31 13:02"
+                           "title":  "LG생활건강 더후, \u0027붉은 양의 해\u0027 맞아 새해 선물 제안…한정판 3종 공개",
+                           "link":  "http://www.bizwnews.com/news/articleView.html?idxno=156709",
+                           "source":  "bizwnews.com",
+                           "time":  "01-01 02:28"
                        }
                    ]
 }

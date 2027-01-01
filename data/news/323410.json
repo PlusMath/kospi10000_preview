@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "[2026 은행장 대격변 ⑥] 카카오뱅크 임추위에 대주주 자리 없앴는데 윤...",
-                           "link":  "https://www.huffingtonpost.kr/article/262597",
-                           "source":  "huffingtonpost.kr",
-                           "time":  "12-02 15:20"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "카카오뱅크, ATM 수수료 내년에도 안 받는다…\"10년간 5000억 면제\"",
@@ -525,22 +517,36 @@
                    ],
     "2026-12-31":  [
                        {
-                           "title":  "카카오뱅크, 코카콜라와 새해 세뱃돈 이벤트… 최대 5,000원 지급",
-                           "link":  "https://www.s-journal.co.kr/news/articleView.html?idxno=46958",
-                           "source":  "s-journal.co.kr",
-                           "time":  "12-31 14:46"
-                       },
+                           "title":  "[뱅크 NOW] IBK기업은행·NH농협은행·카카오뱅크",
+                           "link":  "https://www.wikileaks-kr.org/news/articleView.html?idxno=197293",
+                           "source":  "wikileaks-kr.org",
+                           "time":  "12-31 17:22"
+                       }
+                   ],
+    "2027-01-01":  [
                        {
-                           "title":  "12월 31일 카카오뱅크 AI 이모지 퀴즈 정답 ‘달러패권’",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=434476",
+                           "title":  "1월 1일 카카오뱅크 AI 이모지 퀴즈 낮 정답 ‘조경’…모니모도",
+                           "link":  "https://www.vegannews.co.kr/news/article.html?no=434914",
                            "source":  "vegannews.co.kr",
-                           "time":  "12-31 14:12"
+                           "time":  "01-01 13:06"
                        },
                        {
-                           "title":  "윤호영 카카오뱅크 대표, 원화 스테이블코인 \u0027대반전\u0027 기회 잡았다",
-                           "link":  "https://www.insightkorea.co.kr/news/articleView.html?idxno=262604",
-                           "source":  "insightkorea.co.kr",
-                           "time":  "12-31 11:16"
+                           "title":  "카카오뱅크, 코카콜라와 손잡고 새해 세뱃돈 이벤트",
+                           "link":  "https://www.ajunews.com/view/20261231091952970",
+                           "source":  "ajunews.com",
+                           "time":  "01-01 08:02"
+                       },
+                       {
+                           "title":  "[ESG경영 사례분석] 카카오뱅크, 윤호영의 포용금융으로 사회 A+…탄소 ...",
+                           "link":  "https://www.news2day.co.kr/article/20261228500297",
+                           "source":  "news2day.co.kr",
+                           "time":  "01-01 15:02"
+                       },
+                       {
+                           "title":  "카카오뱅크·코카-콜라 협업…만 14세 이상 고객 대상 랜덤 캐시 지급",
+                           "link":  "https://www.fetv.co.kr/news/articleView.html?idxno=316279",
+                           "source":  "fetv.co.kr",
+                           "time":  "01-01 07:00"
                        }
                    ]
 }

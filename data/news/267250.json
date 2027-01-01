@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "HD현대, 사회복지공동모금회에 연말 이웃사랑 성금 전달",
-                           "link":  "https://www.sportschosun.com/life/2026-12-02/202612020100015540000854",
-                           "source":  "sportschosun.com",
-                           "time":  "12-02 15:54"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "HD현대, 1조원 규모 LNG운반선 3척 수주",
@@ -259,6 +251,38 @@
                            "link":  "https://thetracker.co.kr/View.aspx?No=4381248",
                            "source":  "thetracker.co.kr",
                            "time":  "12-31 15:07"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "정기선號 HD현대, 사상 첫 연간 영업익 10조 시대 연다…\"미래사업 고도...",
+                           "link":  "https://www.newsis.com/view/NISX20261231_0003931614",
+                           "source":  "뉴시스",
+                           "time":  "01-01 14:00"
+                       },
+                       {
+                           "title":  "정기선 HD현대 회장, 신년사서 \u0027시장·AI·안전\u0027 강조…미래 경쟁력 확보...",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=334018",
+                           "source":  "thepublic.kr",
+                           "time":  "01-01 11:42"
+                       },
+                       {
+                           "title":  "2027년 전력·소재 택한 HD현대·두산·GS···\u0027시차·마진\u0027 숙제",
+                           "link":  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726951",
+                           "source":  "newsfreezone.co.kr",
+                           "time":  "01-01 12:04"
+                       },
+                       {
+                           "title":  "[신년사] 정기선 HD현대 회장 \"중국 추격 속 새 시장 만드는 기업 돼야\"...",
+                           "link":  "http://www.paxetv.com/news/articleView.html?idxno=290732",
+                           "source":  "paxetv.com",
+                           "time":  "01-01 11:56"
+                       },
+                       {
+                           "title":  "정기선 HD현대 회장, 47억 규모 자사주 매입…지분율 9.71%",
+                           "link":  "http://www.newstomato.com/ReadNews.aspx?no=1325839\u0026inflow=N",
+                           "source":  "newstomato.com",
+                           "time":  "01-01 11:34"
                        }
                    ]
 }

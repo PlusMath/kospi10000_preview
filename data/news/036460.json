@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "[D리그] ‘우동현 34점 폭발’ 한국가스공사, 현대모비스에 4점 차 역전...",
-                           "link":  "https://basketkorea.com/news/newsview.php?ncode=1065591429417338",
-                           "source":  "basketkorea.com",
-                           "time":  "12-02 14:38"
-                       },
-                       {
-                           "title":  "김덕주 당진시의원 \"한국가스공사, 상생 약속 이행해야\"",
-                           "link":  "https://www.goodmorningcc.com/news/articleView.html?idxno=457004",
-                           "source":  "goodmorningcc.com",
-                           "time":  "12-02 14:50"
-                       },
-                       {
-                           "title":  "휴식기 끝낸 대구 한국가스공사, 5일 창원LG 상대로 정규리그 경기 재개",
-                           "link":  "https://www.idaegu.com/news/articleView.html?idxno=667460",
-                           "source":  "idaegu.com",
-                           "time":  "12-02 14:00"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "휴식기 마친 한국가스공사···주말 2연전, \u0027연패 탈출·이주영 출전\u0027 ...",
@@ -357,6 +337,20 @@
                            "link":  "https://www.wikileaks-kr.org/news/articleView.html?idxno=197288",
                            "source":  "wikileaks-kr.org",
                            "time":  "12-31 14:38"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "[신년인터뷰] 홍의락 한국가스공사 사장 \"연결과 균형으로 에너지 미래...",
+                           "link":  "https://www.energydaily.co.kr/news/articleView.html?idxno=206581",
+                           "source":  "energydaily.co.kr",
+                           "time":  "01-01 09:26"
+                       },
+                       {
+                           "title":  "[기획] 데이터가 바꾸는 천연가스 공급망…한국가스공사, AI로 에너지안...",
+                           "link":  "https://www.energydaily.co.kr/news/articleView.html?idxno=206599",
+                           "source":  "energydaily.co.kr",
+                           "time":  "01-01 08:50"
                        }
                    ]
 }

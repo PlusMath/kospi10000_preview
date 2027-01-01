@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "SK텔레콤, AI로 독립운동가 1만8776명 기억하다…대한민국광고대상 2관왕",
-                           "link":  "http://www.thefirstmedia.net/news/articleView.html?idxno=215369",
-                           "source":  "thefirstmedia.net",
-                           "time":  "12-02 15:51"
-                       },
-                       {
-                           "title":  "투자자 절반이 우량채 선택… KT·SK텔레콤 방어주 부각되나",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510466",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-02 15:30"
-                       },
-                       {
-                           "title":  "SK텔레콤, 8년 만의 통신요금 인상 가능성… 5G SA 주목 - 하나증권",
-                           "link":  "http://www.biztribune.co.kr/news/articleView.html?idxno=363608",
-                           "source":  "biztribune.co.kr",
-                           "time":  "12-02 15:14"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "SK텔레콤, 조직개편·인사 시행…신임 임원 9명",
@@ -259,6 +239,14 @@
                            "link":  "https://www.huffingtonpost.kr/article/263370",
                            "source":  "huffingtonpost.kr",
                            "time":  "12-30 14:32"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "[신년사] 정재헌 SK텔레콤 CEO \"따뜻한 패기로 원팀 돼 AI 사업화 결실 ...",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519857",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-01 15:16"
                        }
                    ]
 }

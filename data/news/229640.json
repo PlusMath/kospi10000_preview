@@ -224,5 +224,13 @@
                            "source":  "job-post.co.kr",
                            "time":  "12-31 15:00"
                        }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "대원전선·LS에코에너지 2~3%대 오름…전선주, LS는 2% 가까이 내려",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640524",
+                           "source":  "cbci.co.kr",
+                           "time":  "01-01 06:26"
+                       }
                    ]
 }

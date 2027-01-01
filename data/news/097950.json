@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "CJ제일제당, 광고대상 2개 부문 수상…비비고 캠페인 성과",
-                           "link":  "http://www.thefirstmedia.net/news/articleView.html?idxno=215320",
-                           "source":  "thefirstmedia.net",
-                           "time":  "12-02 15:50"
-                       },
-                       {
-                           "title":  "K-푸드 수출 확대 기대감… CJ제일제당·농심·오리온도 상승랠리 합류",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510489",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-02 16:00"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "CJ제일제당, 국민식품 브랜드 IP 릴레이 협업...출발은 무신사와 \u0027스팸\u0027...",
@@ -471,18 +457,20 @@
                            "link":  "https://www.edaily.co.kr/News/Read?newsId=03073366645684096\u0026mediaCodeNo=257\u0026utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=news_syndication\u0026utm_content=original_article",
                            "source":  "이데일리",
                            "time":  "12-31 15:05"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "CJ제일제당 인천냉동식품공장, 인천 제물포구에 성금 300만 원 기탁",
+                           "link":  "https://www.cnbnews.com/news/articleView.html?idxno=1031101",
+                           "source":  "cnbnews.com",
+                           "time":  "01-01 14:36"
                        },
                        {
-                           "title":  "CJ제일제당, \u0027햇반 30곡밥\u0027 14만4000개 완판...신제품 평균 판매량 3배 넘...",
-                           "link":  "http://www.bizwnews.com/news/articleView.html?idxno=157008",
-                           "source":  "bizwnews.com",
-                           "time":  "12-31 10:56"
-                       },
-                       {
-                           "title":  "[DCM] CJ제일제당, 별도 이자보상배율 0.48배…만기 회사채 차환 나선다",
-                           "link":  "https://www.fntimes.com/html/view.php?ud=2026123102224160141825007d_18",
-                           "source":  "fntimes.com",
-                           "time":  "12-31 06:50"
+                           "title":  "\u0027GMO 콩 58% 수입\u0027 CJ제일제당…완전표시제에도 원료 전환 계획 \u0027비공개...",
+                           "link":  "https://www.ebn.co.kr/news/articleView.html?idxno=1735551",
+                           "source":  "ebn.co.kr",
+                           "time":  "01-01 11:00"
                        }
                    ]
 }

@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "현대차·기아, 11월 美 판매 \u0027희비\u0027…기아, 10개월 만에 형님 추월",
-                           "link":  "https://www.news1.kr/industry/auto-industry/6373547",
-                           "source":  "뉴스1",
-                           "time":  "12-02 15:07"
-                       },
-                       {
-                           "title":  "기아 슬로바키아 공장 생산 20주년…씨드부터 EV2까지 570만대",
-                           "link":  "https://www.fetv.co.kr/news/articleView.html?idxno=314663",
-                           "source":  "fetv.co.kr",
-                           "time":  "12-02 15:46"
-                       },
-                       {
-                           "title":  "현대차·기아, 美 판매 3달째 뒷걸음…하이브리드가 버팀목",
-                           "link":  "https://www.newspim.com/news/view/20261202000984",
-                           "source":  "newspim.com",
-                           "time":  "12-02 15:09"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "기름차 영광, 전기차로 잇는다..현대차·기아 \u0027성공 요건\u0027은",
@@ -545,6 +525,32 @@
                            "link":  "https://www.todayeconomic.com/news/article.html?no=33539",
                            "source":  "todayeconomic.com",
                            "time":  "12-31 15:16"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "디플러스 기아 \u0027월급 체불\u0027 후폭풍... LCK가 칼 빼들었다, 스포츠ESG 책임...",
+                           "link":  "https://www.stnsports.co.kr/news/articleView.html?idxno=327155",
+                           "source":  "stnsports.co.kr",
+                           "time":  "01-01 15:54"
+                       },
+                       {
+                           "title":  "기아 인도법인 카렌스 DPF 결함… 소비자위 \"영구 수리·연장보증·157만...",
+                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089584",
+                           "source":  "newsclaim.co.kr",
+                           "time":  "01-01 13:12"
+                       },
+                       {
+                           "title":  "\"삼성전자도 SK하이닉스도 아니었다\"…\u0027킹산직\u0027 만족도 1위는 기아",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333996",
+                           "source":  "thepublic.kr",
+                           "time":  "01-01 11:40"
+                       },
+                       {
+                           "title":  "현대차·기아, 미국 3분기 신차 등록서 12.2%로 포드 제치고 첫 3위 등극",
+                           "link":  "https://www.g-enews.com/view.php?ud=2027010110520180572bd56fbc3c_1",
+                           "source":  "g-enews.com",
+                           "time":  "01-01 11:06"
                        }
                    ]
 }

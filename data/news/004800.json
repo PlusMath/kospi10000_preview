@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "HS효성 그룹 강화나들길서 플로깅 봉사…\"지역사회와 상생 실현\"",
-                           "link":  "https://www.mt.co.kr/industry/2026/12/02/2026120214544178381",
-                           "source":  "머니투데이",
-                           "time":  "12-02 15:27"
-                       },
-                       {
-                           "title":  "[ESG 리포트]농협상호금융, 시몬스, HS효성그룹",
-                           "link":  "https://www.ngonews.kr/news/articleView.html?idxno=244946",
-                           "source":  "ngonews.kr",
-                           "time":  "12-02 15:28"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "효성그룹 \u002710억불 수출의 탑\u0027·\u0027석탑산업훈장\u0027 수상...\u0027리젠 바이오\u0027 스...",
@@ -353,6 +339,26 @@
                            "link":  "https://imnews.imbc.com/news/2026/econo/article/10004493_36932.html",
                            "source":  "imnews.imbc.com",
                            "time":  "12-31 15:56"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "[신년사] 조현준 효성 회장 \"AI 에이스 돼야\"",
+                           "link":  "http://www.yonhapnewstv.co.kr/news/AKR20270101090953HaK",
+                           "source":  "연합뉴스TV",
+                           "time":  "01-01 09:10"
+                       },
+                       {
+                           "title":  "[신년사] 조현준 효성 회장 \"2027년, AI 시대 가장 앞서가는 기업으로 도...",
+                           "link":  "http://www.paxetv.com/news/articleView.html?idxno=290731",
+                           "source":  "paxetv.com",
+                           "time":  "01-01 11:56"
+                       },
+                       {
+                           "title":  "HS효성, 베트남 투자비 절감한 이은배 PL에 \u0027자랑스러운 HS효성인상\u0027",
+                           "link":  "https://www.fetv.co.kr/news/articleView.html?idxno=316301",
+                           "source":  "fetv.co.kr",
+                           "time":  "01-01 07:00"
                        }
                    ]
 }

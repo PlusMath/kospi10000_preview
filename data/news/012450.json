@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "한화에어로스페이스 사랑의 김장 나눔으로 온기 전달",
-                           "link":  "https://www.mt.co.kr/policy/2026/12/02/2026120215364542374",
-                           "source":  "머니투데이",
-                           "time":  "12-02 15:43"
-                       },
-                       {
-                           "title":  "한화에어로스페이스 69만5000원 마감…대전사업장 공시 정정",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242516",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-02 15:48"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "한화에어로스페이스 72만7000원…대전 사업장 작업중지 조건부 해제",
@@ -219,6 +205,20 @@
                            "link":  "https://www.hankookilbo.com/news/article/A2026123111080000736?did=NA",
                            "source":  "한국일보",
                            "time":  "12-31 15:21"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "한화에어로스페이스, K9A2 전투용 적합 판정…2028년 본격 양산 추진",
+                           "link":  "http://www.econonews.co.kr/news/articleView.html?idxno=449629",
+                           "source":  "econonews.co.kr",
+                           "time":  "01-01 12:02"
+                       },
+                       {
+                           "title":  "한화에어로스페이스·한국항공우주 내림…방산주서 엠앤씨솔루션만 10%...",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640520",
+                           "source":  "cbci.co.kr",
+                           "time":  "01-01 06:06"
                        }
                    ]
 }

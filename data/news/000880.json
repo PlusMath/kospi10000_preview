@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "[오피셜] 한화 \"노시환 2일 포스팅 마감, 잔류 확정\" 공식 발표…ML 도전...",
-                           "link":  "https://www.xportsnews.com/article/2225144",
-                           "source":  "xportsnews.com",
-                           "time":  "12-02 16:00"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "한화, CDP 기후변화 대응 평가 3년 연속 최고등급 획득",
@@ -255,6 +247,14 @@
                            "link":  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065595016622438",
                            "source":  "megaeconomy.co.kr",
                            "time":  "12-30 15:56"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "한화 떠난 페라자, 쌍둥이 아빠 됐다…2027시즌 휴스턴서 새 도전",
+                           "link":  "https://www.newspim.com/news/view/20270101000160",
+                           "source":  "newspim.com",
+                           "time":  "01-01 14:31"
                        }
                    ]
 }

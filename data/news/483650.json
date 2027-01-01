@@ -7,14 +7,6 @@
                            "time":  "12-03 16:05"
                        }
                    ],
-    "2026-12-02":  [
-                       {
-                           "title":  "달바글로벌 4분기 매출 1963억원 전망…연간 목표 하회 가능성",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=415334",
-                           "source":  "vegannews.co.kr",
-                           "time":  "12-02 23:20"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "[Up \u0026 Down] 달바글로벌, 호실적에도 주가 곤두박질.. 왜?",
@@ -159,6 +151,14 @@
                            "link":  "http://www.koreastocknews.com/news/articleView.html?idxno=123170",
                            "source":  "koreastocknews.com",
                            "time":  "12-31 08:52"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "달바글로벌, 첫 지속가능경영보고서 발간…“전 제품 100% 비건·FSC 인증...",
+                           "link":  "https://www.mydaily.co.kr/page/view/2027010111023777653",
+                           "source":  "mydaily.co.kr",
+                           "time":  "01-01 11:08"
                        }
                    ]
 }

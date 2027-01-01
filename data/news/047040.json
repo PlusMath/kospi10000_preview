@@ -1,30 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "대우건설 1만1590원…안산 재건축 공사 계약액 약 4864억원",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242453",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-02 13:50"
-                       },
-                       {
-                           "title":  "대우건설 컨소시엄, 경북도청신도시 10년 만의 민간분양…청약 7일 시작",
-                           "link":  "http://www.nongaek.com/news/articleView.html?idxno=97697",
-                           "source":  "nongaek.com",
-                           "time":  "12-02 10:52"
-                       },
-                       {
-                           "title":  "[2026 metro 조경대상 \u0027休\u0026休\u0027] \u003c브랜드혁신대상\u003e 대우건설 \u0027송내역 푸르...",
-                           "link":  "http://www.metroseoul.co.kr/article/20261202500013",
-                           "source":  "metroseoul.co.kr",
-                           "time":  "12-02 08:18"
-                       },
-                       {
-                           "title":  "대우건설 재무 세운 정항기, 코오롱글로벌 PF 숙제 산적",
-                           "link":  "https://dealsite.co.kr/articles/173797",
-                           "source":  "dealsite.co.kr",
-                           "time":  "12-02 07:06"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "대우건설, 국내외 원전 사업 참여 확대 추진…원자력 전주기 역량 강화",
@@ -611,6 +585,14 @@
                            "link":  "https://www.mediapen.com/news/view/1148202",
                            "source":  "mediapen.com",
                            "time":  "12-31 10:38"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "대우건설, 6500억원 규모 북천안 AI 데이터센터 수주…신사업 경쟁력 강...",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333948",
+                           "source":  "thepublic.kr",
+                           "time":  "01-01 11:40"
                        }
                    ]
 }

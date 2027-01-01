@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "LS 21만2500원 마감…12.37% 상승",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242515",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-02 15:48"
-                       }
-                   ],
     "2026-12-07":  [
                        {
                            "title":  "AI 데이터센터가 불붙인 전선주…LS·대원전선·가온전선 \u0027찌릿\u0027",
@@ -181,6 +173,14 @@
                            "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=455695",
                            "source":  "businesspost.co.kr",
                            "time":  "12-31 14:28"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "[초점] LS, AI발(發) \u0027전력 슈퍼사이클\u0027 속 글로벌 전력망 선점 본격화",
+                           "link":  "https://www.energydaily.co.kr/news/articleView.html?idxno=206588",
+                           "source":  "energydaily.co.kr",
+                           "time":  "01-01 08:26"
                        }
                    ]
 }

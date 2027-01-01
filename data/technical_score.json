@@ -124,8 +124,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 5.806605894817864,
-              "prior_20d_atr_pct": 6.965967982473181
+              "recent_20d_atr_pct": 5.8066058949014785,
+              "prior_20d_atr_pct": 6.9659679828202545
             }
           },
           {
@@ -135,8 +135,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 5.272165340807883,
-              "recent_20d_atr_pct": 5.806605894817864
+              "recent_10d_atr_pct": 5.272165340863254,
+              "recent_20d_atr_pct": 5.8066058949014785
             }
           },
           {
@@ -146,15 +146,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 11.167519439922721,
-              "prior_pullback_pct": 11.958416411256172
+              "recent_pullback_pct": 11.16751324511434,
+              "prior_pullback_pct": 11.958415772118437
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 43.037567516640316,
+        "value": 43.037567516807655,
         "base_score": 10.0,
         "base_band": "35~45 미만(반등 초입, 이상적)",
         "adjustments": [
@@ -222,8 +222,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 5.806605894817864,
-            "prior_20d_atr_pct": 6.965967982473181
+            "recent_20d_atr_pct": 5.8066058949014785,
+            "prior_20d_atr_pct": 6.9659679828202545
           }
         },
         {
@@ -429,8 +429,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 7.403844101301155,
-              "prior_20d_atr_pct": 8.902128155484602
+              "recent_20d_atr_pct": 7.40384410369637,
+              "prior_20d_atr_pct": 8.902128166586714
             }
           },
           {
@@ -440,8 +440,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 7.038278913589916,
-              "recent_20d_atr_pct": 7.403844101301155
+              "recent_10d_atr_pct": 7.0382789151879495,
+              "recent_20d_atr_pct": 7.40384410369637
             }
           },
           {
@@ -451,15 +451,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 16.869181199173262,
-              "prior_pullback_pct": 17.665215907047326
+              "recent_pullback_pct": 16.86920056709362,
+              "prior_pullback_pct": 17.665202940848186
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 42.725890288796194,
+        "value": 42.72589028669077,
         "base_score": 10.0,
         "base_band": "35~45 미만(반등 초입, 이상적)",
         "adjustments": [
@@ -527,8 +527,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 7.403844101301155,
-            "prior_20d_atr_pct": 8.902128155484602
+            "recent_20d_atr_pct": 7.40384410369637,
+            "prior_20d_atr_pct": 8.902128166586714
           }
         },
         {
@@ -1039,8 +1039,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 6.109148798583884,
-              "prior_20d_atr_pct": 7.225720796883538
+              "recent_20d_atr_pct": 6.109148798587478,
+              "prior_20d_atr_pct": 7.225720796899149
             }
           },
           {
@@ -1050,8 +1050,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 5.621090718242507,
-              "recent_20d_atr_pct": 6.109148798583884
+              "recent_10d_atr_pct": 5.621090718244846,
+              "recent_20d_atr_pct": 6.109148798587478
             }
           },
           {
@@ -1061,7 +1061,7 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 12.930399932265635,
+              "recent_pullback_pct": 12.930416019081262,
               "prior_pullback_pct": 12.475044746796836
             }
           }
@@ -1069,7 +1069,7 @@
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 43.18414296537284,
+        "value": 43.18414296537584,
         "base_score": 10.0,
         "base_band": "35~45 미만(반등 초입, 이상적)",
         "adjustments": [
@@ -1138,8 +1138,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 6.109148798583884,
-            "prior_20d_atr_pct": 7.225720796883538
+            "recent_20d_atr_pct": 6.109148798587478,
+            "prior_20d_atr_pct": 7.225720796899149
           }
         },
         {
@@ -1345,8 +1345,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 5.0877208013378095,
-              "prior_20d_atr_pct": 5.510449438983968
+              "recent_20d_atr_pct": 5.087720804330808,
+              "prior_20d_atr_pct": 5.510449452665545
             }
           },
           {
@@ -1356,8 +1356,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 4.936603174715124,
-              "recent_20d_atr_pct": 5.0877208013378095
+              "recent_10d_atr_pct": 4.936603176540993,
+              "recent_20d_atr_pct": 5.087720804330808
             }
           },
           {
@@ -1367,15 +1367,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 7.188330910654403,
-              "prior_pullback_pct": 11.894288632133811
+              "recent_pullback_pct": 7.628190268731054,
+              "prior_pullback_pct": 12.907486453445745
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 63.63140153255851,
+        "value": 63.63140150485033,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -1438,8 +1438,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 5.0877208013378095,
-            "prior_20d_atr_pct": 5.510449438983968
+            "recent_20d_atr_pct": 5.087720804330808,
+            "prior_20d_atr_pct": 5.510449452665545
           }
         },
         {
@@ -1945,8 +1945,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 5.033921633388495,
-              "prior_20d_atr_pct": 6.395937693912474
+              "recent_20d_atr_pct": 5.033921633388302,
+              "prior_20d_atr_pct": 6.395937693911607
             }
           },
           {
@@ -1956,8 +1956,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 4.772652457449206,
-              "recent_20d_atr_pct": 5.033921633388495
+              "recent_10d_atr_pct": 4.772652457449086,
+              "recent_20d_atr_pct": 5.033921633388302
             }
           },
           {
@@ -1967,15 +1967,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 22.734719859958084,
-              "prior_pullback_pct": 10.757579195449516
+              "recent_pullback_pct": 22.734713061882065,
+              "prior_pullback_pct": 10.757578622470254
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 55.293478893484604,
+        "value": 55.293478893483766,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -2038,8 +2038,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 5.033921633388495,
-            "prior_20d_atr_pct": 6.395937693912474
+            "recent_20d_atr_pct": 5.033921633388302,
+            "prior_20d_atr_pct": 6.395937693911607
           }
         },
         {
@@ -2872,7 +2872,7 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 4.963811177181192,
+              "recent_pullback_pct": 4.963811299379533,
               "prior_pullback_pct": 6.950884750098046
             }
           }
@@ -4359,8 +4359,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 5.440089630055768,
-              "prior_20d_atr_pct": 5.501416458450074
+              "recent_20d_atr_pct": 5.440089630055725,
+              "prior_20d_atr_pct": 5.501416458449873
             }
           },
           {
@@ -4370,8 +4370,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 5.071253916862673,
-              "recent_20d_atr_pct": 5.440089630055768
+              "recent_10d_atr_pct": 5.071253916862648,
+              "recent_20d_atr_pct": 5.440089630055725
             }
           },
           {
@@ -4381,7 +4381,7 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 10.24207892141405,
+              "recent_pullback_pct": 10.242084452273724,
               "prior_pullback_pct": 6.88336287406154
             }
           }
@@ -4389,7 +4389,7 @@
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 70.4788074064222,
+        "value": 70.47880740642378,
         "base_score": 1.0,
         "base_band": "65 이상(이미 임펄스 재개 수준, 눌림목 기회 지남)",
         "adjustments": [],
@@ -4452,8 +4452,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 5.440089630055768,
-            "prior_20d_atr_pct": 5.501416458450074
+            "recent_20d_atr_pct": 5.440089630055725,
+            "prior_20d_atr_pct": 5.501416458449873
           }
         },
         {
@@ -4659,8 +4659,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 3.938819682991416,
-              "prior_20d_atr_pct": 4.06973753538658
+              "recent_20d_atr_pct": 3.938819680825385,
+              "prior_20d_atr_pct": 4.069737526251146
             }
           },
           {
@@ -4670,8 +4670,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 3.9552165882928336,
-              "recent_20d_atr_pct": 3.938819682991416
+              "recent_10d_atr_pct": 3.955216586838799,
+              "recent_20d_atr_pct": 3.938819680825385
             }
           },
           {
@@ -4681,15 +4681,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 7.591393411394454,
-              "prior_pullback_pct": 15.376225437941788
+              "recent_pullback_pct": 7.591377451184145,
+              "prior_pullback_pct": 15.376234155682805
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 45.1767593185195,
+        "value": 45.17675931085793,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -4757,8 +4757,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 3.938819682991416,
-            "prior_20d_atr_pct": 4.06973753538658
+            "recent_20d_atr_pct": 3.938819680825385,
+            "prior_20d_atr_pct": 4.069737526251146
           }
         },
         {
@@ -5277,8 +5277,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 7.151158305430224,
-              "prior_20d_atr_pct": 8.492479164534165
+              "recent_20d_atr_pct": 7.151158303217045,
+              "prior_20d_atr_pct": 8.492479151400174
             }
           },
           {
@@ -5288,8 +5288,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 6.628339868611157,
-              "recent_20d_atr_pct": 7.151158305430224
+              "recent_10d_atr_pct": 6.62833986722504,
+              "recent_20d_atr_pct": 7.151158303217045
             }
           },
           {
@@ -5299,15 +5299,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 28.802158060070422,
-              "prior_pullback_pct": 29.304519536586298
+              "recent_pullback_pct": 28.80215379802511,
+              "prior_pullback_pct": 29.30452463508414
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 61.00113286180385,
+        "value": 61.00113286254529,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -5370,8 +5370,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 7.151158305430224,
-            "prior_20d_atr_pct": 8.492479164534165
+            "recent_20d_atr_pct": 7.151158303217045,
+            "prior_20d_atr_pct": 8.492479151400174
           }
         },
         {
@@ -5577,8 +5577,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 3.9858360131714354,
-              "prior_20d_atr_pct": 4.027128271205775
+              "recent_20d_atr_pct": 3.9858360131715656,
+              "prior_20d_atr_pct": 4.027128271206346
             }
           },
           {
@@ -5588,8 +5588,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 4.074875207854267,
-              "recent_20d_atr_pct": 3.9858360131714354
+              "recent_10d_atr_pct": 4.074875207854355,
+              "recent_20d_atr_pct": 3.9858360131715656
             }
           },
           {
@@ -5599,8 +5599,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 13.653009168089644,
-              "prior_pullback_pct": 4.669251158752683
+              "recent_pullback_pct": 13.653008291237768,
+              "prior_pullback_pct": 4.669259102084822
             }
           }
         ]
@@ -5675,8 +5675,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 3.9858360131714354,
-            "prior_20d_atr_pct": 4.027128271205775
+            "recent_20d_atr_pct": 3.9858360131715656,
+            "prior_20d_atr_pct": 4.027128271206346
           }
         },
         {
@@ -6776,8 +6776,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 6.3798793715936615,
-              "prior_20d_atr_pct": 7.566290967498832
+              "recent_20d_atr_pct": 6.379879371594362,
+              "prior_20d_atr_pct": 7.5662909675024625
             }
           },
           {
@@ -6787,8 +6787,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 6.410246372704177,
-              "recent_20d_atr_pct": 6.3798793715936615
+              "recent_10d_atr_pct": 6.410246372704648,
+              "recent_20d_atr_pct": 6.379879371594362
             }
           },
           {
@@ -6798,15 +6798,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 11.661234942303498,
-              "prior_pullback_pct": 7.759208186966822
+              "recent_pullback_pct": 11.661245769268312,
+              "prior_pullback_pct": 7.7591976508226566
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 47.091723776378124,
+        "value": 47.09172377637831,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -6882,8 +6882,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 6.3798793715936615,
-            "prior_20d_atr_pct": 7.566290967498832
+            "recent_20d_atr_pct": 6.379879371594362,
+            "prior_20d_atr_pct": 7.5662909675024625
           }
         },
         {
@@ -7691,8 +7691,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 3.759248678198541,
-              "prior_20d_atr_pct": 4.589329740959236
+              "recent_20d_atr_pct": 3.7592486782217707,
+              "prior_20d_atr_pct": 4.589329741065742
             }
           },
           {
@@ -7702,8 +7702,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 3.4662269893644564,
-              "recent_20d_atr_pct": 3.759248678198541
+              "recent_10d_atr_pct": 3.4662269893793343,
+              "recent_20d_atr_pct": 3.7592486782217707
             }
           },
           {
@@ -7713,15 +7713,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 7.455434709400234,
-              "prior_pullback_pct": 16.513768201831557
+              "recent_pullback_pct": 7.455434591156873,
+              "prior_pullback_pct": 16.513763086625985
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 64.2339521337473,
+        "value": 64.2339521338119,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -7784,8 +7784,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 3.759248678198541,
-            "prior_20d_atr_pct": 4.589329740959236
+            "recent_20d_atr_pct": 3.7592486782217707,
+            "prior_20d_atr_pct": 4.589329741065742
           }
         },
         {
@@ -8291,8 +8291,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 4.042331124394153,
-              "prior_20d_atr_pct": 3.7518046658338777
+              "recent_20d_atr_pct": 4.0423311252768865,
+              "prior_20d_atr_pct": 3.751804669623804
             }
           },
           {
@@ -8302,8 +8302,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 4.274883650030974,
-              "recent_20d_atr_pct": 4.042331124394153
+              "recent_10d_atr_pct": 4.2748836506351795,
+              "recent_20d_atr_pct": 4.0423311252768865
             }
           },
           {
@@ -8313,15 +8313,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 5.808487731810706,
-              "prior_pullback_pct": 3.878579703391855
+              "recent_pullback_pct": 5.80847421980459,
+              "prior_pullback_pct": 3.8785860367732385
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 46.065445319200165,
+        "value": 46.06544531812982,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -8391,8 +8391,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 4.042331124394153,
-            "prior_20d_atr_pct": 3.7518046658338777
+            "recent_20d_atr_pct": 4.0423311252768865,
+            "prior_20d_atr_pct": 3.751804669623804
           }
         },
         {
@@ -8620,8 +8620,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 15.541929738732494,
-              "prior_pullback_pct": 13.518888278463418
+              "recent_pullback_pct": 15.54191714781675,
+              "prior_pullback_pct": 13.518887479191893
             }
           }
         ]
@@ -8921,7 +8921,7 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": 11.421075212042668,
-              "prior_pullback_pct": 7.43099354440258
+              "prior_pullback_pct": 7.431000807851279
             }
           }
         ]
@@ -9211,8 +9211,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 5.117625605557093,
-              "prior_20d_atr_pct": 5.853679417491184
+              "recent_20d_atr_pct": 5.117625605551801,
+              "prior_20d_atr_pct": 5.853679417465495
             }
           },
           {
@@ -9222,8 +9222,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 5.033463134179837,
-              "recent_20d_atr_pct": 5.117625605557093
+              "recent_10d_atr_pct": 5.0334631341765315,
+              "recent_20d_atr_pct": 5.117625605551801
             }
           },
           {
@@ -9233,7 +9233,7 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 18.117644496266475,
+              "recent_pullback_pct": 18.117637235688147,
               "prior_pullback_pct": 20.280487952373107
             }
           }
@@ -9241,7 +9241,7 @@
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 53.1609219708309,
+        "value": 53.16092197079184,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -9317,8 +9317,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 5.117625605557093,
-            "prior_20d_atr_pct": 5.853679417491184
+            "recent_20d_atr_pct": 5.117625605551801,
+            "prior_20d_atr_pct": 5.853679417465495
           }
         },
         {
@@ -9546,7 +9546,7 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 10.426537338159,
+              "recent_pullback_pct": 10.426546091979812,
               "prior_pullback_pct": 13.10191469673703
             }
           }
@@ -10429,8 +10429,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 10.329751591089144,
-              "prior_20d_atr_pct": 14.076512461366566
+              "recent_20d_atr_pct": 10.329751590663998,
+              "prior_20d_atr_pct": 14.076512459439575
             }
           },
           {
@@ -10440,8 +10440,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 9.01987995685337,
-              "recent_20d_atr_pct": 10.329751591089144
+              "recent_10d_atr_pct": 9.01987995658035,
+              "recent_20d_atr_pct": 10.329751590663998
             }
           },
           {
@@ -10451,15 +10451,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 26.943002790565895,
-              "prior_pullback_pct": 24.292100626771834
+              "recent_pullback_pct": 26.943009088233268,
+              "prior_pullback_pct": 24.292097938853573
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 51.21615742602365,
+        "value": 51.21615742506986,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -10527,8 +10527,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 10.329751591089144,
-            "prior_20d_atr_pct": 14.076512461366566
+            "recent_20d_atr_pct": 10.329751590663998,
+            "prior_20d_atr_pct": 14.076512459439575
           }
         },
         {
@@ -11038,8 +11038,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 5.334291265678954,
-              "prior_20d_atr_pct": 6.671078740366484
+              "recent_20d_atr_pct": 5.334291262381836,
+              "prior_20d_atr_pct": 6.67107872300037
             }
           },
           {
@@ -11049,8 +11049,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 5.178923677133789,
-              "recent_20d_atr_pct": 5.334291265678954
+              "recent_10d_atr_pct": 5.17892367506621,
+              "recent_20d_atr_pct": 5.334291262381836
             }
           },
           {
@@ -11060,15 +11060,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 12.610473017786259,
-              "prior_pullback_pct": 11.162775899297685
+              "recent_pullback_pct": 12.610467701032704,
+              "prior_pullback_pct": 11.1627952184469
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 61.02059418043429,
+        "value": 61.02059417300344,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -11131,8 +11131,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 5.334291265678954,
-            "prior_20d_atr_pct": 6.671078740366484
+            "recent_20d_atr_pct": 5.334291262381836,
+            "prior_20d_atr_pct": 6.67107872300037
           }
         },
         {
@@ -11638,8 +11638,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 3.568019345466147,
-              "prior_20d_atr_pct": 3.6612785999028126
+              "recent_20d_atr_pct": 3.56801934546655,
+              "prior_20d_atr_pct": 3.6612785999045547
             }
           },
           {
@@ -11649,8 +11649,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 3.675518070886892,
-              "recent_20d_atr_pct": 3.568019345466147
+              "recent_10d_atr_pct": 3.6755180708871635,
+              "recent_20d_atr_pct": 3.56801934546655
             }
           },
           {
@@ -11660,15 +11660,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 5.827530791246784,
-              "prior_pullback_pct": 4.891639708525277
+              "recent_pullback_pct": 5.827542842610259,
+              "prior_pullback_pct": 4.891640004362265
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 45.333458277943215,
+        "value": 45.33345827794271,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -11737,8 +11737,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 3.568019345466147,
-            "prior_20d_atr_pct": 3.6612785999028126
+            "recent_20d_atr_pct": 3.56801934546655,
+            "prior_20d_atr_pct": 3.6612785999045547
           }
         },
         {
@@ -11965,8 +11965,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 4.409176069932733,
-              "prior_pullback_pct": 5.221576439059111
+              "recent_pullback_pct": 4.409183069328422,
+              "prior_pullback_pct": 5.22157673542651
             }
           }
         ]
@@ -13171,7 +13171,7 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": 15.952221599019595,
-              "prior_pullback_pct": 17.35099542215928
+              "prior_pullback_pct": 17.35099000594351
             }
           }
         ]
@@ -13767,8 +13767,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 13.452885358924002,
-              "prior_pullback_pct": 6.463195864044392
+              "recent_pullback_pct": 13.452877979267393,
+              "prior_pullback_pct": 6.4631885701314475
             }
           }
         ]
@@ -14373,8 +14373,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 16.905997344077115,
-              "prior_pullback_pct": 7.36698367456211
+              "recent_pullback_pct": 16.906011218305647,
+              "prior_pullback_pct": 7.366994313400673
             }
           }
         ]
@@ -15283,8 +15283,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 13.287676241383767,
-              "prior_pullback_pct": 12.91612203629918
+              "recent_pullback_pct": 13.28767098208255,
+              "prior_pullback_pct": 12.916107394737821
             }
           }
         ]
@@ -16158,8 +16158,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 4.36712312111572,
-              "prior_20d_atr_pct": 4.7508300202406115
+              "recent_20d_atr_pct": 4.3671231211176025,
+              "prior_20d_atr_pct": 4.750830020249991
             }
           },
           {
@@ -16169,8 +16169,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 4.2721222472841855,
-              "recent_20d_atr_pct": 4.36712312111572
+              "recent_10d_atr_pct": 4.272122247285383,
+              "recent_20d_atr_pct": 4.3671231211176025
             }
           },
           {
@@ -16180,15 +16180,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 7.172993786623966,
-              "prior_pullback_pct": 9.212287441572077
+              "recent_pullback_pct": 7.172988162614698,
+              "prior_pullback_pct": 9.212277072219836
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 57.97020988236785,
+        "value": 57.970209882363285,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -16251,8 +16251,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 4.36712312111572,
-            "prior_20d_atr_pct": 4.7508300202406115
+            "recent_20d_atr_pct": 4.3671231211176025,
+            "prior_20d_atr_pct": 4.750830020249991
           }
         },
         {
@@ -16458,8 +16458,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 2.7193519270081685,
-              "prior_20d_atr_pct": 2.4760671520465722
+              "recent_20d_atr_pct": 2.7193519270058966,
+              "prior_20d_atr_pct": 2.476067152036764
             }
           },
           {
@@ -16469,8 +16469,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 2.8549645559905144,
-              "recent_20d_atr_pct": 2.7193519270081685
+              "recent_10d_atr_pct": 2.854964555989004,
+              "recent_20d_atr_pct": 2.7193519270058966
             }
           },
           {
@@ -16480,15 +16480,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 2.742358314559114,
-              "prior_pullback_pct": 3.5415274032452047
+              "recent_pullback_pct": 2.7423513787676796,
+              "prior_pullback_pct": 3.5415413700119145
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 48.96543354236482,
+        "value": 48.96543354236613,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -16557,8 +16557,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 2.7193519270081685,
-            "prior_20d_atr_pct": 2.4760671520465722
+            "recent_20d_atr_pct": 2.7193519270058966,
+            "prior_20d_atr_pct": 2.476067152036764
           }
         },
         {
@@ -17385,8 +17385,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 17.241385649130827,
-              "prior_pullback_pct": 7.894732958187101
+              "recent_pullback_pct": 17.241380275106547,
+              "prior_pullback_pct": 7.894739834632373
             }
           }
         ]
@@ -17663,8 +17663,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 2.9822705489859347,
-              "prior_20d_atr_pct": 3.480293581682921
+              "recent_20d_atr_pct": 2.982270548964764,
+              "prior_20d_atr_pct": 3.4802935815967673
             }
           },
           {
@@ -17674,8 +17674,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 2.779474527121071,
-              "recent_20d_atr_pct": 2.9822705489859347
+              "recent_10d_atr_pct": 2.7794745271077184,
+              "recent_20d_atr_pct": 2.982270548964764
             }
           },
           {
@@ -17685,7 +17685,7 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 7.209063644820206,
+              "recent_pullback_pct": 7.209072099140755,
               "prior_pullback_pct": 3.2222222222222263
             }
           }
@@ -17693,7 +17693,7 @@
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 52.06161532427907,
+        "value": 52.061615324365874,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -17761,8 +17761,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 2.9822705489859347,
-            "prior_20d_atr_pct": 3.480293581682921
+            "recent_20d_atr_pct": 2.982270548964764,
+            "prior_20d_atr_pct": 3.4802935815967673
           }
         },
         {
@@ -19179,8 +19179,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 4.072342632410704,
-              "prior_20d_atr_pct": 4.530159835289134
+              "recent_20d_atr_pct": 4.072342632406501,
+              "prior_20d_atr_pct": 4.530159835269271
             }
           },
           {
@@ -19190,8 +19190,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 4.356835847139978,
-              "recent_20d_atr_pct": 4.072342632410704
+              "recent_10d_atr_pct": 4.356835847137205,
+              "recent_20d_atr_pct": 4.072342632406501
             }
           },
           {
@@ -19201,15 +19201,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 16.66667084935183,
-              "prior_pullback_pct": 11.99096401969667
+              "recent_pullback_pct": 16.666664807695344,
+              "prior_pullback_pct": 11.99093698452744
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 64.60387563131061,
+        "value": 64.60387563133148,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -19280,8 +19280,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 4.072342632410704,
-            "prior_20d_atr_pct": 4.530159835289134
+            "recent_20d_atr_pct": 4.072342632406501,
+            "prior_20d_atr_pct": 4.530159835269271
           }
         },
         {
@@ -20104,8 +20104,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 5.932206463600082,
-              "prior_pullback_pct": 3.731860824238214
+              "recent_pullback_pct": 5.932208377645692,
+              "prior_pullback_pct": 3.731862899469527
             }
           }
         ]
@@ -20993,8 +20993,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 5.600399008039286,
-              "prior_20d_atr_pct": 5.966925352169362
+              "recent_20d_atr_pct": 5.600399008039276,
+              "prior_20d_atr_pct": 5.966925352169328
             }
           },
           {
@@ -21004,8 +21004,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 5.228898570602503,
-              "recent_20d_atr_pct": 5.600399008039286
+              "recent_10d_atr_pct": 5.2288985706024995,
+              "recent_20d_atr_pct": 5.600399008039276
             }
           },
           {
@@ -21015,7 +21015,7 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 9.157206794630426,
+              "recent_pullback_pct": 9.157220348551487,
               "prior_pullback_pct": 9.365080525776978
             }
           }
@@ -21023,7 +21023,7 @@
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 53.94606451140405,
+        "value": 53.94606451140403,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -21100,8 +21100,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 5.600399008039286,
-            "prior_20d_atr_pct": 5.966925352169362
+            "recent_20d_atr_pct": 5.600399008039276,
+            "prior_20d_atr_pct": 5.966925352169328
           }
         },
         {
@@ -21329,7 +21329,7 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 15.79524128739031,
+              "recent_pullback_pct": 15.79523375807447,
               "prior_pullback_pct": 12.800770500069941
             }
           }
@@ -21912,8 +21912,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 4.454403774129522,
-              "prior_20d_atr_pct": 6.409718754159648
+              "recent_20d_atr_pct": 4.454403774131332,
+              "prior_20d_atr_pct": 6.4097187541686935
             }
           },
           {
@@ -21923,8 +21923,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 4.191089651343673,
-              "recent_20d_atr_pct": 4.454403774129522
+              "recent_10d_atr_pct": 4.191089651344801,
+              "recent_20d_atr_pct": 4.454403774131332
             }
           },
           {
@@ -21934,15 +21934,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 10.045973364581426,
-              "prior_pullback_pct": 35.45936705397422
+              "recent_pullback_pct": 10.045963158457985,
+              "prior_pullback_pct": 35.45937117770913
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 65.02632580775895,
+        "value": 65.02632580775061,
         "base_score": 1.0,
         "base_band": "65 이상(이미 임펄스 재개 수준, 눌림목 기회 지남)",
         "adjustments": [],
@@ -22005,8 +22005,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 4.454403774129522,
-            "prior_20d_atr_pct": 6.409718754159648
+            "recent_20d_atr_pct": 4.454403774131332,
+            "prior_20d_atr_pct": 6.4097187541686935
           }
         },
         {
@@ -22540,7 +22540,7 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": 14.56544780952355,
-              "prior_pullback_pct": 5.077261604777533
+              "prior_pullback_pct": 5.077268255983435
             }
           }
         ]
@@ -23114,8 +23114,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 3.981882817608701,
-              "prior_20d_atr_pct": 4.527460480992933
+              "recent_20d_atr_pct": 3.9818828127790398,
+              "prior_20d_atr_pct": 4.527460458957379
             }
           },
           {
@@ -23125,8 +23125,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 3.838249304754476,
-              "recent_20d_atr_pct": 3.981882817608701
+              "recent_10d_atr_pct": 3.8382493017282484,
+              "recent_20d_atr_pct": 3.9818828127790398
             }
           },
           {
@@ -23136,15 +23136,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 4.211794407718126,
-              "prior_pullback_pct": 5.535718024277353
+              "recent_pullback_pct": 4.211804983991241,
+              "prior_pullback_pct": 5.53571780883435
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 59.70586836022681,
+        "value": 59.70586839534317,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -23207,8 +23207,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 3.981882817608701,
-            "prior_20d_atr_pct": 4.527460480992933
+            "recent_20d_atr_pct": 3.9818828127790398,
+            "prior_20d_atr_pct": 4.527460458957379
           }
         },
         {
@@ -23437,7 +23437,7 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": 22.196797426465483,
-              "prior_pullback_pct": 6.0986879513734005
+              "prior_pullback_pct": 6.0986787041733805
             }
           }
         ]
@@ -23740,8 +23740,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 7.636295829521248,
-              "prior_pullback_pct": 16.41604794744747
+              "recent_pullback_pct": 7.636309212303565,
+              "prior_pullback_pct": 16.41602668974035
             }
           }
         ]
@@ -24652,8 +24652,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 22.295088799967225,
-              "prior_pullback_pct": 14.30499057828603
+              "recent_pullback_pct": 22.29508029241776,
+              "prior_pullback_pct": 14.304995846722306
             }
           }
         ]
@@ -26466,8 +26466,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 6.415108199552839,
-              "prior_pullback_pct": 10.827229504780412
+              "recent_pullback_pct": 6.415086894779782,
+              "prior_pullback_pct": 10.827259712738819
             }
           }
         ]
@@ -26763,8 +26763,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 7.039705815359083,
-              "prior_pullback_pct": 11.985024847781766
+              "recent_pullback_pct": 7.039712952658153,
+              "prior_pullback_pct": 11.985010543601685
             }
           }
         ]
@@ -28882,8 +28882,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 3.4979690320773287,
-              "prior_20d_atr_pct": 4.014512147196663
+              "recent_20d_atr_pct": 3.497969029861983,
+              "prior_20d_atr_pct": 4.014512137993291
             }
           },
           {
@@ -28893,8 +28893,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 3.3149177609170386,
-              "recent_20d_atr_pct": 3.4979690320773287
+              "recent_10d_atr_pct": 3.314917759475125,
+              "recent_20d_atr_pct": 3.497969029861983
             }
           },
           {
@@ -28904,15 +28904,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 12.230919958067526,
-              "prior_pullback_pct": 13.389503054986
+              "recent_pullback_pct": 12.230919282913439,
+              "prior_pullback_pct": 13.389495405486265
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 52.325713174121226,
+        "value": 52.32571317396487,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -28980,8 +28980,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 3.4979690320773287,
-            "prior_20d_atr_pct": 4.014512147196663
+            "recent_20d_atr_pct": 3.497969029861983,
+            "prior_20d_atr_pct": 4.014512137993291
           }
         },
         {
@@ -29187,8 +29187,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 4.288850970655231,
-              "prior_20d_atr_pct": 4.3822735303054134
+              "recent_20d_atr_pct": 4.288850970678185,
+              "prior_20d_atr_pct": 4.382273530404327
             }
           },
           {
@@ -29198,8 +29198,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 4.374953285677485,
-              "recent_20d_atr_pct": 4.288850970655231
+              "recent_10d_atr_pct": 4.3749532856929365,
+              "recent_20d_atr_pct": 4.288850970678185
             }
           },
           {
@@ -29209,15 +29209,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 11.22564930110105,
-              "prior_pullback_pct": 11.233214598110925
+              "recent_pullback_pct": 11.225666707734648,
+              "prior_pullback_pct": 11.233212242176565
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 37.653551901356415,
+        "value": 37.653551901177394,
         "base_score": 10.0,
         "base_band": "35~45 미만(반등 초입, 이상적)",
         "adjustments": [
@@ -29285,8 +29285,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 4.288850970655231,
-            "prior_20d_atr_pct": 4.3822735303054134
+            "recent_20d_atr_pct": 4.288850970678185,
+            "prior_20d_atr_pct": 4.382273530404327
           }
         },
         {
@@ -30117,8 +30117,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 5.255980609325846,
-              "prior_pullback_pct": 4.792633216581334
+              "recent_pullback_pct": 5.255971205677888,
+              "prior_pullback_pct": 4.792623396193191
             }
           }
         ]
@@ -30719,8 +30719,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 7.751100807194446,
-              "prior_pullback_pct": 3.9215662929345507
+              "recent_pullback_pct": 7.751082431869816,
+              "prior_pullback_pct": 3.921576051212503
             }
           }
         ]
@@ -30998,8 +30998,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 3.6527031254140803,
-              "prior_20d_atr_pct": 4.236699184545232
+              "recent_20d_atr_pct": 3.6527031252915187,
+              "prior_20d_atr_pct": 4.236699183989216
             }
           },
           {
@@ -31009,8 +31009,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 3.569143937433874,
-              "recent_20d_atr_pct": 3.6527031254140803
+              "recent_10d_atr_pct": 3.5691439373546743,
+              "recent_20d_atr_pct": 3.6527031252915187
             }
           },
           {
@@ -31020,15 +31020,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 13.379067743554183,
-              "prior_pullback_pct": 9.837399180067683
+              "recent_pullback_pct": 13.379092273360186,
+              "prior_pullback_pct": 9.837391061650177
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 53.07636630638763,
+        "value": 53.076366311150544,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -31096,8 +31096,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 3.6527031254140803,
-            "prior_20d_atr_pct": 4.236699184545232
+            "recent_20d_atr_pct": 3.6527031252915187,
+            "prior_20d_atr_pct": 4.236699183989216
           }
         },
         {
@@ -31303,8 +31303,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 4.473388437753874,
-              "prior_20d_atr_pct": 4.526033295659034
+              "recent_20d_atr_pct": 4.473388437731576,
+              "prior_20d_atr_pct": 4.52603329556967
             }
           },
           {
@@ -31314,8 +31314,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 4.477675283695651,
-              "recent_20d_atr_pct": 4.473388437753874
+              "recent_10d_atr_pct": 4.47767528368104,
+              "recent_20d_atr_pct": 4.473388437731576
             }
           },
           {
@@ -31325,15 +31325,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 11.55799790132861,
-              "prior_pullback_pct": 13.82716212045631
+              "recent_pullback_pct": 11.557987455199944,
+              "prior_pullback_pct": 13.827152151703764
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 44.231348771055146,
+        "value": 44.23134877101918,
         "base_score": 10.0,
         "base_band": "35~45 미만(반등 초입, 이상적)",
         "adjustments": [
@@ -31402,8 +31402,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 4.473388437753874,
-            "prior_20d_atr_pct": 4.526033295659034
+            "recent_20d_atr_pct": 4.473388437731576,
+            "prior_20d_atr_pct": 4.52603329556967
           }
         },
         {
@@ -32816,8 +32816,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 4.86706798277718,
-              "prior_20d_atr_pct": 6.060975762073493
+              "recent_20d_atr_pct": 4.867067982776402,
+              "prior_20d_atr_pct": 6.060975762069832
             }
           },
           {
@@ -32827,8 +32827,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 4.475707387455237,
-              "recent_20d_atr_pct": 4.86706798277718
+              "recent_10d_atr_pct": 4.475707387454761,
+              "recent_20d_atr_pct": 4.867067982776402
             }
           },
           {
@@ -32838,7 +32838,7 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 5.681812088264702,
+              "recent_pullback_pct": 5.681802237018259,
               "prior_pullback_pct": 8.894231457577066
             }
           }
@@ -32846,7 +32846,7 @@
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 56.57876337562506,
+        "value": 56.578763375625975,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -32909,8 +32909,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 4.86706798277718,
-            "prior_20d_atr_pct": 6.060975762073493
+            "recent_20d_atr_pct": 4.867067982776402,
+            "prior_20d_atr_pct": 6.060975762069832
           }
         },
         {
@@ -33139,7 +33139,7 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": 7.302531665405926,
-              "prior_pullback_pct": 3.2846715328467107
+              "prior_pullback_pct": 3.2846715328467253
             }
           }
         ]
@@ -33421,8 +33421,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 6.291357155368124,
-              "prior_20d_atr_pct": 6.484763238500269
+              "recent_20d_atr_pct": 6.291357155370163,
+              "prior_20d_atr_pct": 6.484763238509435
             }
           },
           {
@@ -33432,8 +33432,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 5.9892621676755615,
-              "recent_20d_atr_pct": 6.291357155368124
+              "recent_10d_atr_pct": 5.989262167676856,
+              "recent_20d_atr_pct": 6.291357155370163
             }
           },
           {
@@ -33443,15 +33443,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": -3.476330156115365,
-              "prior_pullback_pct": 4.04493457464246
+              "recent_pullback_pct": -3.4763179069965204,
+              "prior_pullback_pct": 4.044946709757489
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 60.70663431015139,
+        "value": 60.706634309948406,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -33514,8 +33514,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 6.291357155368124,
-            "prior_20d_atr_pct": 6.484763238500269
+            "recent_20d_atr_pct": 6.291357155370163,
+            "prior_20d_atr_pct": 6.484763238509435
           }
         },
         {
@@ -34330,8 +34330,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 1.4059303844053614,
-              "prior_20d_atr_pct": 1.5521743506878205
+              "recent_20d_atr_pct": 1.4059303843710924,
+              "prior_20d_atr_pct": 1.552174350538592
             }
           },
           {
@@ -34341,8 +34341,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 1.4230197303356895,
-              "recent_20d_atr_pct": 1.4059303844053614
+              "recent_10d_atr_pct": 1.4230197303135186,
+              "recent_20d_atr_pct": 1.4059303843710924
             }
           },
           {
@@ -34352,15 +34352,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 3.986139500763159,
-              "prior_pullback_pct": 2.616807313777629
+              "recent_pullback_pct": 3.9861491336835253,
+              "prior_pullback_pct": 2.616828068930599
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 51.292480214916104,
+        "value": 51.29248021407047,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -34429,8 +34429,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 1.4059303844053614,
-            "prior_20d_atr_pct": 1.5521743506878205
+            "recent_20d_atr_pct": 1.4059303843710924,
+            "prior_20d_atr_pct": 1.552174350538592
           }
         },
         {
@@ -34658,7 +34658,7 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": 11.844127911561639,
-              "prior_pullback_pct": 8.43022833179445
+              "prior_pullback_pct": 8.430228755796339
             }
           }
         ]
@@ -36131,8 +36131,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 3.9939933020139606,
-              "prior_20d_atr_pct": 4.493248693823975
+              "recent_20d_atr_pct": 3.99399330423237,
+              "prior_20d_atr_pct": 4.49324870378197
             }
           },
           {
@@ -36142,8 +36142,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 3.774190180622899,
-              "recent_20d_atr_pct": 3.9939933020139606
+              "recent_10d_atr_pct": 3.77419018201084,
+              "recent_20d_atr_pct": 3.99399330423237
             }
           },
           {
@@ -36153,15 +36153,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 4.194954192494446,
-              "prior_pullback_pct": 5.120300730787305
+              "recent_pullback_pct": 4.19494352045708,
+              "prior_pullback_pct": 5.120289778496037
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 60.06914757093014,
+        "value": 60.06914755865225,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -36224,8 +36224,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 3.9939933020139606,
-            "prior_20d_atr_pct": 4.493248693823975
+            "recent_20d_atr_pct": 3.99399330423237,
+            "prior_20d_atr_pct": 4.49324870378197
           }
         },
         {
@@ -36453,8 +36453,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 9.704634831985162,
-              "prior_pullback_pct": 11.157891480508152
+              "recent_pullback_pct": 9.704643309340643,
+              "prior_pullback_pct": 11.157891442422073
             }
           }
         ]
@@ -37336,8 +37336,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 4.861913177800526,
-              "prior_20d_atr_pct": 5.614957731345183
+              "recent_20d_atr_pct": 4.861913177801146,
+              "prior_20d_atr_pct": 5.614957731348364
             }
           },
           {
@@ -37347,8 +37347,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 4.704345632358555,
-              "recent_20d_atr_pct": 4.861913177800526
+              "recent_10d_atr_pct": 4.704345632358935,
+              "recent_20d_atr_pct": 4.861913177801146
             }
           },
           {
@@ -37359,14 +37359,14 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": 7.974790816753753,
-              "prior_pullback_pct": 7.307691362226561
+              "prior_pullback_pct": 7.307685087772112
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 56.57093990905935,
+        "value": 56.57093990905955,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -37429,8 +37429,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 4.861913177800526,
-            "prior_20d_atr_pct": 5.614957731345183
+            "recent_20d_atr_pct": 4.861913177801146,
+            "prior_20d_atr_pct": 5.614957731348364
           }
         },
         {
@@ -39152,8 +39152,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 4.381580131160457,
-              "prior_20d_atr_pct": 4.261101280250311
+              "recent_20d_atr_pct": 4.381580131160456,
+              "prior_20d_atr_pct": 4.261101280250304
             }
           },
           {
@@ -39164,7 +39164,7 @@
             "reason": null,
             "value": {
               "recent_10d_atr_pct": 4.548579304145618,
-              "recent_20d_atr_pct": 4.381580131160457
+              "recent_20d_atr_pct": 4.381580131160456
             }
           },
           {
@@ -39175,14 +39175,14 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": 14.519428938642001,
-              "prior_pullback_pct": 10.638301623285141
+              "prior_pullback_pct": 10.6382937046237
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 53.32051755938421,
+        "value": 53.3205175593842,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -39251,8 +39251,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 4.381580131160457,
-            "prior_20d_atr_pct": 4.261101280250311
+            "recent_20d_atr_pct": 4.381580131160456,
+            "prior_20d_atr_pct": 4.261101280250304
           }
         },
         {
@@ -40384,8 +40384,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 3.8089449047424457,
-              "prior_pullback_pct": 6.584354664921505
+              "recent_pullback_pct": 3.8089513897164404,
+              "prior_pullback_pct": 6.584361176404661
             }
           }
         ]
@@ -40691,7 +40691,7 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": -6.214965269916864,
-              "prior_pullback_pct": 16.235289380797155
+              "prior_pullback_pct": 16.235298659450212
             }
           }
         ]
@@ -40964,8 +40964,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 3.398420482255858,
-              "prior_20d_atr_pct": 3.086495726989832
+              "recent_20d_atr_pct": 3.398420482255781,
+              "prior_20d_atr_pct": 3.0864957269895235
             }
           },
           {
@@ -40975,8 +40975,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 3.404387270821291,
-              "recent_20d_atr_pct": 3.398420482255858
+              "recent_10d_atr_pct": 3.404387270821239,
+              "recent_20d_atr_pct": 3.398420482255781
             }
           },
           {
@@ -40986,15 +40986,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 2.011831719583272,
-              "prior_pullback_pct": 15.254237233026128
+              "recent_pullback_pct": 2.0118217348242684,
+              "prior_pullback_pct": 15.254242366079266
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 45.21645214407085,
+        "value": 45.21645214406593,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -41063,8 +41063,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 3.398420482255858,
-            "prior_20d_atr_pct": 3.086495726989832
+            "recent_20d_atr_pct": 3.398420482255781,
+            "prior_20d_atr_pct": 3.0864957269895235
           }
         },
         {
@@ -42166,8 +42166,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 2.6366264362495087,
-              "prior_20d_atr_pct": 2.976727500758301
+              "recent_20d_atr_pct": 2.6366264342862644,
+              "prior_20d_atr_pct": 2.976727491698743
             }
           },
           {
@@ -42177,8 +42177,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 2.594543267107879,
-              "recent_20d_atr_pct": 2.6366264362495087
+              "recent_10d_atr_pct": 2.5945432658157186,
+              "recent_20d_atr_pct": 2.6366264342862644
             }
           },
           {
@@ -42188,15 +42188,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 5.387842324547192,
-              "prior_pullback_pct": 5.87044402823629
+              "recent_pullback_pct": 5.387835846857483,
+              "prior_pullback_pct": 5.870450498044449
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 59.58496351069561,
+        "value": 59.58496352340557,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -42257,8 +42257,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 2.6366264362495087,
-            "prior_20d_atr_pct": 2.976727500758301
+            "recent_20d_atr_pct": 2.6366264342862644,
+            "prior_20d_atr_pct": 2.976727491698743
           }
         },
         {
@@ -42769,8 +42769,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 3.3462591481982997,
-              "prior_20d_atr_pct": 3.407336230099497
+              "recent_20d_atr_pct": 3.346259144407571,
+              "prior_20d_atr_pct": 3.4073362123935844
             }
           },
           {
@@ -42780,8 +42780,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 3.3933059513998827,
-              "recent_20d_atr_pct": 3.3462591481982997
+              "recent_10d_atr_pct": 3.3933059489448234,
+              "recent_20d_atr_pct": 3.346259144407571
             }
           },
           {
@@ -42791,15 +42791,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 9.153712722009859,
-              "prior_pullback_pct": 8.623866163013965
+              "recent_pullback_pct": 9.153728210692428,
+              "prior_pullback_pct": 8.623857570774918
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 56.33970411437441,
+        "value": 56.33970411947863,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -42862,8 +42862,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 3.3462591481982997,
-            "prior_20d_atr_pct": 3.407336230099497
+            "recent_20d_atr_pct": 3.346259144407571,
+            "prior_20d_atr_pct": 3.4073362123935844
           }
         },
         {
@@ -43090,15 +43090,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 7.874020700588129,
-              "prior_pullback_pct": 10.379242026605189
+              "recent_pullback_pct": 7.8740172691508485,
+              "prior_pullback_pct": 10.379234529977634
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 30.049688937532963,
+        "value": 30.049688937532977,
         "base_score": 8.0,
         "base_band": "30~35 미만(깊게 눌림, 반등 미확인)",
         "adjustments": [
@@ -44301,8 +44301,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 4.4152741825713875,
-              "prior_pullback_pct": 5.119043200270102
+              "recent_pullback_pct": 4.415273925505313,
+              "prior_pullback_pct": 5.119047851313376
             }
           }
         ]
@@ -46295,7 +46295,7 @@
     "name": "현대지에프홀딩스",
     "as_of_date": "2026-12-30",
     "data_status": "ok",
-    "technical_score": 25.0,
+    "technical_score": 28.0,
     "grade": "눌림목 부적격",
     "setup_qualified": false,
     "setup_score": {
@@ -46374,7 +46374,7 @@
       ]
     },
     "entry_score": {
-      "score": 10.0,
+      "score": 13.0,
       "max_score": 60.0,
       "support_distance": {
         "label": "지지선 이격도",
@@ -46405,7 +46405,7 @@
       },
       "volatility_contraction": {
         "label": "변동성 축소",
-        "score": 0.0,
+        "score": 3.0,
         "max_score": 10.0,
         "sub_conditions": [
           {
@@ -46432,13 +46432,13 @@
           },
           {
             "label": "최근 조정폭 < 직전 조정폭",
-            "met": false,
-            "points": 0.0,
+            "met": true,
+            "points": 3.0,
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 8.02583760306063,
-              "prior_pullback_pct": 0.9633986971558076
+              "recent_pullback_pct": 0.9634059805256976,
+              "prior_pullback_pct": 6.039607836619573
             }
           }
         ]
@@ -46585,7 +46585,6 @@
       "지지선 이탈 또는 되돌림 범위 이탈(셋업 부적격 위험)",
       "임펄스 고점 대비 4.5% 되돌림",
       "RSI 59.8로 55~65 미만(반등 많이 진행, 매력 감소) 구간",
-      "변동성 축소 신호 없음",
       "조정중 거래량이 임펄스 구간의 71%",
       "위험 감점 사유: 60일선 하락 기울기, 최근 변동성 확대(ATR% 증가)",
       "최근 5일 수급: 강한 동반 순매수(외국인+기관 +47.7%)"
@@ -46716,8 +46715,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 4.985620458863878,
-              "prior_20d_atr_pct": 5.4962910707220916
+              "recent_20d_atr_pct": 4.98562045886641,
+              "prior_20d_atr_pct": 5.49629107073324
             }
           },
           {
@@ -46727,8 +46726,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 4.943987091321589,
-              "recent_20d_atr_pct": 4.985620458863878
+              "recent_10d_atr_pct": 4.943987091323143,
+              "recent_20d_atr_pct": 4.98562045886641
             }
           },
           {
@@ -46738,15 +46737,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 10.352801189480394,
-              "prior_pullback_pct": 5.942863408723274
+              "recent_pullback_pct": 10.352807333877246,
+              "prior_pullback_pct": 5.942846783920959
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 47.39007141296477,
+        "value": 47.39007141296688,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -46815,8 +46814,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 4.985620458863878,
-            "prior_20d_atr_pct": 5.4962910707220916
+            "recent_20d_atr_pct": 4.98562045886641,
+            "prior_20d_atr_pct": 5.49629107073324
           }
         },
         {
@@ -47045,7 +47044,7 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": 11.463716049597805,
-              "prior_pullback_pct": 7.409469496087905
+              "prior_pullback_pct": 7.40947502633818
             }
           }
         ]
@@ -47327,8 +47326,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 5.554559918971231,
-              "prior_20d_atr_pct": 6.342907261636791
+              "recent_20d_atr_pct": 5.55455991897122,
+              "prior_20d_atr_pct": 6.342907261636746
             }
           },
           {
@@ -47338,8 +47337,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 5.176394312128286,
-              "recent_20d_atr_pct": 5.554559918971231
+              "recent_10d_atr_pct": 5.17639431212828,
+              "recent_20d_atr_pct": 5.55455991897122
             }
           },
           {
@@ -47357,7 +47356,7 @@
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 65.25391945496486,
+        "value": 65.25391945496409,
         "base_score": 1.0,
         "base_band": "65 이상(이미 임펄스 재개 수준, 눌림목 기회 지남)",
         "adjustments": [],
@@ -47420,8 +47419,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 5.554559918971231,
-            "prior_20d_atr_pct": 6.342907261636791
+            "recent_20d_atr_pct": 5.55455991897122,
+            "prior_20d_atr_pct": 6.342907261636746
           }
         },
         {
@@ -47930,7 +47929,7 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 16.57534350011044,
+              "recent_pullback_pct": 16.575346983226154,
               "prior_pullback_pct": 15.220953584988212
             }
           }
@@ -48222,15 +48221,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 15.193439639907206,
-              "prior_pullback_pct": 7.411374040906843
+              "recent_pullback_pct": 15.193431387620828,
+              "prior_pullback_pct": 7.411391809197538
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 61.495431118569016,
+        "value": 61.49543111856901,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -49135,7 +49134,7 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 7.543104680869963,
+              "recent_pullback_pct": 7.5430954465174445,
               "prior_pullback_pct": 9.342405759205265
             }
           }
@@ -49740,7 +49739,7 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 22.78008391123677,
+              "recent_pullback_pct": 22.780084949730103,
               "prior_pullback_pct": -14.294996480125635
             }
           }
@@ -49748,7 +49747,7 @@
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 36.18664477811644,
+        "value": 36.18664477811642,
         "base_score": 10.0,
         "base_band": "35~45 미만(반등 초입, 이상적)",
         "adjustments": [
@@ -51569,7 +51568,7 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": 4.458600105503855,
-              "prior_pullback_pct": 10.693639980997265
+              "prior_pullback_pct": 10.693645525357907
             }
           }
         ]
@@ -52174,7 +52173,7 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": 15.607593889282217,
-              "prior_pullback_pct": 13.988449058673769
+              "prior_pullback_pct": 13.988429694701384
             }
           }
         ]
@@ -52338,7 +52337,7 @@
     "name": "아모레퍼시픽홀딩스",
     "as_of_date": "2026-12-30",
     "data_status": "ok",
-    "technical_score": 43.0,
+    "technical_score": 46.0,
     "grade": "눌림목 부적격",
     "setup_qualified": false,
     "setup_score": {
@@ -52417,7 +52416,7 @@
       ]
     },
     "entry_score": {
-      "score": 28.0,
+      "score": 31.0,
       "max_score": 60.0,
       "support_distance": {
         "label": "지지선 이격도",
@@ -52448,7 +52447,7 @@
       },
       "volatility_contraction": {
         "label": "변동성 축소",
-        "score": 4.0,
+        "score": 7.0,
         "max_score": 10.0,
         "sub_conditions": [
           {
@@ -52475,13 +52474,13 @@
           },
           {
             "label": "최근 조정폭 < 직전 조정폭",
-            "met": false,
-            "points": 0.0,
+            "met": true,
+            "points": 3.0,
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 15.040651553474166,
-              "prior_pullback_pct": 4.094828183933907
+              "recent_pullback_pct": 7.726270925825707,
+              "prior_pullback_pct": 15.040651553474166
             }
           }
         ]
@@ -52630,6 +52629,7 @@
       "지지선 이탈 또는 되돌림 범위 이탈(셋업 부적격 위험)",
       "임펄스 고점 대비 7.3% 되돌림",
       "RSI 48.3로 45~55 미만(반등 진행 중) 구간",
+      "변동성 축소 신호 다수 확인",
       "조정중 거래량이 임펄스 구간의 84%",
       "최근 5일 수급: 순매수 우위(외국인+기관 +10.2%)"
     ]
@@ -52782,7 +52782,7 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": 14.255318403714186,
-              "prior_pullback_pct": 12.58134884454855
+              "prior_pullback_pct": 12.581340979547658
             }
           }
         ]
@@ -53996,7 +53996,7 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": 5.785122471990873,
-              "prior_pullback_pct": 3.64583847217709
+              "prior_pullback_pct": 3.645831247268034
             }
           }
         ]
@@ -54292,7 +54292,7 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 11.234100954950039,
+              "recent_pullback_pct": 11.234107013035208,
               "prior_pullback_pct": 10.106382352208856
             }
           }
@@ -55185,8 +55185,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 5.529306533784242,
-              "prior_20d_atr_pct": 5.577066736621102
+              "recent_20d_atr_pct": 5.5293065337851175,
+              "prior_20d_atr_pct": 5.577066736624721
             }
           },
           {
@@ -55196,8 +55196,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 5.241019430676486,
-              "recent_20d_atr_pct": 5.529306533784242
+              "recent_10d_atr_pct": 5.241019430677064,
+              "recent_20d_atr_pct": 5.5293065337851175
             }
           },
           {
@@ -55207,15 +55207,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 10.423450442072019,
-              "prior_pullback_pct": -3.499080477626446
+              "recent_pullback_pct": 10.423456506461797,
+              "prior_pullback_pct": -3.4990729789564363
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 47.89833317987402,
+        "value": 47.8983331798733,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -55283,8 +55283,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 5.529306533784242,
-            "prior_20d_atr_pct": 5.577066736621102
+            "recent_20d_atr_pct": 5.5293065337851175,
+            "prior_20d_atr_pct": 5.577066736624721
           }
         },
         {
@@ -55513,7 +55513,7 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": 10.14778778190984,
-              "prior_pullback_pct": 8.474569342086562
+              "prior_pullback_pct": 8.47457924714569
             }
           }
         ]
@@ -55787,8 +55787,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 3.6872172880700966,
-              "prior_20d_atr_pct": 3.393618152454409
+              "recent_20d_atr_pct": 3.6872172880755594,
+              "prior_20d_atr_pct": 3.3936181524795592
             }
           },
           {
@@ -55798,8 +55798,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 3.9426489772322277,
-              "recent_20d_atr_pct": 3.6872172880700966
+              "recent_10d_atr_pct": 3.942648977235515,
+              "recent_20d_atr_pct": 3.6872172880755594
             }
           },
           {
@@ -55810,14 +55810,14 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": 3.751816106224836,
-              "prior_pullback_pct": 8.695652224176763
+              "prior_pullback_pct": 8.695646678413196
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 70.79249889358438,
+        "value": 70.79249889354976,
         "base_score": 1.0,
         "base_band": "65 이상(이미 임펄스 재개 수준, 눌림목 기회 지남)",
         "adjustments": [],
@@ -55881,8 +55881,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 3.6872172880700966,
-            "prior_20d_atr_pct": 3.393618152454409
+            "recent_20d_atr_pct": 3.6872172880755594,
+            "prior_20d_atr_pct": 3.3936181524795592
           }
         },
         {
@@ -56087,8 +56087,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 3.708025077542697,
-              "prior_20d_atr_pct": 3.431495116572337
+              "recent_20d_atr_pct": 3.7080250775407158,
+              "prior_20d_atr_pct": 3.4314951165632346
             }
           },
           {
@@ -56098,8 +56098,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 3.6552781464599313,
-              "recent_20d_atr_pct": 3.708025077542697
+              "recent_10d_atr_pct": 3.655278146458703,
+              "recent_20d_atr_pct": 3.7080250775407158
             }
           },
           {
@@ -56109,15 +56109,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 4.360472603449949,
-              "prior_pullback_pct": 0.90819139337077
+              "recent_pullback_pct": 4.360472119103211,
+              "prior_pullback_pct": 0.9081591167152012
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 58.02795139236888,
+        "value": 58.027951392376316,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -56181,8 +56181,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 3.708025077542697,
-            "prior_20d_atr_pct": 3.431495116572337
+            "recent_20d_atr_pct": 3.7080250775407158,
+            "prior_20d_atr_pct": 3.4314951165632346
           }
         },
         {
@@ -57316,8 +57316,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 6.278028281268616,
-              "prior_pullback_pct": 5.967743096606212
+              "recent_pullback_pct": 6.278028532656914,
+              "prior_pullback_pct": 5.96773148538272
             }
           }
         ]
@@ -58504,8 +58504,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 5.064061410797896,
-              "prior_20d_atr_pct": 6.7792539312758295
+              "recent_20d_atr_pct": 5.064061410797216,
+              "prior_20d_atr_pct": 6.779253931272886
             }
           },
           {
@@ -58515,8 +58515,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 4.558061208936561,
-              "recent_20d_atr_pct": 5.064061410797896
+              "recent_10d_atr_pct": 4.558061208936119,
+              "recent_20d_atr_pct": 5.064061410797216
             }
           },
           {
@@ -58526,7 +58526,7 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 6.690148435614958,
+              "recent_pullback_pct": 6.690141252616439,
               "prior_pullback_pct": 4.938266429269767
             }
           }
@@ -58534,7 +58534,7 @@
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 57.28451389000304,
+        "value": 57.2845138900056,
         "base_score": 3.0,
         "base_band": "55~65 미만(반등 많이 진행, 매력 감소)",
         "adjustments": [],
@@ -58597,8 +58597,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 5.064061410797896,
-            "prior_20d_atr_pct": 6.7792539312758295
+            "recent_20d_atr_pct": 5.064061410797216,
+            "prior_20d_atr_pct": 6.779253931272886
           }
         },
         {
@@ -59432,7 +59432,7 @@
             "reason": null,
             "value": {
               "recent_pullback_pct": 12.183906604156276,
-              "prior_pullback_pct": 8.46425812902225
+              "prior_pullback_pct": 8.464268689722044
             }
           }
         ]
@@ -60611,8 +60611,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_20d_atr_pct": 9.094291857310417,
-              "prior_20d_atr_pct": 12.24405469675553
+              "recent_20d_atr_pct": 9.094291855349022,
+              "prior_20d_atr_pct": 12.244054688029935
             }
           },
           {
@@ -60622,8 +60622,8 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_10d_atr_pct": 8.08484862152196,
-              "recent_20d_atr_pct": 9.094291857310417
+              "recent_10d_atr_pct": 8.084848620228176,
+              "recent_20d_atr_pct": 9.094291855349022
             }
           },
           {
@@ -60633,15 +60633,15 @@
             "computable": true,
             "reason": null,
             "value": {
-              "recent_pullback_pct": 18.541048581220004,
-              "prior_pullback_pct": 19.717398896385443
+              "recent_pullback_pct": 18.541039913529918,
+              "prior_pullback_pct": 19.717408655585007
             }
           }
         ]
       },
       "rsi": {
         "label": "RSI 반등",
-        "value": 48.45041439938877,
+        "value": 48.45041439884963,
         "base_score": 6.0,
         "base_band": "45~55 미만(반등 진행 중)",
         "adjustments": [
@@ -60709,8 +60709,8 @@
           "computable": true,
           "reason": null,
           "value": {
-            "recent_20d_atr_pct": 9.094291857310417,
-            "prior_20d_atr_pct": 12.24405469675553
+            "recent_20d_atr_pct": 9.094291855349022,
+            "prior_20d_atr_pct": 12.244054688029935
           }
         },
         {

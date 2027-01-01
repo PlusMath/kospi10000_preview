@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "한진칼, 진에어·에어부산·에어서울 합병 승인…내년 3월 통합LCC 출범",
-                           "link":  "https://sateconomy.co.kr/news/view/1065576302729007",
-                           "source":  "sateconomy.co.kr",
-                           "time":  "12-02 11:06"
-                       },
-                       {
-                           "title":  "한진칼 27만5500원…3분기 영업손익 흑자 전환",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242460",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-02 13:54"
-                       },
-                       {
-                           "title":  "[더벨][thebell desk] 한진칼-호반, 이미지 메이킹이 먼저다",
-                           "link":  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611270948138440105071",
-                           "source":  "thebell.co.kr",
-                           "time":  "12-02 08:02"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "한진家 모태 ‘정석기업’ 지분 경매 9일로 연기…한진칼 선택은",
@@ -297,6 +277,14 @@
                            "link":  "https://www.ddaily.co.kr/page/view/2026122810045822708",
                            "source":  "ddaily.co.kr",
                            "time":  "12-28 10:16"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "\u0027전자주총 시대\u0027 열린다…한진칼·고려아연·카카오 주목",
+                           "link":  "https://news.bizwatch.co.kr/article/market/2026/12/31/0018",
+                           "source":  "bizwatch.co.kr",
+                           "time":  "01-01 09:00"
                        }
                    ]
 }

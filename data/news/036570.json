@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "[NC Bookstore] Why Do We Say Hurtful Things to the People We Love?",
-                           "link":  "https://www.nc.press/news/articleView.html?idxno=632425",
-                           "source":  "nc.press",
-                           "time":  "12-02 14:16"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "NC 다이노스, 비밀번호 등 개인정보 유출",
@@ -475,6 +467,20 @@
                            "link":  "https://www.betanews.net/article/view/beta202612310018",
                            "source":  "betanews.net",
                            "time":  "12-31 11:18"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "[NC Box Office] \u0027Avengers: Doomsday\u0027 Passes 5 Million Admissions in Korea...",
+                           "link":  "https://www.nc.press/news/articleView.html?idxno=634384",
+                           "source":  "nc.press",
+                           "time":  "01-01 14:03"
+                       },
+                       {
+                           "title":  "[Fusion + Agentic AI] 기존 NC 데이터와 제조 지침을 활용한 턴밀 CAM 생...",
+                           "link":  "https://www.mfgkr.com/news/articleView.html?idxno=28649",
+                           "source":  "mfgkr.com",
+                           "time":  "01-01 12:30"
                        }
                    ]
 }

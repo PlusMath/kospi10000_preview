@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "SK이노베이션 9만6800원 마감…합병기일 내년 2월로 변경",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242519",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-02 15:48"
-                       },
-                       {
-                           "title":  "SK이노베이션, 임원인사·조직개편 임박 … 전력사업 강화에 무게",
-                           "link":  "https://biz.newdaily.co.kr/site/data/html/2026/12/02/2026120250073.html",
-                           "source":  "biz.newdaily.co.kr",
-                           "time":  "12-02 10:38"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "SK이노베이션, 사업재편 마무리…성장전략 실행 중심 경영체제 전환",
@@ -249,6 +235,20 @@
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519016",
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-30 07:36"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "국제유가 5년 만에 최대 상승…S-Oil·SK이노베이션 웃을까",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519833",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-01 07:26"
+                       },
+                       {
+                           "title":  "최태원 동남아 새 사업전략 선봉장은 SK이노베이션 추형욱, 베트남 LNG 발...",
+                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=455514",
+                           "source":  "businesspost.co.kr",
+                           "time":  "01-01 06:00"
                        }
                    ]
 }

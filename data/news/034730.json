@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "엔비디아 “베라 루빈 랙 월 1000대 이상 출하”…삼성·SK HBM4 공급망 주...",
-                           "link":  "https://www.etoday.co.kr/news/view/2655907",
-                           "source":  "etoday.co.kr",
-                           "time":  "12-02 15:56"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "SK, 투자관리담당 정규 조직 격상 \"지주사 포트폴리오 관리체계 고도화...",
@@ -259,6 +251,38 @@
                            "link":  "https://www.veritas-a.com/news/articleView.html?idxno=644895",
                            "source":  "veritas-a.com",
                            "time":  "12-28 15:56"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "SK 최태원 “상득익창”-두산 박정원 “적기 투자”…새해 AI 전략 제시",
+                           "link":  "https://www.donga.com/news/Economy/article/all/20270101/135302331/1",
+                           "source":  "동아일보",
+                           "time":  "01-01 15:16"
+                       },
+                       {
+                           "title":  "최태원 SK 회장 신년사…\u0027상득익창\u0027 화두에 AI 플라이휠·전기화 제시",
+                           "link":  "https://www.gokorea.kr/news/articleView.html?idxno=891228",
+                           "source":  "gokorea.kr",
+                           "time":  "01-01 15:42"
+                       },
+                       {
+                           "title":  "[신년사] 최태원 SK그룹 회장 \"상득익창 정신으로 AI 시대 더 큰 성장 이...",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519856",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-01 15:14"
+                       },
+                       {
+                           "title":  "[신년사] 최태원 SK그룹 회장 \"AI 인프라 딛고 전기화 분야서 새 길 열어...",
+                           "link":  "https://www.jasm.co.kr/news/view/329699/?sc=Naver",
+                           "source":  "jasm.co.kr",
+                           "time":  "01-01 15:42"
+                       },
+                       {
+                           "title":  "최태원 SK 회장, 메모리 경쟁력 기반 AI 사업 확장 주문",
+                           "link":  "https://www.thelec.kr/news/articleView.html?idxno=67651",
+                           "source":  "thelec.kr",
+                           "time":  "01-01 15:40"
                        }
                    ]
 }

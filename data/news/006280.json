@@ -320,5 +320,13 @@
                            "source":  "fetv.co.kr",
                            "time":  "12-31 07:00"
                        }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "삼진제약도 해킹 피해…대웅·한미·녹십자 등 제약업계 보안 비상",
+                           "link":  "https://www.mdtoday.co.kr/news/articleView.html?idxno=634503",
+                           "source":  "mdtoday.co.kr",
+                           "time":  "01-01 11:24"
+                       }
                    ]
 }

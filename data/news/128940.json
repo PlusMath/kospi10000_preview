@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "한미약품·의사 오케스트라, 장애 청소년 음악인재 장학사업 확대",
-                           "link":  "http://www.thefirstmedia.net/news/articleView.html?idxno=215315",
-                           "source":  "thefirstmedia.net",
-                           "time":  "12-02 15:51"
-                       },
-                       {
-                           "title":  "인구 고령화에 커지는 의약품 시장… 삼성바이오로직스·한미약품 성장...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510460",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-02 15:26"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "한미약품, 장애 청소년 음악인재 장학생 모집",
@@ -589,6 +575,32 @@
                            "link":  "http://www.bokuennews.com/news/article.html?no=289513",
                            "source":  "bokuennews.com",
                            "time":  "12-31 12:10"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "\u0027기술수출 닮은꼴\u0027 알테오젠·한미약품, 돈 버는 방식은 달랐다",
+                           "link":  "https://www.ebn.co.kr/news/articleView.html?idxno=1735538",
+                           "source":  "ebn.co.kr",
+                           "time":  "01-01 14:26"
+                       },
+                       {
+                           "title":  "[단독] 한미약품 2세 임종훈, 직원 사적 동원 의혹...개인자산 관리까지...",
+                           "link":  "https://www.asiaa.co.kr/news/articleView.html?idxno=278491",
+                           "source":  "asiaa.co.kr",
+                           "time":  "01-01 10:30"
+                       },
+                       {
+                           "title":  "한미약품 \u0027잔트루타이드\u0027, 美 당뇨병 2상 모집기관 두 달 만에 또 확대",
+                           "link":  "https://www.medicopharma.co.kr/news/articleView.html?idxno=71156",
+                           "source":  "medicopharma.co.kr",
+                           "time":  "01-01 07:00"
+                       },
+                       {
+                           "title":  "라파스 2%대 약세 홀로…비만치료제주는 디앤디파마텍·한미약품 오름",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640529",
+                           "source":  "cbci.co.kr",
+                           "time":  "01-01 06:56"
                        }
                    ]
 }

@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-02":  [
-                       {
-                           "title":  "LG유플러스, 디지털 취약계층 교육 200회 돌파...범죄 예방부터 AI 활용...",
-                           "link":  "https://hbnpress.com/news/view/1065596282647294",
-                           "source":  "hbnpress.com",
-                           "time":  "12-02 16:00"
-                       }
-                   ],
     "2026-12-03":  [
                        {
                            "title":  "LG유플러스, 사옥을 나눔의 공간으로…구세군과 연말 모금 활동 전개",
@@ -435,6 +427,14 @@
                            "link":  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2434681",
                            "source":  "webeconomy.co.kr",
                            "time":  "12-31 01:10"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "LG유플러스, \u0027심플리 유플러스\u0027 출범 1주년…고객 초청 행사 개최",
+                           "link":  "https://www.news1.kr/it-science/cc-newmedia/6405213",
+                           "source":  "뉴스1",
+                           "time":  "01-01 09:53"
                        }
                    ]
 }

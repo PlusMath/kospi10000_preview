@@ -1800,11 +1800,11 @@
     // 통계와 당일 상위 변동종목의 실제 뉴스 헤드라인만 근거로 재생성. 생성 실패(API 키 없음/응답
     // 파싱 실패 등) 시에는 이 블록을 건드리지 않고 마지막 성공분을 그대로 둠 — 그래서 날짜는
     // 항상 "이 요약이 실제로 생성된 날"을 의미하며, 오늘 날짜인 척 허위로 표시하지 않는다.
-    const marketSummary = {"date":"2026년 12월 30일","headline":"코스피 혼조 속 2차전지 소재 강세","body":"2026년 12월 30일 코스피 상위 100종목을 포함한 202개 종목 가운데 97개가 오르고 100개가 내렸으며 5개는 보합으로 마감해 평균 등락률은 0.47%를 기록했다. 에코프로머티가 18.42% 오른 3만9850원, 코스모신소재가 10.61% 상승한 3만8050원으로 2차전지·전기차 소재 종목이 상승폭 상위에 올랐고, 물류·운송주인 팬오션도 10.13% 오른 5870원에 거래를 마쳤다. 반면 키움증권은 6.08% 내린 22만4000원, 삼성E\u0026A는 4.89% 하락한 6만8100원, 풍산은 3.91% 내린 5만4000원으로 마감했다.","refs":[{"title":"에코프로머티, 폐장일 18.42% 급등…이틀간 주가 34% 상승","link":"https://www.jemin.com/news/articleView.html?idxno=856304","source":"jemin.com"},{"title":"삼성E\u0026A 6만7,200원…오후 6.15% 하락","link":"https://www.job-post.co.kr/news/articleView.html?idxno=248627","source":"job-post.co.kr"},{"title":"키움증권, MTS 통해 연금자산 투자대회 \u0027연금영웅전\u0027 시작","link":"https://www.mt.co.kr/stock/2026/12/30/2026123011092687118","source":"머니투데이"},{"title":"\"신동 부진 털어낼 \u0027방산의 힘\u0027…풍산, 이연 물량·부산 호재로 반전 노...","link":"https://www.newsquest.co.kr/news/articleView.html?idxno=308019","source":"newsquest.co.kr"}]};
+    const marketSummary = {"date":"2026년 12월 30일","headline":"혼조 마감 속 2차전지 소재 급등","body":"2026년 12월 30일 집계 대상 202종목 가운데 97종목이 오르고 100종목이 내렸으며 5종목은 보합으로 마감해, 평균 등락률은 0.47%를 기록했다. 상승 폭은 2차전지·전기차 소재 종목에서 두드러져 에코프로머티가 18.42% 오른 3만9,850원, 코스모신소재가 10.61% 오른 3만8,050원에 거래를 마쳤고, 물류·운송주인 팬오션도 10.13% 올라 5,870원을 나타냈다. 반면 키움증권은 6.08% 내린 22만4,000원, 삼성E\u0026A는 4.89% 내린 6만8,100원, 풍산은 3.91% 내린 5만4,000원으로 집계됐다. 당일 보도에서는 에코프로머티가 폐장일 급등으로 이틀간 34% 올랐다는 내용과 벌크선 운임 움직임과 관련해 팬오션·대한해운이 거론된 내용이 전해졌다.","refs":[{"title":"에코프로머티, 폐장일 18.42% 급등…이틀간 주가 34% 상승","link":"https://www.jemin.com/news/articleView.html?idxno=856304","source":"jemin.com"},{"title":"삼성E\u0026A 6만7,200원…오후 6.15% 하락","link":"https://www.job-post.co.kr/news/articleView.html?idxno=248627","source":"job-post.co.kr"},{"title":"키움증권, MTS 통해 연금자산 투자대회 \u0027연금영웅전\u0027 시작","link":"https://www.mt.co.kr/stock/2026/12/30/2026123011092687118","source":"머니투데이"},{"title":"\"신동 부진 털어낼 \u0027방산의 힘\u0027…풍산, 이연 물량·부산 호재로 반전 노...","link":"https://www.newsquest.co.kr/news/articleView.html?idxno=308019","source":"newsquest.co.kr"}]};
 
     // 코스피·해외 주요 지수 및 환율 — update_daily_charts.ps1이 매일 Yahoo Finance에서
     // 실제 값을 가져와 재생성. 실패 시(그날은) 이 블록을 건드리지 않고 마지막 성공분 유지.
-    const marketIndices = {"KOSPI":{"name":"코스피","value":5177.8,"change":-1.16},"SP500":{"name":"S\u0026P500","value":7331.44,"change":-0.84},"DOW":{"name":"다우존스","value":49962.51,"change":-0.98},"RUSSELL2000":{"name":"러셀2000","value":2645.18,"change":-1.53},"NIKKEI":{"name":"닛케이225","value":61060.46,"change":0.5},"USDKRW":{"name":"달러환율","value":1328.28,"change":-0.17},"JPYKRW":{"name":"엔환율(100엔)","value":815.5,"change":-0.26}};
+    const marketIndices = {"KOSPI":{"name":"코스피","value":5177.8,"change":-1.16},"SP500":{"name":"S\u0026P500","value":7265.61,"change":-0.9},"DOW":{"name":"다우존스","value":49520.78,"change":-0.88},"RUSSELL2000":{"name":"러셀2000","value":2621.44,"change":-0.9},"NIKKEI":{"name":"닛케이225","value":61060.46,"change":0.5},"USDKRW":{"name":"달러환율","value":1326.8,"change":-0.51},"JPYKRW":{"name":"엔환율(100엔)","value":813.1,"change":-0.97}};
 
     const stocks = [
       {
@@ -1816,7 +1816,7 @@
             "image": "images/001_samsung-electronics.png",
             "page": "stocks/001_005930.html",
             "sharesOut": 5846278608,
-            "vscore": 77
+            "vscore": 76
       },
       {
             "rank": 2,
@@ -1849,7 +1849,7 @@
             "image": "images/004_samsung-electronics-preferred.png",
             "page": "stocks/004_005935.html",
             "sharesOut": 802371203,
-            "vscore": 79
+            "vscore": 78
       },
       {
             "rank": 5,
@@ -1904,7 +1904,7 @@
             "image": "images/009_samsung-electro-mechanics.png",
             "page": "stocks/009_009150.html",
             "sharesOut": 74693696,
-            "vscore": 31
+            "vscore": 32
       },
       {
             "rank": 10,
@@ -1992,7 +1992,7 @@
             "image": "images/017_samsung-sdi.png",
             "page": "stocks/017_006400.html",
             "sharesOut": 80585530,
-            "vscore": 21
+            "vscore": 22
       },
       {
             "rank": 18,
@@ -2091,7 +2091,7 @@
             "image": "images/026_posco-holdings.png",
             "page": "stocks/026_005490.html",
             "sharesOut": 79241527,
-            "vscore": 67
+            "vscore": 68
       },
       {
             "rank": 27,
@@ -2146,7 +2146,7 @@
             "image": "images/031_korea-zinc.png",
             "page": "stocks/031_010130.html",
             "sharesOut": 20872969,
-            "vscore": 42
+            "vscore": 44
       },
       {
             "rank": 32,
@@ -2157,7 +2157,7 @@
             "image": "images/032_lg-electronics.png",
             "page": "stocks/032_066570.html",
             "sharesOut": 162884638,
-            "vscore": 48
+            "vscore": 47
       },
       {
             "rank": 33,
@@ -2168,7 +2168,7 @@
             "image": "images/033_lg-chem.png",
             "page": "stocks/033_051910.html",
             "sharesOut": 70592343,
-            "vscore": 20
+            "vscore": 21
       },
       {
             "rank": 34,
@@ -2278,7 +2278,7 @@
             "image": "images/043_sk-innovation.png",
             "page": "stocks/043_096770.html",
             "sharesOut": 169052788,
-            "vscore": 52
+            "vscore": 53
       },
       {
             "rank": 44,
@@ -2366,7 +2366,7 @@
             "image": "images/051_hyundai-engineering-construction.png",
             "page": "stocks/051_000720.html",
             "sharesOut": 111355765,
-            "vscore": 34
+            "vscore": 32
       },
       {
             "rank": 52,
@@ -2388,7 +2388,7 @@
             "image": "images/053_lg-innotek.png",
             "page": "stocks/053_011070.html",
             "sharesOut": 23667107,
-            "vscore": 49
+            "vscore": 48
       },
       {
             "rank": 54,
@@ -2498,7 +2498,7 @@
             "image": "images/063_s-oil.png",
             "page": "stocks/063_010950.html",
             "sharesOut": 112582792,
-            "vscore": 63
+            "vscore": 64
       },
       {
             "rank": 64,
@@ -2520,7 +2520,7 @@
             "image": "images/065_samsung-bioepis.png",
             "page": "stocks/065_0126Z0.html",
             "sharesOut": 24883049,
-            "vscore": 42
+            "vscore": 41
       },
       {
             "rank": 66,
@@ -2553,7 +2553,7 @@
             "image": "images/068_daewoo-enc.png",
             "page": "stocks/068_047040.html",
             "sharesOut": 410907638,
-            "vscore": 26
+            "vscore": 24
       },
       {
             "rank": 69,
@@ -2619,7 +2619,7 @@
             "image": "images/074_samsung-ea.png",
             "page": "stocks/074_028050.html",
             "sharesOut": 196000000,
-            "vscore": 49
+            "vscore": 46
       },
       {
             "rank": 75,
@@ -2674,7 +2674,7 @@
             "image": "images/079_samyang-foods.png",
             "page": "stocks/079_003230.html",
             "sharesOut": 7533015,
-            "vscore": 42
+            "vscore": 41
       },
       {
             "rank": 80,
@@ -2762,7 +2762,7 @@
             "image": "images/087_hanwha-solutions.png",
             "page": "stocks/087_009830.html",
             "sharesOut": 171892536,
-            "vscore": 30
+            "vscore": 31
       },
       {
             "rank": 88,
@@ -2795,7 +2795,7 @@
             "image": "images/090_lg-display.png",
             "page": "stocks/090_034220.html",
             "sharesOut": 500000000,
-            "vscore": 19
+            "vscore": 18
       },
       {
             "rank": 91,
@@ -3037,7 +3037,7 @@
             "image": "images/112_skc.png",
             "page": "stocks/112_011790.html",
             "sharesOut": 49598298,
-            "vscore": 1
+            "vscore": 2
       },
       {
             "rank": 113,
@@ -3147,7 +3147,7 @@
             "image": "images/122_oci.png",
             "page": "stocks/122_010060.html",
             "sharesOut": 18670232,
-            "vscore": 31
+            "vscore": 32
       },
       {
             "rank": 123,
@@ -3169,7 +3169,7 @@
             "image": "images/124_kcc.png",
             "page": "stocks/124_002380.html",
             "sharesOut": 8592896,
-            "vscore": 74
+            "vscore": 75
       },
       {
             "rank": 125,
@@ -3202,7 +3202,7 @@
             "image": "images/127_panocean.png",
             "page": "stocks/127_028670.html",
             "sharesOut": 534569512,
-            "vscore": 67
+            "vscore": 68
       },
       {
             "rank": 128,
@@ -3334,7 +3334,7 @@
             "image": "images/139_kumhopc.png",
             "page": "stocks/139_011780.html",
             "sharesOut": 25157325,
-            "vscore": 65
+            "vscore": 66
       },
       {
             "rank": 140,
@@ -3345,7 +3345,7 @@
             "image": "images/140_cjcj.png",
             "page": "stocks/140_097950.html",
             "sharesOut": 15054186,
-            "vscore": 43
+            "vscore": 42
       },
       {
             "rank": 141,
@@ -3378,7 +3378,7 @@
             "image": "images/143_dongsuh.png",
             "page": "stocks/143_026960.html",
             "sharesOut": 99700000,
-            "vscore": 35
+            "vscore": 36
       },
       {
             "rank": 144,
@@ -3411,7 +3411,7 @@
             "image": "images/146_lotte-em.png",
             "page": "stocks/146_020150.html",
             "sharesOut": 52365463,
-            "vscore": 25
+            "vscore": 26
       },
       {
             "rank": 147,
@@ -3433,7 +3433,7 @@
             "image": "images/148_hansolchem.png",
             "page": "stocks/148_014680.html",
             "sharesOut": 10794036,
-            "vscore": 49
+            "vscore": 48
       },
       {
             "rank": 149,
@@ -3477,7 +3477,7 @@
             "image": "images/157_dlenc.png",
             "page": "stocks/157_375500.html",
             "sharesOut": 38693623,
-            "vscore": 69
+            "vscore": 68
       },
       {
             "rank": 158,
@@ -3521,7 +3521,7 @@
             "image": "images/151_gsenc.png",
             "page": "stocks/151_006360.html",
             "sharesOut": 85581490,
-            "vscore": 47
+            "vscore": 45
       },
       {
             "rank": 152,
@@ -3697,7 +3697,7 @@
             "image": "images/172_hwvision.png",
             "page": "stocks/172_489790.html",
             "sharesOut": 50488390,
-            "vscore": 20
+            "vscore": 19
       },
       {
             "rank": 173,
@@ -3818,7 +3818,7 @@
             "image": "images/183_hdstore.png",
             "page": "stocks/183_069960.html",
             "sharesOut": 21564912,
-            "vscore": 64
+            "vscore": 63
       },
       {
             "rank": 184,
@@ -3884,7 +3884,7 @@
             "image": "images/189_kcircuit.png",
             "page": "stocks/189_007810.html",
             "sharesOut": 23982620,
-            "vscore": 34
+            "vscore": 33
       },
       {
             "rank": 190,
@@ -3939,7 +3939,7 @@
             "image": "images/194_kolonind.png",
             "page": "stocks/194_120110.html",
             "sharesOut": 29946032,
-            "vscore": 75
+            "vscore": 76
       },
       {
             "rank": 195,
@@ -3972,7 +3972,7 @@
             "image": "images/197_hdcdev.png",
             "page": "stocks/197_294870.html",
             "sharesOut": 65907330,
-            "vscore": 76
+            "vscore": 74
       },
       {
             "rank": 198,
@@ -4005,7 +4005,7 @@
             "image": "images/200_cosmoam.png",
             "page": "stocks/200_005070.html",
             "sharesOut": 33214571,
-            "vscore": 15
+            "vscore": 14
       },
       {
             "rank": 201,
