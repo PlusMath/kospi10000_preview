@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "IPARK현대산업개발, 은평구 주거취약가구 환경 개선",
-                           "link":  "https://www.bizwork.co.kr/news/articleView.html?idxno=421437",
-                           "source":  "bizwork.co.kr",
-                           "time":  "12-03 17:00"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "[건설소식] 롯데건설·호반건설·대우건설·IPARK현대산업개발·현대건설",
@@ -237,6 +229,14 @@
                            "link":  "https://www.newsis.com/view/NISX20261231_0003931989",
                            "source":  "뉴시스",
                            "time":  "01-01 09:00"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "IPARK현대산업개발, 실적 개선으로 재무건전성·주주가치 제고",
+                           "link":  "https://news.einfomax.co.kr/news/articleView.html?idxno=4452219",
+                           "source":  "einfomax.co.kr",
+                           "time":  "01-02 13:02"
                        }
                    ]
 }

@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "수장 남기고 AI 전진 배치…삼성·SK·LG, 신사업 실행력 강화",
-                           "link":  "https://it.chosun.com/news/articleView.html?idxno=3000000002562",
-                           "source":  "it.chosun.com",
-                           "time":  "12-03 17:12"
-                       },
-                       {
-                           "title":  "[영상]삼성·LG·현대모비스, 내년 CES 2027서 피지컬 AI 경쟁",
-                           "link":  "https://www.businessplus.kr/news/articleView.html?idxno=120924",
-                           "source":  "businessplus.kr",
-                           "time":  "12-03 16:56"
-                       }
-                   ],
     "2026-12-07":  [
                        {
                            "title":  "[거래소 기관] SK하이닉스·삼성전자 동반 매도...삼성SDS·LG CNS는 사들...",
@@ -247,6 +233,20 @@
                            "link":  "https://www.bloter.net/news/articleView.html?idxno=683013",
                            "source":  "bloter.net",
                            "time":  "01-01 15:15"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "CES 2027 6일 개막…삼성·LG, 휴머노이드로 피지컬 AI 맞대결",
+                           "link":  "https://www.gokorea.kr/news/articleView.html?idxno=891276",
+                           "source":  "gokorea.kr",
+                           "time":  "01-02 16:00"
+                       },
+                       {
+                           "title":  "LG 경력 끝으로 이대로 은퇴? 백혈병 이겨내고 ML 112승 거뒀는데…美 매...",
+                           "link":  "http://www.osen.co.kr/article/G1112931341",
+                           "source":  "osen.co.kr",
+                           "time":  "01-02 13:43"
                        }
                    ]
 }

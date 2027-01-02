@@ -164,5 +164,25 @@
                            "source":  "lcnews.co.kr",
                            "time":  "12-30 15:30"
                        }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "[사진]한국전력 쇼, \u0027긴 팔 쭉 뻗어 공격\u0027",
+                           "link":  "http://www.osen.co.kr/article/G1112931444",
+                           "source":  "osen.co.kr",
+                           "time":  "01-02 15:24"
+                       },
+                       {
+                           "title":  "클유아 전민욱 \u0027한국전력 유니폼 입고 힘찬 시구\u0027[엑\u0027s 숏폼]",
+                           "link":  "https://www.xportsnews.com/article/2234592",
+                           "source":  "xportsnews.com",
+                           "time":  "01-02 15:24"
+                       },
+                       {
+                           "title":  "[사진]한국전력 쇼 공격 저지하는 KB손해보험 황경민의 블로킹",
+                           "link":  "http://www.osen.co.kr/article/G1112931442",
+                           "source":  "osen.co.kr",
+                           "time":  "01-02 15:23"
+                       }
                    ]
 }

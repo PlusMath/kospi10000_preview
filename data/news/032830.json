@@ -264,5 +264,25 @@
                            "source":  "topstarnews.net",
                            "time":  "12-31 10:32"
                        }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "강유림 22점에 쐐기 3점슛까지! ‘슈퍼팀’ BNK 울렸다…삼성생명, KB스...",
+                           "link":  "https://m.sports.naver.com/basketball/article/065/0000307228",
+                           "source":  "sports.naver.com",
+                           "time":  "01-02 15:59"
+                       },
+                       {
+                           "title":  "[포토] 삼성생명 치어리더, \u0027다함께 응원해요~\u0027",
+                           "link":  "https://www.polinews.co.kr/news/articleView.html?idxno=752191",
+                           "source":  "polinews.co.kr",
+                           "time":  "01-02 15:09"
+                       },
+                       {
+                           "title":  "[포토] 삼성생명 vs BNK썸, 경기 시작을 알리는 점프볼",
+                           "link":  "https://www.polinews.co.kr/news/articleView.html?idxno=752202",
+                           "source":  "polinews.co.kr",
+                           "time":  "01-02 14:54"
+                       }
                    ]
 }

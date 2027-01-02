@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "SK텔레콤, 조직개편·인사 시행…신임 임원 9명",
-                           "link":  "https://www.cnbnews.com/news/articleView.html?idxno=1026563",
-                           "source":  "cnbnews.com",
-                           "time":  "12-03 17:08"
-                       },
-                       {
-                           "title":  "SK텔레콤, 2027년 조직개편 단행…AI·통신 묶고 사업총괄 체제로",
-                           "link":  "http://www.metroseoul.co.kr/article/20261203500518",
-                           "source":  "metroseoul.co.kr",
-                           "time":  "12-03 16:50"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "SK텔레콤 7만1800원…약세 종목 사이 0.98% 상승",
@@ -247,6 +233,26 @@
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519857",
                            "source":  "pinpointnews.co.kr",
                            "time":  "01-01 15:16"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "[신년사] SK텔레콤 정재헌 CEO \"\u0027따뜻한 패기\u0027로 AI 기회를 결실로\"",
+                           "link":  "https://www.newstnt.com/news/articleView.html?idxno=736753",
+                           "source":  "newstnt.com",
+                           "time":  "01-02 15:40"
+                       },
+                       {
+                           "title":  "정재헌 SK텔레콤 CEO, 통신과 AI의 결합이 경쟁력…2027년 AI 사업화 본격...",
+                           "link":  "https://www.e-science.co.kr/news/articleView.html?idxno=143618",
+                           "source":  "e-science.co.kr",
+                           "time":  "01-02 11:18"
+                       },
+                       {
+                           "title":  "앤트로픽 상장 후 급락한 SK텔레콤…통신 본업 가치는 절반도 안 담겼다",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519912",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 09:26"
                        }
                    ]
 }

@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "\"이 제품 사러 마트 간다\"...이마트·롯데마트, 자체 브랜드로 고객 \u0027락...",
-                           "link":  "https://www.mt.co.kr/living/2026/12/03/2026120315172088165",
-                           "source":  "머니투데이",
-                           "time":  "12-03 16:17"
-                       },
-                       {
-                           "title":  "이마트, 올해 마지막 ‘고래잇 페스타’ 진행…한우·딸기 ‘반값’",
-                           "link":  "https://www.swtvnews.com/news/newsview.php?ncode=1065597528621117",
-                           "source":  "swtvnews.com",
-                           "time":  "12-03 17:06"
-                       },
-                       {
-                           "title":  "삼립 쿠팡 이마트 外(여기 유통 이슈)",
-                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085435",
-                           "source":  "newsclaim.co.kr",
-                           "time":  "12-03 17:12"
-                       },
-                       {
-                           "title":  "장애인 고용 늘린 삼성전자·이마트…현대차는 뒷걸음",
-                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=890155",
-                           "source":  "hansbiz.co.kr",
-                           "time":  "12-03 16:48"
-                       },
-                       {
-                           "title":  "[유통 레이더] 이마트·hy·CJ CGV, 연말 행보… 반값 할인·장학금 전달...",
-                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204002",
-                           "source":  "thevaluenews.co.kr",
-                           "time":  "12-03 16:14"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "이마트, 980원 노브랜드 단백질 음료 출시…케어푸드 상품군 확대",
@@ -667,6 +635,38 @@
                            "link":  "https://www.techm.kr/news/articleView.html?idxno=158838",
                            "source":  "techm.kr",
                            "time":  "01-01 10:18"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "이마트 몰리스, 유기동물 사료 2.6톤 기부…4년째 나눔 실천",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519886",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 06:30"
+                       },
+                       {
+                           "title":  "이마트·홈플러스·롯데마트·코스트코 휴무일, 1월 2일(토) 대형마트 영...",
+                           "link":  "https://www.lecturernews.com/news/articleView.html?idxno=216205",
+                           "source":  "lecturernews.com",
+                           "time":  "01-02 06:00"
+                       },
+                       {
+                           "title":  "이마트 4분기 영업이익 전망 564억원…실적 반등 신호 켜졌다",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519951",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 14:52"
+                       },
+                       {
+                           "title":  "이마트, 설 선물세트 \u0027웰니스\u0027 공략…자연주의 상품 최대 35% 할인",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333925",
+                           "source":  "thepublic.kr",
+                           "time":  "01-02 12:52"
+                       },
+                       {
+                           "title":  "[주말 장보기] 이마트·롯데마트 한우·방어회·킹크랩 반값…백화점 최...",
+                           "link":  "https://www.kizmom.com/news/articleView.html?idxno=115038",
+                           "source":  "kizmom.com",
+                           "time":  "01-02 08:53"
                        }
                    ]
 }

@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "K방산지도[6] 류진 풍산 회장의 \u0027팔까 말까\u0027 딜레마···방산 호황 속 ...",
-                           "link":  "https://www.globale.co.kr/news/articleView.html?idxno=41887",
-                           "source":  "globale.co.kr",
-                           "time":  "12-03 16:04"
-                       },
-                       {
-                           "title":  "AI 데이터센터가 끌어올린 구리 수요…풍산·이구산업도 펄펄 끓는다",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510887",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-03 15:10"
-                       }
-                   ],
     "2026-12-08":  [
                        {
                            "title":  "안동 풍산 류씨 종가 묵채밥, 더운물로 온기 더해",
@@ -167,6 +153,14 @@
                            "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=308019",
                            "source":  "newsquest.co.kr",
                            "time":  "12-30 19:50"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "부산사업장 이전 보상금까지…풍산 기업가치 재평가 가능할까",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519947",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 14:30"
                        }
                    ]
 }

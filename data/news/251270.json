@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "넷마블 \u0027뱀피르\u0027, 오늘 밤 개발자 라이브…2027 로드맵·신규 서버 \u0027ONE\u0027...",
-                           "link":  "http://www.newsroad.co.kr/news/articleView.html?idxno=68849",
-                           "source":  "newsroad.co.kr",
-                           "time":  "12-03 09:16"
-                       },
-                       {
-                           "title":  "넷마블, 카카오그룹과 원화 스테이블코인 결제 생태계 구축",
-                           "link":  "http://www.econotelling.com/news/articleView.html?idxno=21804",
-                           "source":  "econotelling.com",
-                           "time":  "12-03 15:04"
-                       },
-                       {
-                           "title":  "넷마블 \u0027일곱 개의 대죄:그랜드 크로스\u0027 웹툰, \u0027속박된 광휘 - 피투성이...",
-                           "link":  "https://www.gamechosun.co.kr/webzine/article/view.php?no=228475",
-                           "source":  "gamechosun.co.kr",
-                           "time":  "12-03 16:40"
-                       },
-                       {
-                           "title":  "넷마블 \u0027뱀피르\u0027, 2027년 핵심 재미로 \u0027확장된 전장·질서 재편\u0027 앞세운...",
-                           "link":  "http://game.dailyesports.com/view.php?ud=20261203162646681321ad998911_26",
-                           "source":  "game.dailyesports.com",
-                           "time":  "12-03 16:37"
-                       },
-                       {
-                           "title":  "넷마블, MMORPG 성장 특화 서버로 겨울 맞이",
-                           "link":  "https://game.donga.com/125411/",
-                           "source":  "game.donga.com",
-                           "time":  "12-03 15:46"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "[AGF 2026] 넷마블, \u0027페이트/그랜드 오더\u0027 9번째 생일…\"마스터들과 함께...",
@@ -607,16 +575,24 @@
                            "time":  "01-01 15:33"
                        },
                        {
-                           "title":  "넷마블 \u0027일곱 개의 대죄:그랜드 크로스\u0027 웹툰, \u0027풀 파워22 - 마엘\u0026에스카...",
-                           "link":  "https://www.gamechosun.co.kr/webzine/article/view.php?no=229910",
-                           "source":  "gamechosun.co.kr",
-                           "time":  "01-01 15:16"
-                       },
-                       {
                            "title":  "넷마블 \u0027솔: 인챈트\u0027, 신 위에 군림하는 절대 권력 \u0027주신\u0027 온다",
                            "link":  "https://www.gamevu.co.kr/news/articleView.html?idxno=63649",
                            "source":  "gamevu.co.kr",
                            "time":  "01-01 10:54"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "넷마블 \u0027일곱 개의 대죄: Origin\u0027, 6일 이벤트 보스 에스카노르 등장",
+                           "link":  "http://www.worktoday.co.kr/news/articleView.html?idxno=94732",
+                           "source":  "worktoday.co.kr",
+                           "time":  "01-02 13:26"
+                       },
+                       {
+                           "title":  "게임 흥행 넘어 장기 서비스로…넷마블, 글로벌 퍼블리셔 시험대 오른다",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519922",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 10:00"
                        }
                    ]
 }

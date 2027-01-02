@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "두산, 홍창기? 원태인? 시선 돌리나…\"구자욱, 몇 차례 만나 최선 다했...",
-                           "link":  "https://www.xportsnews.com/article/2225589",
-                           "source":  "xportsnews.com",
-                           "time":  "12-03 16:30"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "AI·반도체 4.3조 쏟는 ㈜두산…차입 부담 해소가 관건",
@@ -335,6 +327,20 @@
                            "link":  "https://www.sportschosun.com/football/2027-01-01/202701010100003720000135",
                            "source":  "sportschosun.com",
                            "time":  "01-01 14:47"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "[신년사] 박정원 두산 회장 \"AI 시대는 기회…적기 투자로 승부\"",
+                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=900599",
+                           "source":  "hansbiz.co.kr",
+                           "time":  "01-02 15:34"
+                       },
+                       {
+                           "title":  "양띠 스타들의 해가 밝았다, \u00272003년생 황금세대\u0027 두산 이병헌도 다시 날...",
+                           "link":  "https://isplus.com/article/view/isp202701020003",
+                           "source":  "isplus.com",
+                           "time":  "01-02 09:22"
                        }
                    ]
 }

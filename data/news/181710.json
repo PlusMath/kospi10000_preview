@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "[더밸류 브리핑] 오늘의 디지털금융 소식...티머니·NHN KCP",
-                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=203997",
-                           "source":  "thevaluenews.co.kr",
-                           "time":  "12-03 16:30"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "NHN \u0027한게임 신맞고\u0027, 토스 \u0027앱인토스\u0027 버전 선봬…다운 없이 즉시 플레...",
@@ -341,12 +333,6 @@
                    ],
     "2026-12-31":  [
                        {
-                           "title":  "전자결제 상장기업 2026년 12월 브랜드평판...카카오페이, 카페24, NHN 順",
-                           "link":  "https://www.energy-news.co.kr/news/articleView.html?idxno=231060",
-                           "source":  "energy-news.co.kr",
-                           "time":  "12-31 12:26"
-                       },
-                       {
                            "title":  "구글 결제 수수료 개편…NHN KCP·KG이니시스 기회 잡을까",
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519824",
                            "source":  "pinpointnews.co.kr",
@@ -357,6 +343,26 @@
                            "link":  "https://www.khgames.co.kr/news/articleView.html?idxno=311853",
                            "source":  "khgames.co.kr",
                            "time":  "12-31 16:06"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "NHN, 200억 적자 딛고 AI로 반전…GPU 사업이 바꾼 기업가치",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519955",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 15:08"
+                       },
+                       {
+                           "title":  "온라인쇼핑 25조원 시대 눈앞…CJ대한통운·NHN KCP 주목을",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519890",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 08:08"
+                       },
+                       {
+                           "title":  "NHN·네이버·카카오까지 공격…전세계 클라우드는 초비상",
+                           "link":  "https://www.theguru.co.kr/news/article.html?no=111781",
+                           "source":  "theguru.co.kr",
+                           "time":  "01-02 00:02"
                        }
                    ]
 }

@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "셀트리온 ‘트룩시마’ 美 시장 점유율 39%…9개월 연속 1위",
-                           "link":  "https://www.edaily.co.kr/News/Read?newsId=03716246645674912\u0026mediaCodeNo=257\u0026utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=news_syndication\u0026utm_content=original_article",
-                           "source":  "이데일리",
-                           "time":  "12-03 16:03"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "[종목이 보영] 셀트리온, 옴리클로 앞세워 美 시장 선점",
@@ -527,6 +519,20 @@
                            "link":  "https://www.apnews.kr/news/articleView.html?idxno=3054821",
                            "source":  "apnews.kr",
                            "time":  "01-01 13:28"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "셀트리온, 스테키마 90mg 자동주사제 국내 허가 획득",
+                           "link":  "https://www.lawissue.co.kr/view.php?ud=202701021054117124204ead0791_12",
+                           "source":  "lawissue.co.kr",
+                           "time":  "01-02 10:56"
+                       },
+                       {
+                           "title":  "셀트리온 앱토즈마, 英 NHS 선호약 잇단 확보…기존 환자 처방 전환도",
+                           "link":  "https://www.medicopharma.co.kr/news/articleView.html?idxno=71158",
+                           "source":  "medicopharma.co.kr",
+                           "time":  "01-02 08:10"
                        }
                    ]
 }

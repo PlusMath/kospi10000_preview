@@ -1,30 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "SK이노베이션, 사업재편 마무리…성장전략 실행 중심 경영체제 전환",
-                           "link":  "http://www.e-platform.net/news/articleView.html?idxno=107581",
-                           "source":  "e-platform.net",
-                           "time":  "12-03 17:10"
-                       },
-                       {
-                           "title":  "SK이노베이션, 임원인사·조직개편… C레벨 46% 교체·80년대생 11명 발탁",
-                           "link":  "https://www.ddaily.co.kr/page/view/2026120316035890394",
-                           "source":  "ddaily.co.kr",
-                           "time":  "12-03 17:08"
-                       },
-                       {
-                           "title":  "[위클리오늘] 산업일반 소식_한화시스템, SK이노베이션 (12.3)",
-                           "link":  "http://www.weeklytoday.com/news/articleView.html?idxno=804336",
-                           "source":  "weeklytoday.com",
-                           "time":  "12-03 17:00"
-                       },
-                       {
-                           "title":  "[산업 브리핑] 삼성SDI·엘앤에프·에코프로·SK이노베이션",
-                           "link":  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92160",
-                           "source":  "niceeconomy.co.kr",
-                           "time":  "12-03 16:36"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "SK이노베이션, 임원인사···미래 사업 담당 조직 신설",
@@ -249,6 +223,14 @@
                            "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=455514",
                            "source":  "businesspost.co.kr",
                            "time":  "01-01 06:00"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "SK이노베이션 비운 서린빌딩…하이닉스 전략·영업 조직 모인다",
+                           "link":  "https://economist.co.kr/article/view/ecn202701020006",
+                           "source":  "economist.co.kr",
+                           "time":  "01-02 13:48"
                        }
                    ]
 }

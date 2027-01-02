@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "[특징주] 두산에너빌리티, 복합발전소 수주·원전 해체 시장 기대감에 ...",
-                           "link":  "https://www.widedaily.com/news/articleView.html?idxno=305548",
-                           "source":  "widedaily.com",
-                           "time":  "12-03 15:44"
-                       },
-                       {
-                           "title":  "원전주 줄줄이 급등…오르비텍 상한가, 두산에너빌리티 두 자릿수 상승...",
-                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=632951",
-                           "source":  "cbci.co.kr",
-                           "time":  "12-03 13:50"
-                       },
-                       {
-                           "title":  "두산에너빌리티 장중 5만4500원…고양창릉 발전설비 계약",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242735",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-03 13:42"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "두산에너빌리티 주가 5만원선 붕괴…원전주 전반 \u0027휘청\u0027",
@@ -447,6 +427,14 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248661",
                            "source":  "job-post.co.kr",
                            "time":  "12-30 14:26"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "韓 핵추진 잠수함 건조 본격화…두산에너빌리티, \u0027심장\u0027 원자로 제작 참...",
+                           "link":  "https://www.newsis.com/view/NISX20261231_0003931356",
+                           "source":  "뉴시스",
+                           "time":  "01-02 10:00"
                        }
                    ]
 }

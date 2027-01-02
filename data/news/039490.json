@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "NH투자증권, 펀드·채권도 토큰증권으로…키움증권·코스콤과 맞손",
-                           "link":  "http://www.thefirstmedia.net/news/articleView.html?idxno=215533",
-                           "source":  "thefirstmedia.net",
-                           "time":  "12-03 17:08"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "[증권소식] NH투자증권·삼성증권·삼성자산운용·키움증권·교보증권·...",
@@ -349,6 +341,14 @@
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519720",
                            "source":  "pinpointnews.co.kr",
                            "time":  "12-31 15:22"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "키움증권, 연금 실전투자대회 \u0027연금영웅전\u0027 개시…장기투자 유도",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333943",
+                           "source":  "thepublic.kr",
+                           "time":  "01-02 12:52"
                        }
                    ]
 }

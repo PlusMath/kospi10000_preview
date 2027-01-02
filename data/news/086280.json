@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "현대글로비스, ESG 평가 A+로 상승…물류업계 첫 우수기업",
-                           "link":  "https://www.m-i.kr/news/articleView.html?idxno=2027030",
-                           "source":  "m-i.kr",
-                           "time":  "12-03 22:10"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "탄소배출권 충당부채 60% 급증...HMM·현대글로비스, 친환경 선대 전환 ...",
@@ -179,6 +171,14 @@
                            "link":  "https://www.insightkorea.co.kr/news/articleView.html?idxno=262539",
                            "source":  "insightkorea.co.kr",
                            "time":  "12-31 10:42"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "현대글로비스 채용·연봉·복지… 이규복 대표와 물류 자동화",
+                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089679",
+                           "source":  "newsclaim.co.kr",
+                           "time":  "01-02 06:46"
                        }
                    ]
 }

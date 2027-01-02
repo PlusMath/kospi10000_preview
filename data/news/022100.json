@@ -143,12 +143,14 @@
                            "link":  "https://www.newsis.com/view/NISX20261229_0003928096",
                            "source":  "뉴시스",
                            "time":  "12-31 10:10"
-                       },
+                       }
+                   ],
+    "2027-01-02":  [
                        {
-                           "title":  "포스코DX, 포스코그룹 IT 아웃소싱 계약 \u00272013억원 확정\u0027",
-                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309804",
-                           "source":  "financialpost.co.kr",
-                           "time":  "12-31 13:52"
+                           "title":  "포스코DX, 포스코와 2013억원 IT 아웃소싱 계약...2025년 매출 18.7% 규모...",
+                           "link":  "https://www.thepowernews.co.kr/view.php?ud=2027010210110194946cf2d78c68_7",
+                           "source":  "thepowernews.co.kr",
+                           "time":  "01-02 10:16"
                        }
                    ]
 }

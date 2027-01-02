@@ -1,30 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "LG유플러스, 사옥을 나눔의 공간으로…구세군과 연말 모금 활동 전개",
-                           "link":  "http://www.thefirstmedia.net/news/articleView.html?idxno=215515",
-                           "source":  "thefirstmedia.net",
-                           "time":  "12-03 17:04"
-                       },
-                       {
-                           "title":  "LG유플러스, \u0027모두의 AI\u0027서 카카오와 협력한 배경은… \"플랫폼 시너지\"",
-                           "link":  "https://www.economytalk.kr/news/articleView.html?idxno=425691",
-                           "source":  "economytalk.kr",
-                           "time":  "12-03 16:52"
-                       },
-                       {
-                           "title":  "[통신 레이더] KT·LG유플러스·셀로, 사업 보폭 확대…AI 토큰 처리·자...",
-                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204005",
-                           "source":  "thevaluenews.co.kr",
-                           "time":  "12-03 16:14"
-                       },
-                       {
-                           "title":  "LG유플러스, 직영점서 사옥으로 이어진 QR 기부…임직원도 거리모금 동...",
-                           "link":  "http://www.kdfnews.com/news/articleView.html?idxno=191769",
-                           "source":  "kdfnews.com",
-                           "time":  "12-03 14:22"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "LG유플러스, 디지털 자선냄비로 연말 나눔 확산",
@@ -431,10 +405,24 @@
                    ],
     "2027-01-01":  [
                        {
-                           "title":  "LG유플러스, \u0027심플리 유플러스\u0027 출범 1주년…고객 초청 행사 개최",
-                           "link":  "https://www.news1.kr/it-science/cc-newmedia/6405213",
-                           "source":  "뉴스1",
-                           "time":  "01-01 09:53"
+                           "title":  "LG유플러스, \u0027Simply. U+\u0027 1주년 맞아 고객 초청 뮤지컬 공연",
+                           "link":  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436522",
+                           "source":  "webeconomy.co.kr",
+                           "time":  "01-01 23:04"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "LG유플러스, 임직원 기부 \u0027천원의 사랑\u0027으로 취약계층에 4000만원 지원",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333967",
+                           "source":  "thepublic.kr",
+                           "time":  "01-02 12:52"
+                       },
+                       {
+                           "title":  "LG유플러스, 고객이 제안하고 함께 만든 송년 문화행사…1170명과 뮤지컬...",
+                           "link":  "https://www.e-science.co.kr/news/articleView.html?idxno=143623",
+                           "source":  "e-science.co.kr",
+                           "time":  "01-02 11:44"
                        }
                    ]
 }

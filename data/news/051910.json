@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "LG화학, ‘2026 환경안전 파트너스 데이’ 개최",
-                           "link":  "https://www.sedaily.com/article/20122474?ref=naver",
-                           "source":  "서울경제",
-                           "time":  "12-03 17:06"
-                       },
-                       {
-                           "title":  "LG화학, 협력사 환경안전 관리 지원…교류 정례화",
-                           "link":  "https://www.fnnews.com/news/202612031358399504",
-                           "source":  "파이낸셜뉴스",
-                           "time":  "12-03 14:17"
-                       },
-                       {
-                           "title":  "[위클리오늘] KT\u0026G, ,LG화학, 한국마사회(12.03)",
-                           "link":  "http://www.weeklytoday.com/news/articleView.html?idxno=804446",
-                           "source":  "weeklytoday.com",
-                           "time":  "12-03 16:58"
-                       },
-                       {
-                           "title":  "LG화학 첨단소재 \u0027심규석호\u0027 적자탈출 특명…가동률 15% 바닥 찍은 양극...",
-                           "link":  "https://www.newsquest.co.kr/news/articleView.html?idxno=306483",
-                           "source":  "newsquest.co.kr",
-                           "time":  "12-03 16:42"
-                       },
-                       {
-                           "title":  "중국 석화 증설에 고부가 경쟁도 격화, LG화학·롯데케미칼 NCC 감축 이후...",
-                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=453630",
-                           "source":  "businesspost.co.kr",
-                           "time":  "12-03 16:10"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "게이츠재단, SK바사·LG화학 등 8개사와 백신·AI 협력 논의",
@@ -449,6 +417,14 @@
                            "link":  "https://www.the-today.com/news/articleView.html?idxno=96023",
                            "source":  "the-today.com",
                            "time":  "01-01 07:14"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "인도, 한국산 페놀·아세톤 반덤핑 조사 속도…LG화학 등 촉각",
+                           "link":  "https://www.kpinews.kr/newsView/1065568638121864",
+                           "source":  "kpinews.kr",
+                           "time":  "01-02 08:22"
                        }
                    ]
 }

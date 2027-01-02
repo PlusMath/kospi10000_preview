@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "CJ제일제당, 국민식품 브랜드 IP 릴레이 협업...출발은 무신사와 \u0027스팸\u0027...",
-                           "link":  "https://www.updownnews.co.kr/news/articleView.html?idxno=319869",
-                           "source":  "updownnews.co.kr",
-                           "time":  "12-03 17:02"
-                       },
-                       {
-                           "title":  "CJ제일제당 \u00272026 대한민국광고대상\u0027 수상...\u0027무탠꾸\u0027와 브랜드 지식재산...",
-                           "link":  "https://www.wsobi.com/news/articleView.html?idxno=400124",
-                           "source":  "wsobi.com",
-                           "time":  "12-03 16:08"
-                       },
-                       {
-                           "title":  "[2026 결산]CJ제일제당, 체질 개선 원년···성장 전략 재정립",
-                           "link":  "http://www.finomy.com/news/articleView.html?idxno=268808",
-                           "source":  "finomy.com",
-                           "time":  "12-03 16:00"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "CJ제일제당 3개 부문 중 2곳 대표 교체…식품 박린·소재 김대현",
@@ -471,6 +451,26 @@
                            "link":  "https://www.ebn.co.kr/news/articleView.html?idxno=1735551",
                            "source":  "ebn.co.kr",
                            "time":  "01-01 11:00"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "새해 첫주 크레딧 493억 발행…CJ제일제당 등 수요예측도 줄줄이",
+                           "link":  "https://www.yna.co.kr/view/AKR20261231122700008?input=1195m",
+                           "source":  "연합뉴스",
+                           "time":  "01-02 07:01"
+                       },
+                       {
+                           "title":  "CJ제일제당 ‘햇반 30곡밥’ 4주 만에 완판…한정판 인기에 정식 출시 기...",
+                           "link":  "https://www.metroseoul.co.kr/article/20270102500041",
+                           "source":  "metroseoul.co.kr",
+                           "time":  "01-02 15:38"
+                       },
+                       {
+                           "title":  "새해 회사채 시장 문 열었다… CJ제일제당·한화에어로스페이스 1조원 ...",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519891",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 08:12"
                        }
                    ]
 }

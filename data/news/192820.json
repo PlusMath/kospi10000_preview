@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "코스맥스·콜마, 넘친 주문에 원료 선확보…생산능력 확충 \u0027속도전\u0027",
-                           "link":  "https://www.bloter.net/news/articleView.html?idxno=680343",
-                           "source":  "bloter.net",
-                           "time":  "12-03 16:08"
-                       },
-                       {
-                           "title":  "현대차그룹·코스맥스·코웨이·KCC건설 등 각계 수상·선정 소식",
-                           "link":  "http://www.dailypop.kr/news/articleView.html?idxno=105331",
-                           "source":  "dailypop.kr",
-                           "time":  "12-03 12:10"
-                       },
-                       {
-                           "title":  "코스맥스 2027년 매출 21.8% 성장 추정",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=415395",
-                           "source":  "vegannews.co.kr",
-                           "time":  "12-03 01:42"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "이경수 코스맥스 회장, 금탑산업훈장·3억불 수출의 탑 겹경사",
@@ -403,6 +383,12 @@
                    ],
     "2026-12-31":  [
                        {
+                           "title":  "수출에서 현지화로… 코스맥스, 글로벌 K뷰티 영토 넓힌다.",
+                           "link":  "https://www.pressman.kr/news/articleView.html?idxno=105196",
+                           "source":  "pressman.kr",
+                           "time":  "12-31 16:16"
+                       },
+                       {
                            "title":  "이병주 부회장 전략 통했다…코스맥스 美 법인, 9개월 만에 작년 매출 ...",
                            "link":  "https://www.ekn.kr/web/view.php?key=20261231021510202",
                            "source":  "ekn.kr",
@@ -419,12 +405,14 @@
                            "link":  "https://wemakenews.co.kr/news/view.php?no=27223",
                            "source":  "wemakenews.co.kr",
                            "time":  "12-31 13:30"
-                       },
+                       }
+                   ],
+    "2027-01-01":  [
                        {
-                           "title":  "코스맥스, 급증하는 K뷰티 수출 수요에 \u0027공급 속도\u0027 높인다…\"품절 전 채...",
-                           "link":  "https://www.businessplus.kr/news/articleView.html?idxno=122399",
-                           "source":  "businessplus.kr",
-                           "time":  "12-31 13:26"
+                           "title":  "코스맥스, K-뷰티 타고 美서 반등…매출 88.2%↑·2분기 연속 흑자",
+                           "link":  "https://www.moneystorm.kr/news/articleView.html?idxno=10293",
+                           "source":  "moneystorm.kr",
+                           "time":  "01-01 19:49"
                        }
                    ]
 }

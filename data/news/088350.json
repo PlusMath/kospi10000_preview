@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "한화생명, 퇴직연금 디폴트옵션 저위험 1년 수익률 17.74%… 전체 97개 중...",
-                           "link":  "http://www.biztribune.co.kr/news/articleView.html?idxno=363735",
-                           "source":  "biztribune.co.kr",
-                           "time":  "12-03 17:12"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태...",
@@ -395,6 +387,14 @@
                            "link":  "https://www.nspna.com/news/?mode=view\u0026newsid=842947",
                            "source":  "nspna.com",
                            "time":  "12-31 16:40"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "미래에셋생명 3%대 오르고 삼성생명·한화생명 내려…생명보험주 희비",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640681",
+                           "source":  "cbci.co.kr",
+                           "time":  "01-02 07:36"
                        }
                    ]
 }

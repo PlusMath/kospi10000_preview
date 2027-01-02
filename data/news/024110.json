@@ -386,5 +386,13 @@
                            "source":  "bizwnews.com",
                            "time":  "12-31 19:14"
                        }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "[은행] NH농협은행 대통령 표창…IBK기업은행·한국산업은행 118억원 공...",
+                           "link":  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2435936",
+                           "source":  "webeconomy.co.kr",
+                           "time":  "01-02 15:46"
+                       }
                    ]
 }

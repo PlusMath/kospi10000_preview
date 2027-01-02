@@ -1,30 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "코웨이, 정수기·공기청정기·비데 브랜드 평가 1위",
-                           "link":  "https://www.cnbizm.com/news/articleView.html?idxno=323616",
-                           "source":  "cnbizm.com",
-                           "time":  "12-03 10:30"
-                       },
-                       {
-                           "title":  "코웨이, 美 렌털 시장 공략 새판…네코아 성장 과제",
-                           "link":  "https://www.newsway.co.kr/news/view?ud=2026120315334553456",
-                           "source":  "newsway.co.kr",
-                           "time":  "12-03 16:00"
-                       },
-                       {
-                           "title":  "현대차그룹·코스맥스·코웨이·KCC건설 등 각계 수상·선정 소식",
-                           "link":  "http://www.dailypop.kr/news/articleView.html?idxno=105331",
-                           "source":  "dailypop.kr",
-                           "time":  "12-03 12:10"
-                       },
-                       {
-                           "title":  "[똑똑한리빙] 신세계까사 자주, SK매직, 코웨이, 한샘, 세라젬",
-                           "link":  "https://www.ekn.kr/web/view.php?key=20261203024587998",
-                           "source":  "ekn.kr",
-                           "time":  "12-03 07:18"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "\"기다림 없이 바로\"…코웨이, \u0027배양 대기\u0027 없앤 음처기 \u0027맥스\u0027 라인업",
@@ -535,12 +509,6 @@
                    ],
     "2026-12-31":  [
                        {
-                           "title":  "코웨이, 18년 연속 대한민국 100대 브랜드 선정",
-                           "link":  "https://www.thelec.kr/news/articleView.html?idxno=67643",
-                           "source":  "thelec.kr",
-                           "time":  "12-31 20:50"
-                       },
-                       {
                            "title":  "\u003c신제품·신기술\u003e코웨이, 헤드보드 접고 펼치는 침대 주목",
                            "link":  "https://biz.heraldcorp.com/article/10985609?ref=naver",
                            "source":  "헤럴드경제",
@@ -557,12 +525,20 @@
                            "link":  "http://www.weeklytoday.com/news/articleView.html?idxno=807483",
                            "source":  "weeklytoday.com",
                            "time":  "12-31 15:58"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "코웨이, \u0027대한민국 100대 브랜드\u0027 30위...전년比 4계단↑",
+                           "link":  "https://www.asiaa.co.kr/news/articleView.html?idxno=278503",
+                           "source":  "asiaa.co.kr",
+                           "time":  "01-02 09:00"
                        },
                        {
-                           "title":  "[산업 브리핑] 코웨이·교원그룹",
-                           "link":  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92522",
-                           "source":  "niceeconomy.co.kr",
-                           "time":  "12-31 15:26"
+                           "title":  "[금주핫템] 코웨이 \u0027비렉스 세렌토 프레임\u0027·형지엘리트 \u0027워크웨어\u0027",
+                           "link":  "https://www.yna.co.kr/view/AKR20261230174800030?input=1195m",
+                           "source":  "연합뉴스",
+                           "time":  "01-02 07:00"
                        }
                    ]
 }

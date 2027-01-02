@@ -182,5 +182,13 @@
                            "source":  "energydaily.co.kr",
                            "time":  "01-01 08:26"
                        }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "대원전선 2%대 상승·LS 2%대 하락…전선주 종목별 방향 갈려",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640691",
+                           "source":  "cbci.co.kr",
+                           "time":  "01-02 15:30"
+                       }
                    ]
 }

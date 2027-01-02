@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "“안전에 타협 없다”…KT\u0026G, 상상마당·상상플래닛 ‘공간안전인증’ ...",
-                           "link":  "https://www.mk.co.kr/article/12225198",
-                           "source":  "매일경제",
-                           "time":  "12-03 15:15"
-                       },
-                       {
-                           "title":  "KT\u0026G, 3600억 규모 자사주 매입 완료...198만주 전량 소각 추진",
-                           "link":  "http://www.popcornnews.net/news/articleView.html?idxno=142696",
-                           "source":  "popcornnews.net",
-                           "time":  "12-03 16:00"
-                       },
-                       {
-                           "title":  "[위클리오늘] KT\u0026G, ,LG화학, 한국마사회(12.03)",
-                           "link":  "http://www.weeklytoday.com/news/articleView.html?idxno=804446",
-                           "source":  "weeklytoday.com",
-                           "time":  "12-03 16:58"
-                       },
-                       {
-                           "title":  "마켓데이부터 주총까지…방경만 KT\u0026G 사장, 자본시장 \u0027직접 소통\u0027 강화",
-                           "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1432009",
-                           "source":  "daily.hankooki.com",
-                           "time":  "12-03 16:38"
-                       },
-                       {
-                           "title":  "[유통 레이더] 롯데GRS·bhc·KT\u0026G, 고객 접점 강화… 무신사 협업·가맹...",
-                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204001",
-                           "source":  "thevaluenews.co.kr",
-                           "time":  "12-03 16:14"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "전자담배 넘어 니코틴 파우치까지…KT\u0026G, 차세대 담배 사업 다각화",
@@ -471,6 +439,14 @@
                            "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1440607",
                            "source":  "daily.hankooki.com",
                            "time":  "12-31 16:02"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "250대 기업 ESG 평가…삼성전자·KT\u0026G \u0027최고 등급\u0027",
+                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=900568",
+                           "source":  "hansbiz.co.kr",
+                           "time":  "01-02 08:18"
                        }
                    ]
 }

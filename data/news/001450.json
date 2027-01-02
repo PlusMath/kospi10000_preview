@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "[더밸류 브리핑] 오늘의 손해보험사 소식...삼성화재·현대해상·DB손해...",
-                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=203994",
-                           "source":  "thevaluenews.co.kr",
-                           "time":  "12-03 16:24"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "현대해상, 현대어린이책미술관에서 \u0027빌드업 육아클럽\u0027 연말 행사 개최",
@@ -513,6 +505,14 @@
                            "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333861",
                            "source":  "thepublic.kr",
                            "time":  "01-01 11:40"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "현대해상·대한변협, 운전자보험 가입자 변호사 선택권 확대",
+                           "link":  "http://www.bizwnews.com/news/articleView.html?idxno=157125",
+                           "source":  "bizwnews.com",
+                           "time":  "01-02 11:36"
                        }
                    ]
 }

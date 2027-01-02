@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "삼성SDI, LFP 탑재 ESS 솔루션 \u0027SBB 2.0\u0027 북미 첫 출하",
-                           "link":  "https://www.newspost.kr/news/articleView.html?idxno=228084",
-                           "source":  "newspost.kr",
-                           "time":  "12-03 17:06"
-                       },
-                       {
-                           "title":  "[산업 브리핑] 삼성SDI·엘앤에프·에코프로·SK이노베이션",
-                           "link":  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92160",
-                           "source":  "niceeconomy.co.kr",
-                           "time":  "12-03 16:36"
-                       },
-                       {
-                           "title":  "삼성SDI \"60GWh에 60GWh 더\"…ESS 수주 행진 이어간다",
-                           "link":  "https://www.econovill.com/news/articleView.html?idxno=759478",
-                           "source":  "econovill.com",
-                           "time":  "12-03 16:30"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "삼성SDI, 美서 LFP 배터리 ESS 첫 출하···전기차 넘어 사업 다변화",
@@ -555,6 +535,38 @@
                            "link":  "https://www.asiatime.co.kr/article/20261230500109",
                            "source":  "asiatime.co.kr",
                            "time":  "01-01 06:00"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "[위클리 PICK 3] 삼성SDI 美 배터리합작사 인수부터 2026년 코스피 \u002743%\u0027 ...",
+                           "link":  "http://www.opinionnews.co.kr/news/articleView.html?idxno=149153",
+                           "source":  "opinionnews.co.kr",
+                           "time":  "01-02 09:06"
+                       },
+                       {
+                           "title":  "삼성SDI 채용·연봉·복지… 최주선 대표와 ESS 흑자 전환",
+                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089678",
+                           "source":  "newsclaim.co.kr",
+                           "time":  "01-02 06:46"
+                       },
+                       {
+                           "title":  "[삼성SDI, 배터리의 미래를 열다]③ 각형 배터리의 진화…전기차 시장 ...",
+                           "link":  "https://www.asiatime.co.kr/article/20261230500116",
+                           "source":  "asiatime.co.kr",
+                           "time":  "01-02 06:02"
+                       },
+                       {
+                           "title":  "[삼성SDI, 배터리의 미래를 열다]④ 전고체부터 휴머노이드까지…미래 ...",
+                           "link":  "https://www.asiatime.co.kr/article/20261230500119",
+                           "source":  "asiatime.co.kr",
+                           "time":  "01-02 06:02"
+                       },
+                       {
+                           "title":  "[삼성SDI, 배터리의 미래를 열다]⑤ 기술 초격차에 승부수…글로벌 생산...",
+                           "link":  "https://www.asiatime.co.kr/article/20261230500121",
+                           "source":  "asiatime.co.kr",
+                           "time":  "01-02 06:02"
                        }
                    ]
 }

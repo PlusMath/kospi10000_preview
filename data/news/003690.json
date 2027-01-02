@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "코리안리, 외국계 잡고 국내서 \u0027압도\u0027…해외수재 확대 속도",
-                           "link":  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447774",
-                           "source":  "einfomax.co.kr",
-                           "time":  "12-03 08:32"
-                       }
-                   ],
     "2026-12-15":  [
                        {
                            "title":  "코리안리, 북미 시장에 힘 준다…해외수재 50% 목표 달성 잰걸음",
@@ -41,6 +33,14 @@
                            "link":  "https://www.newsworks.co.kr/news/articleView.html?idxno=907997",
                            "source":  "newsworks.co.kr",
                            "time":  "12-24 11:14"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "손보사 발생손해액 90조 돌파…21개사 중 코리안리·AIG·AXA 3곳만 감소",
+                           "link":  "https://www.ceoscoredaily.com/page/view/2026122220400576978",
+                           "source":  "ceoscoredaily.com",
+                           "time":  "01-02 07:02"
                        }
                    ]
 }

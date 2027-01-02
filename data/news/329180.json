@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "HD현대중공업, 36년째 김장김치 나눔…올해도 5000박스 기탁",
-                           "link":  "https://www.news1.kr/local/ulsan/6375231",
-                           "source":  "뉴스1",
-                           "time":  "12-03 15:46"
-                       },
-                       {
-                           "title":  "\u0027우수인력\u0027 포상하고 계약 종료?…HD현대중공업 외국인 노동자 \u0027선별 배...",
-                           "link":  "https://www.100ssd.co.kr/news/articleView.html?idxno=215031",
-                           "source":  "100ssd.co.kr",
-                           "time":  "12-03 16:20"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "HD현대중공업 25만5500원…장중 저가까지 하락",
@@ -419,6 +405,14 @@
                            "link":  "https://www.seoul.co.kr/news/publicnews/2027/01/01/20270101500041?wlog_tag3=naver",
                            "source":  "서울신문",
                            "time":  "01-01 10:11"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "HD현대중공업 노사, \u0027산업전환 특별협약\u0027 체결…기술 혁신·고용안정 협...",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333933",
+                           "source":  "thepublic.kr",
+                           "time":  "01-02 12:52"
                        }
                    ]
 }

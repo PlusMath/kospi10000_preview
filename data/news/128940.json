@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "한미약품, 장애 청소년 음악인재 장학생 모집",
-                           "link":  "http://www.breaknews.com/1256313",
-                           "source":  "breaknews.com",
-                           "time":  "12-03 10:14"
-                       },
-                       {
-                           "title":  "올해만 기술수출 \u00275.4조\u0027 한미약품…\u0027숨은 설계자\u0027 있었다",
-                           "link":  "https://www.dailian.co.kr/news/view/1723173/?sc=Naver",
-                           "source":  "dailian.co.kr",
-                           "time":  "12-03 15:43"
-                       },
-                       {
-                           "title":  "브랜드 신뢰도 호평 \u0027한미약품\u0027, 11월 소비자 관심도 1위…유한양행·동...",
-                           "link":  "https://www.thebigdata.co.kr/view.php?ud=202612031339154279511086197_23",
-                           "source":  "thebigdata.co.kr",
-                           "time":  "12-03 14:42"
-                       },
-                       {
-                           "title":  "한미약품, 40억달러 기술수출에 \u0027에페\u0027 상용화…신약 개발 동력 확보",
-                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=304742",
-                           "source":  "financialpost.co.kr",
-                           "time":  "12-03 11:34"
-                       },
-                       {
-                           "title":  "한미약품 제품 유통하며 몸집 키운 임종윤의 \u0027코리\u0027 그룹 … 그 과실은...",
-                           "link":  "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150233.html",
-                           "source":  "newdaily.co.kr",
-                           "time":  "12-03 10:16"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "[HIF 2026] 최인영 한미약품 부사장 “비만약, 체중 감량 넘어 건강수명...",
@@ -601,6 +569,20 @@
                            "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640529",
                            "source":  "cbci.co.kr",
                            "time":  "01-01 06:56"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "한미약품 2%대 상승·디앤디파마텍 오름세…비만치료제주 대체로 강세",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640687",
+                           "source":  "cbci.co.kr",
+                           "time":  "01-02 10:16"
+                       },
+                       {
+                           "title":  "비만치료제 시장 커진다…한미약품·삼성바이오로직스 매수 포인트는?",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519897",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 08:26"
                        }
                    ]
 }

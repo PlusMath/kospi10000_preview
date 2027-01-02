@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "통합 대한항공 사장에 송보영 아시아나 대표 내정",
-                           "link":  "https://www.yna.co.kr/view/PYH20261203179000003?input=1196m",
-                           "source":  "연합뉴스",
-                           "time":  "12-03 16:55"
-                       },
-                       {
-                           "title":  "\u0027통합 대한항공\u0027 닻 올린다···안전·서비스 앞세운 25명 승진 인사",
-                           "link":  "http://www.koreastocknews.com/news/articleView.html?idxno=122657",
-                           "source":  "koreastocknews.com",
-                           "time":  "12-03 17:00"
-                       },
-                       {
-                           "title":  "대한항공, 내년 1월 국내선 유류할증료 13.6% 인하…편도 2만 900원으로 ...",
-                           "link":  "https://www.widedaily.com/news/articleView.html?idxno=305582",
-                           "source":  "widedaily.com",
-                           "time":  "12-03 16:56"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "대한항공, 美 여행전문지 ‘올해의 항공사’ 선정",
@@ -689,6 +669,38 @@
                            "link":  "https://www.polinews.co.kr/news/articleView.html?idxno=752168",
                            "source":  "polinews.co.kr",
                            "time":  "01-01 15:32"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "대한항공 2위 탈환…SOOP, 창단 첫 연승",
+                           "link":  "http://www.yonhapnewstv.co.kr/news/MYH20270102093534qJh",
+                           "source":  "연합뉴스TV",
+                           "time":  "01-02 09:36"
+                       },
+                       {
+                           "title":  "통합 대한항공, 첫 새해 고객맞이…인천공항서 환영 행사",
+                           "link":  "https://www.segye.com/newsView/20270101506711?OutUrl=naver",
+                           "source":  "세계일보",
+                           "time":  "01-02 10:56"
+                       },
+                       {
+                           "title":  "\u0027통합 대한항공\u0027 체제 첫 새해…인천공항 새벽 연 오사카발 KE740편 환영",
+                           "link":  "https://www.discoverynews.kr/news/articleView.html?idxno=1111476",
+                           "source":  "discoverynews.kr",
+                           "time":  "01-02 11:28"
+                       },
+                       {
+                           "title":  "\u0027케트진스키 18점·정한용 11점\u0027 대한항공, 삼성화재 3-0 제압…하루 만...",
+                           "link":  "https://www.jemin.com/news/articleView.html?idxno=856872",
+                           "source":  "jemin.com",
+                           "time":  "01-02 10:50"
+                       },
+                       {
+                           "title":  "조원태 \"돌아가도 아시아나 인수\"…통합 대한항공, 항공우주로 승부수",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309977",
+                           "source":  "financialpost.co.kr",
+                           "time":  "01-02 08:56"
                        }
                    ]
 }

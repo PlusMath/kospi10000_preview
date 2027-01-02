@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "한미반도체 18만3700원…하이브리드 본더 공장 투자 확대",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242756",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-03 13:48"
-                       },
-                       {
-                           "title":  "삼성전자 반도체 브랜드평판 1위…SK하이닉스·한미반도체 順",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510622",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-03 06:54"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "미니맥스 신형 AI에 화웨이 칩 탑재…한미반도체·삼성전자 기회 \u0027쑥쑥...",
@@ -395,6 +381,12 @@
                            "time":  "12-31 10:08"
                        },
                        {
+                           "title":  "한미반도체, AI 반도체 성장 결실 나눈다…직원당 1.3억 자사주",
+                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=900087",
+                           "source":  "hansbiz.co.kr",
+                           "time":  "12-31 08:36"
+                       },
+                       {
                            "title":  "금리 인하 기대 살아나면 성장주 반등…한미반도체·이수페타시스에 시...",
                            "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519456",
                            "source":  "pinpointnews.co.kr",
@@ -407,6 +399,14 @@
                            "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640541",
                            "source":  "cbci.co.kr",
                            "time":  "01-01 12:40"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "HBM으로 큰 한미반도체…美 우주항공 시장 겨눈 \u0027EMI 쉴드\u0027",
+                           "link":  "https://www.newsway.co.kr/news/view?ud=2026123009555917148",
+                           "source":  "newsway.co.kr",
+                           "time":  "01-02 10:02"
                        }
                    ]
 }

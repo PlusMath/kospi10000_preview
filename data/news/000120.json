@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "CJ대한통운, 114만주 주주에 배분… 추가 환원 고려",
-                           "link":  "https://www.fnnews.com/news/202612031808568071",
-                           "source":  "파이낸셜뉴스",
-                           "time":  "12-03 18:10"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "AI 비용이 몇 배로 늘었는데…CJ대한통운 “AI 더 쓰겠다”",
@@ -299,6 +291,22 @@
                            "link":  "https://www.ytn.co.kr/_ln/0103_202612311835162333",
                            "source":  "YTN",
                            "time":  "12-31 18:35"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "온라인쇼핑 25조원 시대 눈앞…CJ대한통운·NHN KCP 주목을",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519890",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 08:08"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "CJ대한통운 \u0027오네\u0027 유출···써모스코리아, 회사 시스템과 무관",
+                           "link":  "https://www.nbntv.co.kr/news/articleView.html?idxno=4030081",
+                           "source":  "nbntv.co.kr",
+                           "time":  "01-01 18:06"
                        }
                    ]
 }

@@ -152,5 +152,13 @@
                            "source":  "job-post.co.kr",
                            "time":  "12-31 14:58"
                        }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "LG에너지솔루션, 채용 지원자 개인정보 유출 가능성 안내",
+                           "link":  "https://www.vegannews.co.kr/news/article.html?no=435713",
+                           "source":  "vegannews.co.kr",
+                           "time":  "01-02 15:24"
+                       }
                    ]
 }

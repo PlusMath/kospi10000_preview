@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "[에이피알 성장 공식 下] \"美 틱톡샵 1위 에이피알, 2위까지 품에 넣다\"...",
-                           "link":  "https://www.industrynews.co.kr/news/articleView.html?idxno=90766",
-                           "source":  "industrynews.co.kr",
-                           "time":  "12-03 16:00"
-                       },
-                       {
-                           "title":  "에이피알 31만5500원으로 하락…브랜드501 인수 절차 진행",
-                           "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=242821",
-                           "source":  "job-post.co.kr",
-                           "time":  "12-03 14:26"
-                       },
-                       {
-                           "title":  "한일 통화 가치 격차 사상 최대… 호텔신라·에이피알 주목",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510614",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-03 06:34"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "삼양, 업계 첫 \u002710억달러 수출탑\u0027 수상…에이피알, 7억달러 수출(종합)",
@@ -397,6 +377,14 @@
                            "link":  "https://www.asiatime.co.kr/article/20261231500281",
                            "source":  "asiatime.co.kr",
                            "time":  "12-31 15:02"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "[2027 K뷰티 리포트②] 메디큐브·조선미녀 그다음은…에이피알·구다이...",
+                           "link":  "https://www.ntoday.co.kr/news/articleView.html?idxno=132124",
+                           "source":  "ntoday.co.kr",
+                           "time":  "01-02 09:56"
                        }
                    ]
 }

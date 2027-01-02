@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "KCC 등 4개사, 한국품질만족지수 11개 부문 1위...제품 경쟁력 입증",
-                           "link":  "https://www.newspost.kr/news/articleView.html?idxno=228068",
-                           "source":  "newspost.kr",
-                           "time":  "12-03 17:02"
-                       },
-                       {
-                           "title":  "KCC, 건축자재 품질 경쟁력 입증…\"품질 혁신 지속 노력\"",
-                           "link":  "https://www.sportschosun.com/life/2026-12-03/202612030100024380001537",
-                           "source":  "sportschosun.com",
-                           "time":  "12-03 17:13"
-                       },
-                       {
-                           "title":  "[산업 레이더] HL만도·KCC·HS효성첨단소재, 경쟁력 인정…공장 호평·...",
-                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=204007",
-                           "source":  "thevaluenews.co.kr",
-                           "time":  "12-03 16:24"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "KCC, 한국품질만족지수 건축자재부문 11관왕",
@@ -493,6 +473,32 @@
                            "link":  "https://www.busan.com/view/busan/view.php?code=2026123115213039102",
                            "source":  "busan.com",
                            "time":  "12-31 15:27"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "[프로농구 고양전적] 소노 95-75 KCC",
+                           "link":  "https://www.yna.co.kr/view/AKR20270102055300007?input=1195m",
+                           "source":  "연합뉴스",
+                           "time":  "01-02 15:49"
+                       },
+                       {
+                           "title":  "[AI상보] 소노, 만원 관중 앞에서 KCC 20점 차 완파…공동 4위 도약",
+                           "link":  "https://www.newspim.com/news/view/20270102000123",
+                           "source":  "newspim.com",
+                           "time":  "01-02 15:58"
+                       },
+                       {
+                           "title":  "소노의 완벽한 새해 선물! KCC 상대로 20점차 대승",
+                           "link":  "http://www.rookie.co.kr/news/articleView.html?idxno=133719",
+                           "source":  "rookie.co.kr",
+                           "time":  "01-02 15:59"
+                       },
+                       {
+                           "title":  "\u0027홈 2G 연속 매진\u0027 화력 폭발한 소노, 공동 4위 도약! KCC 2연패 [고양 현...",
+                           "link":  "https://www.starnewskorea.com/sports/2027/01/02/2027010212110542206",
+                           "source":  "starnewskorea.com",
+                           "time":  "01-02 15:48"
                        }
                    ]
 }

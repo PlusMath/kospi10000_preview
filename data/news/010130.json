@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "고려아연 \u0027올해의 금속공예가상\u0027에 백현·윤이랑 작가···6일까지 특별...",
-                           "link":  "http://www.paxetv.com/news/articleView.html?idxno=288600",
-                           "source":  "paxetv.com",
-                           "time":  "12-03 16:44"
-                       },
-                       {
-                           "title":  "MBK \"고려아연, 900억 투자 여행사 30억에 매각…사실상 전액 손실\"",
-                           "link":  "https://www.mt.co.kr/stock/2026/12/03/2026120313403681071",
-                           "source":  "머니투데이",
-                           "time":  "12-03 17:09"
-                       },
-                       {
-                           "title":  "회장님 회삿돈 수천억 유용 의혹 넉달째…고려아연 이사회는 뭐하나? [...",
-                           "link":  "https://www.hani.co.kr/arti/economy/economy_general/1290408.html",
-                           "source":  "한겨레",
-                           "time":  "12-03 17:00"
-                       },
-                       {
-                           "title":  "고려아연 은값 약세에 수익성 둔화 전망, 최윤범 게르마늄·갈륨 희귀광...",
-                           "link":  "https://www.businesspost.co.kr/BP?command=article_view\u0026num=453643",
-                           "source":  "businesspost.co.kr",
-                           "time":  "12-03 16:58"
-                       },
-                       {
-                           "title":  "타이드스퀘어 가치 급락, 고려아연 투자 적정성 도마에",
-                           "link":  "http://www.ikld.kr/news/articleView.html?idxno=345378",
-                           "source":  "ikld.kr",
-                           "time":  "12-03 16:24"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "이번에는 고려아연 투자 실패라고 꼬투리 잡는 MBK… 고려아연 “투자 ...",
@@ -653,22 +621,16 @@
                            "time":  "12-31 13:30"
                        },
                        {
-                           "title":  "고려아연-UNIST, 호주산 그린수소 공급망 최적화 기술 공동 개발",
-                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333813",
-                           "source":  "thepublic.kr",
-                           "time":  "12-31 13:26"
-                       },
-                       {
-                           "title":  "고려아연 최윤범 회장, 2.5조 유상증자 의혹 \u0027불기소\u0027",
-                           "link":  "https://www.mdtoday.co.kr/news/articleView.html?idxno=634507",
-                           "source":  "mdtoday.co.kr",
-                           "time":  "12-31 12:14"
-                       },
-                       {
                            "title":  "고려아연 220만주 의무보유 풀린다…내년 1월 상장사 66곳 해제",
                            "link":  "https://www.businessplus.kr/news/articleView.html?idxno=122415",
                            "source":  "businessplus.kr",
                            "time":  "12-31 16:36"
+                       },
+                       {
+                           "title":  "\u002775년 동업\u0027 균열, 고려아연 경영권 분쟁... 공정위 판단 주목",
+                           "link":  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298743\u0026CMPT_CD=P0010\u0026utm_source=naver\u0026utm_medium=newsearch\u0026utm_campaign=naver_news",
+                           "source":  "ohmynews.com",
+                           "time":  "12-31 15:32"
                        }
                    ],
     "2027-01-01":  [
@@ -677,6 +639,14 @@
                            "link":  "https://news.bizwatch.co.kr/article/market/2026/12/31/0018",
                            "source":  "bizwatch.co.kr",
                            "time":  "01-01 09:00"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "[주간사모펀드] MBK의 엇갈린 연말…김병주 불기소·고려아연 인수전 제...",
+                           "link":  "https://news.tf.co.kr/read/economy/2407209.htm",
+                           "source":  "tf.co.kr",
+                           "time":  "01-02 00:01"
                        }
                    ]
 }

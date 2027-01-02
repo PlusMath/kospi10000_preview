@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "SK바이오팜, 조직개편 및 임원인사 단행",
-                           "link":  "https://www.pointdaily.co.kr/news/articleView.html?idxno=328639",
-                           "source":  "pointdaily.co.kr",
-                           "time":  "12-03 17:08"
-                       },
-                       {
-                           "title":  "SK바이오팜, 후발주자 오파칼림을 차세대 뇌전증약으로 선택한 이유?",
-                           "link":  "https://www.insightkorea.co.kr/news/articleView.html?idxno=260443",
-                           "source":  "insightkorea.co.kr",
-                           "time":  "12-03 16:56"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "[숏폼] SK바이오팜, \u0027오파칼림\u0027 독점권 확보…1조원대 기술도입 완료",
@@ -263,6 +249,14 @@
                            "link":  "https://www.medicopharma.co.kr/news/articleView.html?idxno=71134",
                            "source":  "medicopharma.co.kr",
                            "time":  "12-30 12:00"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "세노바메이트 앞세운 SK바이오팜… JP모건서 성장성 입증할까",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519935",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 10:30"
                        }
                    ]
 }

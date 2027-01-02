@@ -360,5 +360,31 @@
                            "source":  "fetv.co.kr",
                            "time":  "01-01 07:00"
                        }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "HS효성, \u0027올해의 자랑스러운 HS효성인\u0027에 이은배 PL…베트남 사업 확대 ...",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=334072",
+                           "source":  "thepublic.kr",
+                           "time":  "01-02 12:54"
+                       },
+                       {
+                           "title":  "[신년사] 조현준 효성그룹 회장 \"2027년은 AI 도약 원년, 모든 업무에 A...",
+                           "link":  "http://www.opinionnews.co.kr/news/articleView.html?idxno=149150",
+                           "source":  "opinionnews.co.kr",
+                           "time":  "01-02 09:08"
+                       },
+                       {
+                           "title":  "[금주의인물] 사망 의혹으로 재소환된 고(故) 조석래 효성 명예회장",
+                           "link":  "https://weekly.hankooki.com/news/articleView.html?idxno=7201423",
+                           "source":  "weekly.hankooki.com",
+                           "time":  "01-02 09:00"
+                       },
+                       {
+                           "title":  "[리더십] 김광오의 안정 경영 승부…효성, 재무건전성·주주환원 동시 ...",
+                           "link":  "https://www.financialpost.co.kr/news/articleView.html?idxno=309974",
+                           "source":  "financialpost.co.kr",
+                           "time":  "01-02 05:00"
+                       }
                    ]
 }

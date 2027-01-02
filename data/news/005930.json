@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "10대 로펌 대표가 반도체 기술유출 가담 혐의…삼성전자 자회사 기술 빼...",
-                           "link":  "https://www.joongang.co.kr/article/25484395",
-                           "source":  "중앙일보",
-                           "time":  "12-03 17:09"
-                       },
-                       {
-                           "title":  "[가보니] [삼성전자] 게임 안 켜고 길드원과 저녁 약속…삼성 \u0027플레이커...",
-                           "link":  "https://news.dealsitetv.com/articles/179616",
-                           "source":  "dealsitetv.com",
-                           "time":  "12-03 17:02"
-                       },
-                       {
-                           "title":  "[재계 투데이] 삼성전자, CES 앞서 \u0027더 퍼스트 룩\u0027 연다 外",
-                           "link":  "https://news.dealsitetv.com/articles/179622",
-                           "source":  "dealsitetv.com",
-                           "time":  "12-03 16:58"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "\"오픈AI 쇼크\" 삼성전자·SK하닉, 6%대 동반 급락[핫스탁](종합)",
@@ -647,6 +627,14 @@
                            "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640507",
                            "source":  "cbci.co.kr",
                            "time":  "01-01 14:46"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "삼성전자 메모리 현물가격 하락에도 실적 자신감…주가 반등 가능성",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519948",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 14:32"
                        }
                    ]
 }

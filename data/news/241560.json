@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "영업익 눈높이 낮춘 두산밥캣…3년 만에 가이던스 달성 가시권",
-                           "link":  "https://www.ceoscoredaily.com/page/view/2026120311244248185",
-                           "source":  "ceoscoredaily.com",
-                           "time":  "12-03 17:30"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "[두산밥캣 리스크] 美 특허분쟁 속 해외법인 재편… 자회사 불공정 거래...",
@@ -105,6 +97,14 @@
                            "link":  "https://www.the-today.com/news/articleView.html?idxno=95811",
                            "source":  "the-today.com",
                            "time":  "12-28 07:26"
+                       }
+                   ],
+    "2027-01-01":  [
+                       {
+                           "title":  "두산밥캣 미국 산재율 6.7… OSHA 집계로 업계 평균의 2.4배",
+                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089639",
+                           "source":  "newsclaim.co.kr",
+                           "time":  "01-01 17:36"
                        }
                    ]
 }

@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "코스피, 6거래일 연속 상승…5,500선 탈환",
-                           "link":  "http://www.yonhapnewstv.co.kr/news/MYH20261203164234KNu",
-                           "source":  "연합뉴스TV",
-                           "time":  "12-03 16:43"
-                       },
-                       {
-                           "title":  "코스피 3.17% 급등 마감...5500선 탈환 [포토]",
-                           "link":  "https://www.etoday.co.kr/news/view/2656635",
-                           "source":  "etoday.co.kr",
-                           "time":  "12-03 17:06"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "[속보] 코스피, 5.01% 내린 5,241.55 마감",
@@ -845,6 +831,38 @@
                            "link":  "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045793",
                            "source":  "kihoilbo.co.kr",
                            "time":  "01-01 12:16"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "새해 벽두부터 이란發 악재…코스피 5000선 지킬까",
+                           "link":  "https://www.joongang.co.kr/article/25492829",
+                           "source":  "중앙일보",
+                           "time":  "01-02 13:57"
+                       },
+                       {
+                           "title":  "새해 벽두부터 중동발 악재…비트코인 급락, 4일 개장 코스피 초긴장",
+                           "link":  "https://www.kbmaeil.com/article/20270102500106",
+                           "source":  "kbmaeil.com",
+                           "time":  "01-02 14:50"
+                       },
+                       {
+                           "title":  "이란 공습에 이틀 새 18% 폭락했던 코스피…지난해 악몽 되풀이?",
+                           "link":  "https://www.newspim.com/news/view/20270102000080",
+                           "source":  "newspim.com",
+                           "time":  "01-02 13:35"
+                       },
+                       {
+                           "title":  "올해 코스피 전망 4,300~9,000선…반도체 실적·美 금리 변수",
+                           "link":  "https://www.yeongnam.com/web/view.php?key=20270102022220202",
+                           "source":  "yeongnam.com",
+                           "time":  "01-02 13:18"
+                       },
+                       {
+                           "title":  "이란 재공습에 시험대 오른 코스피 5000선…2027년 첫 증시, 반도체가 버...",
+                           "link":  "https://www.newspim.com/news/view/20270102000052",
+                           "source":  "newspim.com",
+                           "time":  "01-02 12:02"
                        }
                    ]
 }

@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "[현장] 1.8조 미아2구역 재개발...삼성물산 2차 현설 단독 참석",
-                           "link":  "https://daily.hankooki.com/news/articleView.html?idxno=1431970",
-                           "source":  "daily.hankooki.com",
-                           "time":  "12-03 17:06"
-                       }
-                   ],
     "2026-12-05":  [
                        {
                            "title":  "[단독] 삼성물산, 호주 태즈메이니아 19억6000만호주달러 수력 사업 최종...",
@@ -369,6 +361,20 @@
                            "link":  "https://www.newsian.co.kr/news/articleView.html?idxno=104275",
                            "source":  "newsian.co.kr",
                            "time":  "01-01 07:00"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "삼성물산, 광주 신가동 재개발 수주…2조원대 \u0027래미안 광주\u0027 조성",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333940",
+                           "source":  "thepublic.kr",
+                           "time":  "01-02 12:52"
+                       },
+                       {
+                           "title":  "삼성물산, 강남 \u0027래미안 타운\u0027 확장 속도…연초 3.7조 수주 유력",
+                           "link":  "https://www.theguru.co.kr/news/article.html?no=111713",
+                           "source":  "theguru.co.kr",
+                           "time":  "01-02 00:02"
                        }
                    ]
 }

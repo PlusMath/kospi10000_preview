@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "[특징주] HD현대에너지솔루션, 美 전력 인프라 법안·태양광 강세에 12%...",
-                           "link":  "https://www.widedaily.com/news/articleView.html?idxno=305467",
-                           "source":  "widedaily.com",
-                           "time":  "12-03 13:16"
-                       }
-                   ],
     "2026-12-11":  [
                        {
                            "title":  "HD현대에너지솔루션, 모듈 제조사 재무건전성 2분기 연속 1위",
@@ -59,6 +51,14 @@
                            "link":  "https://www.job-post.co.kr/news/articleView.html?idxno=248642",
                            "source":  "job-post.co.kr",
                            "time":  "12-30 14:12"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "신성이엔지·HD현대에너지솔루션 3%대 상승…신재생에너지주 강세",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640680",
+                           "source":  "cbci.co.kr",
+                           "time":  "01-02 07:06"
                        }
                    ]
 }

@@ -1,30 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "[영상]삼성·LG·현대모비스, 내년 CES 2027서 피지컬 AI 경쟁",
-                           "link":  "https://www.businessplus.kr/news/articleView.html?idxno=120924",
-                           "source":  "businessplus.kr",
-                           "time":  "12-03 16:56"
-                       },
-                       {
-                           "title":  "현대모비스, CES서 로봇 부품 사업 공개…액추에이터 넘어 그리퍼로 확...",
-                           "link":  "https://thetracker.co.kr/View.aspx?No=4341437",
-                           "source":  "thetracker.co.kr",
-                           "time":  "12-03 16:30"
-                       },
-                       {
-                           "title":  "현대모비스, 美 CES 출격… 로보틱스 \u0027최고혁신상\u0027 위엄 뽐낸다",
-                           "link":  "https://www.newsworks.co.kr/news/articleView.html?idxno=905485",
-                           "source":  "newsworks.co.kr",
-                           "time":  "12-03 17:08"
-                       },
-                       {
-                           "title":  "현대모비스, 램프 매각의 역설… 현금 유출과 주주환원 시험대",
-                           "link":  "https://www.s-journal.co.kr/news/articleView.html?idxno=45920",
-                           "source":  "s-journal.co.kr",
-                           "time":  "12-03 15:02"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "현대모비스, CES 2027서 로봇 손 시제품 공개…부품 공급처 확대 추진",
@@ -607,6 +581,14 @@
                            "link":  "https://www.newspim.com/news/view/20261231000780",
                            "source":  "newspim.com",
                            "time":  "01-01 09:00"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "\u0027프림 27점 폭발\u0027 현대모비스, SK 98-73 대파…2027년 첫 승",
+                           "link":  "https://www.jemin.com/news/articleView.html?idxno=856838",
+                           "source":  "jemin.com",
+                           "time":  "01-02 06:58"
                        }
                    ]
 }

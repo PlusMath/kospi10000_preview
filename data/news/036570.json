@@ -1,18 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "NC 다이노스, 비밀번호 등 개인정보 유출",
-                           "link":  "https://www.newsgn.com/news/articleView.html?idxno=589952",
-                           "source":  "newsgn.com",
-                           "time":  "12-03 16:22"
-                       },
-                       {
-                           "title":  "구자욱 도장 쾅! 이제 \u0027모두의 원태인\u0027 영입전 \u0027활활\u0027→\u0027삼성·NC 포함\u0027 ...",
-                           "link":  "https://www.starnewskorea.com/sports/2026/12/03/2026120315310394390",
-                           "source":  "starnewskorea.com",
-                           "time":  "12-03 15:42"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "\"89년 도쿄 특구청 공무원 됐다\"…NC 서브컬처 \u0027아스오라\u0027, AGF 최대 부스",
@@ -481,6 +467,20 @@
                            "link":  "https://www.mfgkr.com/news/articleView.html?idxno=28649",
                            "source":  "mfgkr.com",
                            "time":  "01-01 12:30"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "라일리 떠나고 페디 재결합 불발, 그래도 NC 안목 통하나? \u0027ML 1R 출신\u0027 우...",
+                           "link":  "http://www.osen.co.kr/article/G1112931316",
+                           "source":  "osen.co.kr",
+                           "time":  "01-02 08:01"
+                       },
+                       {
+                           "title":  "NC, \u0027MLB 올스타 탄생\u0027 발판 된다?…\u00271R 출신\u0027 우드포드 한국행에 美 매...",
+                           "link":  "https://www.xportsnews.com/article/2234420",
+                           "source":  "xportsnews.com",
+                           "time":  "01-02 05:00"
                        }
                    ]
 }

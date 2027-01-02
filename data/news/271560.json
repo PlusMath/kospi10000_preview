@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "\u0027루돌프와 눈사람 직접 만들고\u0027…오리온, 크리스마스 한정판 과자세트 ...",
-                           "link":  "https://www.nocutnews.co.kr/news/6616934?utm_source=naver\u0026utm_medium=article\u0026utm_campaign=20261203213053",
-                           "source":  "nocutnews.co.kr",
-                           "time":  "12-03 21:31"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "한국선 추억의 과자, 해외선 성장 브랜드…오리온 \u0027장수 과자\u0027 제 2의 전...",
@@ -399,6 +391,14 @@
                            "link":  "https://www.youngnong.co.kr/news/articleView.html?idxno=73266",
                            "source":  "youngnong.co.kr",
                            "time":  "12-31 11:04"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "오리온, 글로벌 저당 시장 공략 속도…한국·중국·베트남서 제품군 확...",
+                           "link":  "https://www.metroseoul.co.kr/article/20270102500046",
+                           "source":  "metroseoul.co.kr",
+                           "time":  "01-02 15:40"
                        }
                    ]
 }

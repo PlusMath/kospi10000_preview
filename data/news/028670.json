@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "[박규빈의 재무 아나토미] ‘고마진 선대 질주’ 팬오션, 3분기 만에 작...",
-                           "link":  "https://www.ekn.kr/web/view.php?key=20261203027018314",
-                           "source":  "ekn.kr",
-                           "time":  "12-03 14:40"
-                       },
-                       {
-                           "title":  "하나증권 \"호르무즈 유조선 29척 피격…팬오션 VLCC 운임 상승 수혜 기대...",
-                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510782",
-                           "source":  "pinpointnews.co.kr",
-                           "time":  "12-03 11:40"
-                       },
-                       {
-                           "title":  "[더벨][하림의 슈퍼마켓 베팅] 팬오션 이후 11년 만의 M\u0026A…김홍국 회장...",
-                           "link":  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301359100160101258",
-                           "source":  "thebell.co.kr",
-                           "time":  "12-03 08:08"
-                       }
-                   ],
     "2026-12-06":  [
                        {
                            "title":  "팬오션, 노후 MR탱커 추가 매각...에너지 운송 사업 확대",
@@ -119,6 +99,14 @@
                            "link":  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726766",
                            "source":  "newsfreezone.co.kr",
                            "time":  "12-31 11:10"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "팬오션 10%대 상승·HMM 4%대 올라…해운주 나란히 강세",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640689",
+                           "source":  "cbci.co.kr",
+                           "time":  "01-02 14:20"
                        }
                    ]
 }

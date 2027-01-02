@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "HD현대, 1조원 규모 LNG운반선 3척 수주",
-                           "link":  "https://www.ddaily.co.kr/page/view/2026120317031324577",
-                           "source":  "ddaily.co.kr",
-                           "time":  "12-03 17:04"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "HD현대, 가스운반선 전 세계 누적 발주 50% 점유…중국 추격 속 기술 우...",
@@ -283,6 +275,20 @@
                            "link":  "http://www.newstomato.com/ReadNews.aspx?no=1325839\u0026inflow=N",
                            "source":  "newstomato.com",
                            "time":  "01-01 11:34"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "[신년사] 정기선 HD현대 회장 \"시장 재설계·AI 네이티브·안전 최우선이...",
+                           "link":  "http://www.opinionnews.co.kr/news/articleView.html?idxno=149151",
+                           "source":  "opinionnews.co.kr",
+                           "time":  "01-02 09:08"
+                       },
+                       {
+                           "title":  "美 변압기 부족난 2030년까지⋯HD현대·효성重·LS일렉, 올해 영업익 4조...",
+                           "link":  "https://www.autodaily.co.kr/news/articleView.html?idxno=603316",
+                           "source":  "autodaily.co.kr",
+                           "time":  "01-02 07:08"
                        }
                    ]
 }

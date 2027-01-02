@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "대우건설, 국내외 원전 사업 참여 확대 추진…원자력 전주기 역량 강화",
-                           "link":  "https://www.hankyung.com/article/202612038095O",
-                           "source":  "한국경제",
-                           "time":  "12-03 17:12"
-                       },
-                       {
-                           "title":  "원전 강자 대우건설, 글로벌 사업 확대한다",
-                           "link":  "https://www.sidae.com/article/2026120316065115755",
-                           "source":  "sidae.com",
-                           "time":  "12-03 16:39"
-                       },
-                       {
-                           "title":  "대우건설, 독보적 원전기술과 경험+프로티어 정신으로 국내외 원전시장...",
-                           "link":  "https://www.public25.com/news/articleView.html?idxno=59650",
-                           "source":  "public25.com",
-                           "time":  "12-03 16:56"
-                       },
-                       {
-                           "title":  "대우건설, 청라 아크원 푸르지오 4일 견본주택 개관",
-                           "link":  "https://www.fntimes.com/html/view.php?ud=202612031545191068b372994c95_18",
-                           "source":  "fntimes.com",
-                           "time":  "12-03 15:52"
-                       },
-                       {
-                           "title":  "대우건설, 원전 시공 경험·기술력 앞세워 국내외 수주 확대 추진",
-                           "link":  "https://www.viva100.com/article/20261203501139",
-                           "source":  "viva100.com",
-                           "time":  "12-03 15:52"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "대우건설, 자율주행 측량 로봇·AI 도면 분석 기술 공개",
@@ -593,6 +561,14 @@
                            "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333948",
                            "source":  "thepublic.kr",
                            "time":  "01-01 11:40"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "[N2 포커스] 데이터센터 키우는 대우건설...다음 과제는 전남 500MW",
+                           "link":  "https://www.news2day.co.kr/article/20261231500263",
+                           "source":  "news2day.co.kr",
+                           "time":  "01-02 10:12"
                        }
                    ]
 }

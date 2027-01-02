@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "“복잡한 배선 사라진다”… LG전자, 차세대 사이니지 첫선",
-                           "link":  "https://www.mk.co.kr/article/12225281",
-                           "source":  "매일경제",
-                           "time":  "12-03 16:19"
-                       },
-                       {
-                           "title":  "LG전자, 외장 디코더 없앤 IPMX 사이니지 공개…설치·관리 간소화",
-                           "link":  "https://www.thepowernews.co.kr/view.php?ud=202612031626033751de3f0aa1be_7",
-                           "source":  "thepowernews.co.kr",
-                           "time":  "12-03 16:28"
-                       },
-                       {
-                           "title":  "LG전자, 하위 고과 C등급 20% 강제 할당 논란…과거 저성과자 희망퇴직...",
-                           "link":  "https://www.straightnews.co.kr/news/articleView.html?idxno=316898",
-                           "source":  "straightnews.co.kr",
-                           "time":  "12-03 16:34"
-                       },
-                       {
-                           "title":  "LG전자, 차세대 전송기술 \u0027IPMX\u0027 내장 상업용 디스플레이 공개",
-                           "link":  "https://hbnpress.com/news/view/1065597596944003",
-                           "source":  "hbnpress.com",
-                           "time":  "12-03 16:26"
-                       },
-                       {
-                           "title":  "정부·LG전자, 상생형 로봇 데이터팩토리 개소",
-                           "link":  "https://news.tvchosun.com/site/data/html_dir/2026/12/03/2026120390210.html",
-                           "source":  "tvchosun.com",
-                           "time":  "12-03 16:16"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "LG전자, \u0027LG 마이컵\u0027 광고 플랫폼으로 확장…앱 가입자 15만명 돌파",
@@ -713,6 +681,38 @@
                            "link":  "http://www.e2news.com/news/articleView.html?idxno=337631",
                            "source":  "e2news.com",
                            "time":  "01-01 09:26"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "LG전자 베스트샵 신세계 센텀점, 1월 2일부터 팝업스토어 \u0027GRAND OPEN\u0027 행사...",
+                           "link":  "https://www.hinews.co.kr/view.php?ud=2026122913521364309284fa285d_48",
+                           "source":  "hinews.co.kr",
+                           "time":  "01-02 09:02"
+                       },
+                       {
+                           "title":  "LG전자, CES 2027서 AI 통합 전장 솔루션 \u0027LG 온스파이어\u0027 공개…AIDV 시장...",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=334085",
+                           "source":  "thepublic.kr",
+                           "time":  "01-02 12:54"
+                       },
+                       {
+                           "title":  "LG전자 베스트샵 불당대로점, 천안·아산 고객과 함께한 20년…1월 감사...",
+                           "link":  "https://www.itbiznews.com/news/articleView.html?idxno=236070",
+                           "source":  "itbiznews.com",
+                           "time":  "01-02 09:46"
+                       },
+                       {
+                           "title":  "LG전자 베스트샵 신세계 사우스시티점, ‘엘라쇼’ 새해 첫 세일 특별행...",
+                           "link":  "https://www.thepowernews.co.kr/view.php?ud=2026123009532618269aeda69934_7",
+                           "source":  "thepowernews.co.kr",
+                           "time":  "01-02 09:02"
+                       },
+                       {
+                           "title":  "LG전자, 금성전파사서 국민대와 AI 아트 전시…Z세대와 미래 일상 소통",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333904",
+                           "source":  "thepublic.kr",
+                           "time":  "01-02 12:50"
                        }
                    ]
 }

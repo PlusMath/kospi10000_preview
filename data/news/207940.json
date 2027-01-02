@@ -247,22 +247,24 @@
                    ],
     "2027-01-01":  [
                        {
-                           "title":  "삼성바이오로직스 채용·연봉·복지… 존 림 대표와 순수 CDMO",
-                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089576",
-                           "source":  "newsclaim.co.kr",
-                           "time":  "01-01 08:10"
-                       },
-                       {
                            "title":  "제약·바이오주, 삼성바이오로직스 8%대 도약에 셀트리온·유한양행도 ...",
                            "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640537",
                            "source":  "cbci.co.kr",
                            "time":  "01-01 10:00"
                        },
                        {
-                           "title":  "삼성바이오로직스, 노사 갈등 봉합하고 새해 성장 집중…매출 6조 시대...",
-                           "link":  "https://www.etoday.co.kr/news/view/2667360",
-                           "source":  "etoday.co.kr",
-                           "time":  "01-01 06:00"
+                           "title":  "삼성바이오로직스 채용·연봉·복지… 존 림 대표와 순수 CDMO",
+                           "link":  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089576",
+                           "source":  "newsclaim.co.kr",
+                           "time":  "01-01 08:10"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "비만치료제 시장 커진다…한미약품·삼성바이오로직스 매수 포인트는?",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519897",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 08:26"
                        }
                    ]
 }

@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "[르포]쏘나타 EV 시험차 달리던 주행장에 들어선 현대차 신공장",
-                           "link":  "https://www.edaily.co.kr/News/Read?newsId=03998326645674912\u0026mediaCodeNo=257\u0026utm_source=naver\u0026utm_medium=referral\u0026utm_campaign=news_syndication\u0026utm_content=original_article",
-                           "source":  "이데일리",
-                           "time":  "12-03 17:00"
-                       },
-                       {
-                           "title":  "[르포] 로봇이 만드는 GV90… 현대차 ‘미래 공장’ 가보니",
-                           "link":  "https://biz.chosun.com/industry/car/2026/12/03/72JFDRDJLNDV7DVQLISGVIK6UA/?utm_source=naver\u0026utm_medium=original\u0026utm_campaign=biz",
-                           "source":  "조선비즈",
-                           "time":  "12-03 16:50"
-                       },
-                       {
-                           "title":  "기름차 영광, 전기차로 잇는다..현대차·기아 \u0027성공 요건\u0027은",
-                           "link":  "https://www.mt.co.kr/industry/2026/12/03/2026120311421417431",
-                           "source":  "머니투데이",
-                           "time":  "12-03 16:50"
-                       },
-                       {
-                           "title":  "현대차 울산EV공장 준공…30년 만의 국내 신공장",
-                           "link":  "https://www.iusm.co.kr/news/articleView.html?idxno=1071355",
-                           "source":  "iusm.co.kr",
-                           "time":  "12-03 17:10"
-                       },
-                       {
-                           "title":  "[뉴스워커_현대차] 2조6000억원 투입·연간 20만대 생산…30년 만의 국내...",
-                           "link":  "https://www.newsworker.co.kr/news/articleView.html?idxno=517796",
-                           "source":  "newsworker.co.kr",
-                           "time":  "12-03 16:52"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "현대차 모셔널, 미국 라스베이거스서 완전 무인 로보택시 상용 서비스",
@@ -851,6 +819,38 @@
                            "link":  "https://www.asiatime.co.kr/article/20261231500328",
                            "source":  "asiatime.co.kr",
                            "time":  "01-01 11:14"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "\u0027韓침공\u0027 BYD·지커 작년 국내 11개월 판매, 현대차·기아 中현지 전기차...",
+                           "link":  "https://www.newsis.com/view/NISX20261210_0003904243",
+                           "source":  "뉴시스",
+                           "time":  "01-02 12:00"
+                       },
+                       {
+                           "title":  "현대차그룹 로봇 시대 열린다…현대모비스가 핵심 부품 맡는다",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519960",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 15:44"
+                       },
+                       {
+                           "title":  "트럼프, 美 자동차 공장 투자 기업에 관세 10% 혜택…현대차·기아도 주...",
+                           "link":  "https://www.jnilbo.com/news/articleView.html?idxno=90000102563",
+                           "source":  "jnilbo.com",
+                           "time":  "01-02 14:32"
+                       },
+                       {
+                           "title":  "라보나 킥 차는 현대차, 몸싸움까지 하는 테슬라 … 휴머노이드 기술 경...",
+                           "link":  "https://biz.newdaily.co.kr/site/data/html/2027/01/02/2027010250015.html",
+                           "source":  "biz.newdaily.co.kr",
+                           "time":  "01-02 10:16"
+                       },
+                       {
+                           "title":  "[2027 정미년 전망] 시총 90조 증발한 현대차…정의선, CES서 반전 노린...",
+                           "link":  "https://dealsite.co.kr/articles/175370",
+                           "source":  "dealsite.co.kr",
+                           "time":  "01-02 09:02"
                        }
                    ]
 }

@@ -1,30 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "카카오뱅크, ATM 수수료 내년에도 안 받는다…\"10년간 5000억 면제\"",
-                           "link":  "https://www.news1.kr/finance/general-finance/6375292",
-                           "source":  "뉴스1",
-                           "time":  "12-03 15:57"
-                       },
-                       {
-                           "title":  "\u0027인증서\u0027 하나로 사업자 업무 해결...카카오뱅크, 사업자 인증 영토 넓힌...",
-                           "link":  "https://www.techm.kr/news/articleView.html?idxno=158039",
-                           "source":  "techm.kr",
-                           "time":  "12-03 15:52"
-                       },
-                       {
-                           "title":  "토스뱅크도 애플페이 도입…현대카드·카카오뱅크 이어 세 번째",
-                           "link":  "http://www.whitepaper.co.kr/news/articleView.html?idxno=269431",
-                           "source":  "whitepaper.co.kr",
-                           "time":  "12-03 15:24"
-                       },
-                       {
-                           "title":  "[오늘의 은행] 카카오뱅크·KB국민은행·우리은행·BNK부산은행·하나은...",
-                           "link":  "http://www.financialreview.co.kr/news/articleView.html?idxno=46825",
-                           "source":  "financialreview.co.kr",
-                           "time":  "12-03 15:12"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "카카오뱅크, 전자서명 보급·확산에 기여…한국인터넷진흥원장 표창 수...",
@@ -525,28 +499,18 @@
                    ],
     "2027-01-01":  [
                        {
-                           "title":  "1월 1일 카카오뱅크 AI 이모지 퀴즈 낮 정답 ‘조경’…모니모도",
-                           "link":  "https://www.vegannews.co.kr/news/article.html?no=434914",
-                           "source":  "vegannews.co.kr",
-                           "time":  "01-01 13:06"
-                       },
-                       {
-                           "title":  "카카오뱅크, 코카콜라와 손잡고 새해 세뱃돈 이벤트",
-                           "link":  "https://www.ajunews.com/view/20261231091952970",
-                           "source":  "ajunews.com",
-                           "time":  "01-01 08:02"
-                       },
-                       {
                            "title":  "[ESG경영 사례분석] 카카오뱅크, 윤호영의 포용금융으로 사회 A+…탄소 ...",
                            "link":  "https://www.news2day.co.kr/article/20261228500297",
                            "source":  "news2day.co.kr",
                            "time":  "01-01 15:02"
-                       },
+                       }
+                   ],
+    "2027-01-02":  [
                        {
-                           "title":  "카카오뱅크·코카-콜라 협업…만 14세 이상 고객 대상 랜덤 캐시 지급",
-                           "link":  "https://www.fetv.co.kr/news/articleView.html?idxno=316279",
-                           "source":  "fetv.co.kr",
-                           "time":  "01-01 07:00"
+                           "title":  "1월 2일 카카오뱅크 AI 이모지 퀴즈 낮 정답 ‘맛국물’",
+                           "link":  "https://www.vegannews.co.kr/news/article.html?no=435673",
+                           "source":  "vegannews.co.kr",
+                           "time":  "01-02 14:06"
                        }
                    ]
 }

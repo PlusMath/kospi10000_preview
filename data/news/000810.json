@@ -1,36 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "삼성화재, 간·폐·신장질환 치료비 담보 배타적 사용권 획득",
-                           "link":  "https://www.sedaily.com/article/20122362?ref=naver",
-                           "source":  "서울경제",
-                           "time":  "12-03 15:09"
-                       },
-                       {
-                           "title":  "삼성화재, 간·폐·신장질환 치료 주기에 맞춘 보장…투석부터 이식 후...",
-                           "link":  "https://www.e-science.co.kr/news/articleView.html?idxno=141473",
-                           "source":  "e-science.co.kr",
-                           "time":  "12-03 17:08"
-                       },
-                       {
-                           "title":  "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파...",
-                           "link":  "https://www.nspna.com/news/?mode=view\u0026newsid=838959",
-                           "source":  "nspna.com",
-                           "time":  "12-03 17:04"
-                       },
-                       {
-                           "title":  "삼성화재, 인공호흡부터 산소요법까지…장기보조치료비 월 단위 보장",
-                           "link":  "http://www.sisacast.kr/news/articleView.html?idxno=102731",
-                           "source":  "sisacast.kr",
-                           "time":  "12-03 16:58"
-                       },
-                       {
-                           "title":  "[더밸류 브리핑] 오늘의 손해보험사 소식...삼성화재·현대해상·DB손해...",
-                           "link":  "http://www.thevaluenews.co.kr/news/view.php?idx=203994",
-                           "source":  "thevaluenews.co.kr",
-                           "time":  "12-03 16:24"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "외국인 선수 바꾼 KB손해보험, 삼성화재 6연승 저지",
@@ -425,6 +393,26 @@
                            "link":  "https://www.xportsnews.com/article/2234412",
                            "source":  "xportsnews.com",
                            "time":  "01-01 15:39"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "흥국화재 애프터마켓서 2%대 반등…삼성화재 보합, 손해보험주 대체로 ...",
+                           "link":  "https://www.cbci.co.kr/news/articleView.html?idxno=640351",
+                           "source":  "cbci.co.kr",
+                           "time":  "01-02 11:40"
+                       },
+                       {
+                           "title":  "[배구] 대한항공, 삼성화재 완파하고 2위 탈환",
+                           "link":  "https://www.newscj.com/news/articleView.html?idxno=3463015",
+                           "source":  "newscj.com",
+                           "time":  "01-02 11:38"
+                       },
+                       {
+                           "title":  "\u0027케트진스키 18점·정한용 11점\u0027 대한항공, 삼성화재 3-0 제압…하루 만...",
+                           "link":  "https://www.jemin.com/news/articleView.html?idxno=856872",
+                           "source":  "jemin.com",
+                           "time":  "01-02 10:50"
                        }
                    ]
 }

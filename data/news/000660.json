@@ -1,30 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "SK하이닉스 김주선 사장, 스톡옵션 행사…자사주 459주 취득",
-                           "link":  "https://www.yna.co.kr/view/AKR20261203165900003?input=1195m",
-                           "source":  "연합뉴스",
-                           "time":  "12-03 16:55"
-                       },
-                       {
-                           "title":  "SK하이닉스 출근길 100m···용인 반도체 클러스터 옆 564가구 나온다",
-                           "link":  "https://www.smartbizn.com/news/articleView.html?idxno=161477",
-                           "source":  "smartbizn.com",
-                           "time":  "12-03 17:08"
-                       },
-                       {
-                           "title":  "SK하이닉스, 미국 빅테크 전담 조직 신설",
-                           "link":  "https://www.businesskorea.co.kr/news/articleView.html?idxno=282847",
-                           "source":  "businesskorea.co.kr",
-                           "time":  "12-03 17:04"
-                       },
-                       {
-                           "title":  "[인사종합·3일] 국토부·농협중앙회·SK하이닉스 등",
-                           "link":  "https://www.safetimes.co.kr/news/articleView.html?idxno=248197",
-                           "source":  "safetimes.co.kr",
-                           "time":  "12-03 17:00"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "코스피 5241선 후퇴…삼성전자·SK하이닉스 6%대 하락",
@@ -491,6 +465,32 @@
                            "link":  "https://www.m-i.kr/news/articleView.html?idxno=2037530",
                            "source":  "m-i.kr",
                            "time":  "01-01 15:18"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "[신년사] 곽노정 SK하이닉스 사장 \"AI보다 더 빠르게 변화해야\"",
+                           "link":  "http://www.hansbiz.co.kr/news/articleView.html?idxno=900597",
+                           "source":  "hansbiz.co.kr",
+                           "time":  "01-02 15:26"
+                       },
+                       {
+                           "title":  "SK하이닉스, 전략·영업 조직 그룹 본사로…강남엔 신사옥",
+                           "link":  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701020021\u0026t=NN",
+                           "source":  "wowtv.co.kr",
+                           "time":  "01-02 15:00"
+                       },
+                       {
+                           "title":  "SK하이닉스, 서린빌딩에 핵심 조직 집결…SK이노는 수송동으로",
+                           "link":  "https://www.m-i.kr/news/articleView.html?idxno=2037589",
+                           "source":  "m-i.kr",
+                           "time":  "01-02 14:54"
+                       },
+                       {
+                           "title":  "HBM 공급 부족 다시 오나…SK하이닉스 목표주가 190만원",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519949",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 14:36"
                        }
                    ]
 }

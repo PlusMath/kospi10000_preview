@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "車부품사 에스엘 \"대규모 구조조정설 사실무근…\u0027AI 조작\u0027 담화문에 법...",
-                           "link":  "https://www.newsis.com/view/NISX20261203_0003894891",
-                           "source":  "뉴시스",
-                           "time":  "12-03 16:50"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "\"직원들 나가라\" 가짜 담화문…에스엘 구조조정설 왜 나왔나 [팩트체크...",
@@ -75,6 +67,14 @@
                            "link":  "https://www.news1.kr/photos/8278683",
                            "source":  "뉴스1",
                            "time":  "12-23 15:56"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "자동차 램프 만들던 에스엘, 액추에이터까지…로봇 사업 본격화",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519959",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 15:38"
                        }
                    ]
 }

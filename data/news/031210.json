@@ -66,5 +66,13 @@
                            "source":  "getnews.co.kr",
                            "time":  "12-31 15:52"
                        }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "\"선정 근거 공개하라\" 서울보증보험 노조, 부산 이전에 이틀째 집회…한...",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=334025",
+                           "source":  "thepublic.kr",
+                           "time":  "01-02 12:52"
+                       }
                    ]
 }

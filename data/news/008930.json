@@ -165,16 +165,24 @@
                    ],
     "2027-01-01":  [
                        {
-                           "title":  "한미사이언스 서리태 두유, 출시 1년 7개월 만에 827만팩 판매",
-                           "link":  "http://www.kdfnews.com/news/articleView.html?idxno=193008",
-                           "source":  "kdfnews.com",
-                           "time":  "01-01 13:30"
-                       },
-                       {
                            "title":  "﻿한미사이언스 계열 제이브이엠, 이집트 약국 자동화 시장 진출",
                            "link":  "https://www.hankyung.com/article/202701015096i",
                            "source":  "한국경제",
                            "time":  "01-01 15:37"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "한미사이언스 \"국산 서리태 무가당 두유, 누적 판매 827만 팩 돌파\"",
+                           "link":  "http://www.bizwnews.com/news/articleView.html?idxno=157205",
+                           "source":  "bizwnews.com",
+                           "time":  "01-02 15:38"
+                       },
+                       {
+                           "title":  "한미사이언스, 파크골프 통해 시니어 공략…케어푸드 \u0027케어미\u0027 마케팅 ...",
+                           "link":  "https://www.thepublic.kr/news/articleView.html?idxno=333871",
+                           "source":  "thepublic.kr",
+                           "time":  "01-02 12:50"
                        }
                    ]
 }

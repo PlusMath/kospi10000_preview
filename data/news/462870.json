@@ -1,12 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "시프트업 유형석 디렉터가 말하는 \u0027니케\u0027 4주년 업데이트의 마지막 이야...",
-                           "link":  "https://gamefocus.co.kr/detail.php?number=180953",
-                           "source":  "gamefocus.co.kr",
-                           "time":  "12-03 10:10"
-                       }
-                   ],
     "2026-12-07":  [
                        {
                            "title":  "[게임 NOW] 크래프톤·스마일게이트·웹젠·넥슨·엔씨·시프트업·카카...",
@@ -105,6 +97,14 @@
                            "link":  "http://www.newsprime.co.kr/news/article.html?no=761029",
                            "source":  "newsprime.co.kr",
                            "time":  "12-29 09:08"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "시프트업 목표주가 3만5000원…글로벌 액션 RPG 시장이 열쇠",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519920",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 09:54"
                        }
                    ]
 }

@@ -1,24 +1,4 @@
 ﻿{
-    "2026-12-03":  [
-                       {
-                           "title":  "GS건설, 호주 철도 인프라 사업 확대…신규 복선철도 설계 계약",
-                           "link":  "http://www.inews24.com/view/2033637",
-                           "source":  "inews24.com",
-                           "time":  "12-03 16:33"
-                       },
-                       {
-                           "title":  "\"규모 키우고 공기 줄인다\"...GS건설, 동해 데이터센터로 \u0027AI 인프라 거인...",
-                           "link":  "http://www.popcornnews.net/news/articleView.html?idxno=142570",
-                           "source":  "popcornnews.net",
-                           "time":  "12-03 17:10"
-                       },
-                       {
-                           "title":  "허윤홍 GS건설 대표, 11년 만에 도시정비 수주 신기록 갈아 치운다",
-                           "link":  "https://www.insightkorea.co.kr/news/articleView.html?idxno=260455",
-                           "source":  "insightkorea.co.kr",
-                           "time":  "12-03 16:32"
-                       }
-                   ],
     "2026-12-04":  [
                        {
                            "title":  "현대건설·대우건설·GS건설, 연말 도시정비 수주 경쟁···실적 격차 확...",
@@ -483,6 +463,14 @@
                            "link":  "https://www.newsian.co.kr/news/articleView.html?idxno=104275",
                            "source":  "newsian.co.kr",
                            "time":  "01-01 07:00"
+                       }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "2.4GW 동해 데이터센터 승부수…GS건설 사업 포트폴리오 바뀐다",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519953",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 15:00"
                        }
                    ]
 }

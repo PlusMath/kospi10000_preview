@@ -286,5 +286,13 @@
                            "source":  "energy-news.co.kr",
                            "time":  "12-31 12:26"
                        }
+                   ],
+    "2027-01-02":  [
+                       {
+                           "title":  "카카오페이 영업이익 317% 급증…증권 자회사가 실적 끌었다",
+                           "link":  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519906",
+                           "source":  "pinpointnews.co.kr",
+                           "time":  "01-02 09:06"
+                       }
                    ]
 }
